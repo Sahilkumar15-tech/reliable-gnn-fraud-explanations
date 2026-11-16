@@ -1,0 +1,150 @@
+{
+  "disclaimer": "smoke run, student-defined labels, not for claims",
+  "task": "node classification",
+  "dataset": "bitcoin_otc",
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "epochs_used": {
+    "C0": [
+      39,
+      11,
+      12
+    ],
+    "C1": [
+      37,
+      50,
+      50
+    ],
+    "C2": [
+      35,
+      47,
+      50
+    ]
+  },
+  "chosen_thresholds": {
+    "C0": [
+      0.2793,
+      0.472,
+      0.0016
+    ],
+    "C1": [
+      0.4322,
+      0.4864,
+      0.5034
+    ],
+    "C2": [
+      0.4436,
+      0.3948,
+      0.3
+    ]
+  },
+  "logistic_regression_threshold": 0.4793,
+  "total_runtime_seconds": 21.57,
+  "results_primary": [
+    {
+      "Model": "Predict All Licit",
+      "PR-AUC (Primary)": "0.5994",
+      "F1": "0.0000",
+      "Precision": "0.0000",
+      "Recall": "0.0000",
+      "MCC": "0.0000",
+      "ROC-AUC": "0.5000",
+      "Accuracy (Misleading)": "0.8011"
+    },
+    {
+      "Model": "Logistic Regression (Balanced)",
+      "PR-AUC (Primary)": "0.4427",
+      "F1": "0.3566",
+      "Precision": "0.2257",
+      "Recall": "0.8500",
+      "MCC": "0.1159",
+      "ROC-AUC": "0.6557",
+      "Accuracy (Misleading)": "0.3901"
+    },
+    {
+      "Model": "GraphSAGE C0 (Unweighted BCE)",
+      "PR-AUC (Primary)": "0.3242 +/- 0.0250",
+      "F1": "0.3142 +/- 0.0054",
+      "Precision": "0.1995 +/- 0.0063",
+      "Recall": "0.7593 +/- 0.1126",
+      "MCC": "-0.0094 +/- 0.0362",
+      "ROC-AUC": "0.5396 +/- 0.0193",
+      "Accuracy (Misleading)": "0.3422 +/- 0.0895"
+    },
+    {
+      "Model": "GraphSAGE C1 (Class-Weighted BCE)",
+      "PR-AUC (Primary)": "0.3675 +/- 0.0178",
+      "F1": "0.3363 +/- 0.0055",
+      "Precision": "0.2151 +/- 0.0034",
+      "Recall": "0.7722 +/- 0.0363",
+      "MCC": "0.0643 +/- 0.0122",
+      "ROC-AUC": "0.6043 +/- 0.0111",
+      "Accuracy (Misleading)": "0.3941 +/- 0.0224"
+    },
+    {
+      "Model": "GraphSAGE C2 (Focal Loss)",
+      "PR-AUC (Primary)": "0.3700 +/- 0.0049",
+      "F1": "0.3370 +/- 0.0103",
+      "Precision": "0.2136 +/- 0.0072",
+      "Recall": "0.7982 +/- 0.0189",
+      "MCC": "0.0619 +/- 0.0287",
+      "ROC-AUC": "0.6087 +/- 0.0147",
+      "Accuracy (Misleading)": "0.3750 +/- 0.0183"
+    }
+  ],
+  "results_strict": [
+    {
+      "Model": "Predict All Licit",
+      "PR-AUC (Primary)": "0.5740",
+      "F1": "0.0000",
+      "Precision": "0.0000",
+      "Recall": "0.0000",
+      "MCC": "0.0000",
+      "ROC-AUC": "0.5000",
+      "Accuracy (Misleading)": "0.8519"
+    },
+    {
+      "Model": "Logistic Regression (Balanced)",
+      "PR-AUC (Primary)": "0.4167",
+      "F1": "0.2956",
+      "Precision": "0.1770",
+      "Recall": "0.8955",
+      "MCC": "0.1407",
+      "ROC-AUC": "0.6900",
+      "Accuracy (Misleading)": "0.3680"
+    },
+    {
+      "Model": "GraphSAGE C0 (Unweighted BCE)",
+      "PR-AUC (Primary)": "0.2889 +/- 0.0502",
+      "F1": "0.2595 +/- 0.0122",
+      "Precision": "0.1561 +/- 0.0123",
+      "Recall": "0.7910 +/- 0.0820",
+      "MCC": "0.0205 +/- 0.0534",
+      "ROC-AUC": "0.5573 +/- 0.0465",
+      "Accuracy (Misleading)": "0.3252 +/- 0.1099"
+    },
+    {
+      "Model": "GraphSAGE C1 (Class-Weighted BCE)",
+      "PR-AUC (Primary)": "0.3306 +/- 0.0192",
+      "F1": "0.2768 +/- 0.0063",
+      "Precision": "0.1672 +/- 0.0038",
+      "Recall": "0.8059 +/- 0.0400",
+      "MCC": "0.0851 +/- 0.0160",
+      "ROC-AUC": "0.6221 +/- 0.0164",
+      "Accuracy (Misleading)": "0.3764 +/- 0.0256"
+    },
+    {
+      "Model": "GraphSAGE C2 (Focal Loss)",
+      "PR-AUC (Primary)": "0.3278 +/- 0.0093",
+      "F1": "0.2744 +/- 0.0130",
+      "Precision": "0.1646 +/- 0.0082",
+      "Recall": "0.8259 +/- 0.0300",
+      "MCC": "0.0781 +/- 0.0365",
+      "ROC-AUC": "0.6217 +/- 0.0219",
+      "Accuracy (Misleading)": "0.3528 +/- 0.0213"
+    }
+  ]
+}
