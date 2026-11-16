@@ -1,0 +1,13 @@
+/data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "missing": [
+    "/data/project-corrected/data/processed/elliptic_temporal_graphs.pt",
+    "/data/project-corrected/results/v3/checkpoints/graphsage_C0_all_seed42.pt",
+    "/data/project-corrected/results/v3/checkpoints/graphsage_C1_all_seed42.pt",
+    "/data/project-corrected/results/v3/checkpoints/graphsage_C2_all_seed42.pt"
+  ],
+  "planned_explanations": 3,
+  "note": "Time one representative run before authorising the full workload."
+}
+BLOCKED: data or completed v3 model checkpoints missing

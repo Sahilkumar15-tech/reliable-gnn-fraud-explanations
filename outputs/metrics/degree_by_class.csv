@@ -1,0 +1,4 @@
+class,class_name,node_count,in_degree_mean,in_degree_median,in_degree_std,in_degree_max,out_degree_mean,out_degree_median,out_degree_std,out_degree_max,total_degree_mean,total_degree_median,total_degree_std,total_degree_max
+1,Illicit,4545,1.27,1.0,7.2152,177,0.7417,1.0,0.5716,3,2.0117,1.0,7.1775,177
+2,Licit,42019,1.9094,1.0,7.1225,284,1.1858,1.0,3.2468,472,3.0952,2.0,7.7829,473
+unknown,Unknown,157205,0.9437,1.0,2.137,212,1.1524,1.0,1.3495,122,2.096,2.0,2.5281,212

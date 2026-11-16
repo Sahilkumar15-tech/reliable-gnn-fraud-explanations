@@ -1,0 +1,140 @@
+{
+  "verified": true,
+  "method": "GNNExplainer",
+  "condition": "C1",
+  "model_seed": 42,
+  "explainer_seed": 45,
+  "epochs": 200,
+  "tx_id": 9011863,
+  "timestep": 35,
+  "dataset_label": -1,
+  "dataset_label_name": "Unknown",
+  "full_graph_illicit_probability": 0.0514463447034359,
+  "local_two_hop_illicit_probability": 0.05144637078046799,
+  "local_approximation_absolute_error": 2.60770320892334e-08,
+  "operational_threshold": 0.9099999999999999,
+  "operational_prediction": 0,
+  "explainer_target_native_class": 0,
+  "original_target_confidence": 0.948553629219532,
+  "retained_evidence_target_confidence": 0.8905104473233223,
+  "removed_evidence_target_confidence": 0.8327442407608032,
+  "preservation_gap": 0.05804318189620972,
+  "removal_drop": 0.11580938845872879,
+  "edge_fidelity_preservation_gap": 0.05804318189620972,
+  "edge_fidelity_removal_drop": 0.11580938845872879,
+  "two_hop_node_count": 3,
+  "two_hop_edge_count": 2,
+  "available_edge_count": 2,
+  "selected_edge_count": 1,
+  "edge_sparsity": 0.5,
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "feature_sparsity": 0.9393939393939394,
+  "top_k_features": 10,
+  "top_k_edges": 1,
+  "runtime_seconds": 2.039248899998711,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 2,
+    "selected_edge_count": 1,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "top_features": [
+    {
+      "feature_index": 67,
+      "feature_name": "feature_68",
+      "group": "local",
+      "importance": 0.7037134766578674,
+      "value": -1.3163334131240845
+    },
+    {
+      "feature_index": 163,
+      "feature_name": "feature_164",
+      "group": "aggregated",
+      "importance": 0.6934224963188171,
+      "value": -1.7609264850616455
+    },
+    {
+      "feature_index": 62,
+      "feature_name": "feature_63",
+      "group": "local",
+      "importance": 0.6908425092697144,
+      "value": -1.3153884410858154
+    },
+    {
+      "feature_index": 61,
+      "feature_name": "feature_62",
+      "group": "local",
+      "importance": 0.6829257011413574,
+      "value": -1.3163422346115112
+    },
+    {
+      "feature_index": 158,
+      "feature_name": "feature_159",
+      "group": "aggregated",
+      "importance": 0.6809502840042114,
+      "value": 1.4613689184188843
+    },
+    {
+      "feature_index": 157,
+      "feature_name": "feature_158",
+      "group": "aggregated",
+      "importance": 0.6739373803138733,
+      "value": 1.4613302946090698
+    },
+    {
+      "feature_index": 139,
+      "feature_name": "feature_140",
+      "group": "aggregated",
+      "importance": 0.6726499795913696,
+      "value": 1.3420029878616333
+    },
+    {
+      "feature_index": 164,
+      "feature_name": "feature_165",
+      "group": "aggregated",
+      "importance": 0.6670973896980286,
+      "value": -1.7609844207763672
+    },
+    {
+      "feature_index": 140,
+      "feature_name": "feature_141",
+      "group": "aggregated",
+      "importance": 0.6594789624214172,
+      "value": 1.3407326936721802
+    },
+    {
+      "feature_index": 20,
+      "feature_name": "feature_21",
+      "group": "local",
+      "importance": 0.6532045006752014,
+      "value": -1.3714598417282104
+    }
+  ],
+  "top_edges": [
+    {
+      "source_tx_id": 100849426,
+      "target_tx_id": 70432276,
+      "importance": 0.947431206703186
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  },
+  "interpretation_notes": [
+    "The operational decision uses the validation-tuned threshold on the full graph.",
+    "GNNExplainer targets the model's native binary output boundary at 0.5.",
+    "Preservation gap = abs(original target confidence - retained-evidence target confidence). Lower is better.",
+    "Removal drop = original target confidence - confidence after removing evidence. A larger positive drop indicates influential evidence.",
+    "This single explanation is not a stability or model-seed reproducibility result."
+  ]
+}

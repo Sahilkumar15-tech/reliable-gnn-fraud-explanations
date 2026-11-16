@@ -1,0 +1,4 @@
+condition,threshold,recorded_f1,recomputed_f1,diff_f1,status_f1,recorded_auc,recomputed_auc,diff_auc,status_auc,recomputed_precision,recomputed_recall,recomputed_pr_auc,recomputed_mcc
+C0,0.66,0.6522,0.6522,0.0,MATCH ✅,0.9083,0.9083,0.0,MATCH ✅,0.8548,0.5272,0.658,0.6547
+C1,0.91,0.6173,0.6173,0.0,MATCH ✅,0.9065,0.9065,0.0,MATCH ✅,0.752,0.5235,0.6116,0.6067
+C2,0.64,0.6229,0.6229,0.0,MATCH ✅,0.9082,0.9082,0.0,MATCH ✅,0.8272,0.4995,0.6352,0.625

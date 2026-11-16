@@ -1,0 +1,36 @@
+{
+  "node_count": 203769,
+  "edge_count": 234355,
+  "feature_count": 165,
+  "local_feature_count": 93,
+  "aggregated_feature_count": 72,
+  "timestep_count": 49,
+  "class_counts": {
+    "illicit": 4545,
+    "licit": 42019,
+    "unknown": 157205
+  },
+  "labeled_and_unknown_counts": {
+    "labeled": 46564,
+    "unknown": 157205
+  },
+  "development_and_test_counts": {
+    "development_labeled": 29894,
+    "development_illicit": 3462,
+    "development_licit": 26432,
+    "test_labeled": 16670,
+    "test_illicit": 1083,
+    "test_licit": 15587
+  },
+  "cross_timestep_edge_count": 0,
+  "duplicate_edge_count": 0,
+  "self_loop_count": 0,
+  "feature_data_type": "torch.float32",
+  "edge_index_data_type": "torch.int64",
+  "creation_timestamp": "2026-09-14T06:09:21.101230+00:00",
+  "source_filenames": [
+    "data/raw/elliptic_txs_classes.csv",
+    "data/raw/elliptic_txs_edgelist.csv",
+    "data/raw/elliptic_txs_features.csv"
+  ]
+}

@@ -1,0 +1,2 @@
+convert /data/project-corrected/presentation/Presentation_Corrected_Pilot.pptx as a Impress document -> /data/presentation-revision-preview/Presentation_Corrected_Pilot.pdf using filter : impress_pdf_Export
+Overwriting: /data/presentation-revision-preview/Presentation_Corrected_Pilot.pdf

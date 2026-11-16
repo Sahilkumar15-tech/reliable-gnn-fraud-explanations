@@ -1,0 +1,14 @@
+{
+  "nodes": 203769,
+  "edges": 234355,
+  "timesteps": 49,
+  "model_feature_columns": 165,
+  "class_counts": {
+    "unknown": 157205,
+    "2": 42019,
+    "1": 4545
+  },
+  "test_labelled": 16670,
+  "test_illicit": 1083,
+  "feature_semantics_note": "93 local / 72 aggregated is dataset documentation/schema; column counts alone do not establish semantic meaning"
+}

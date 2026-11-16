@@ -1,0 +1,12 @@
+metric,C0_value,C1_value,delta_C1_minus_C0,preferred_direction,is_improved
+precision,0.8548,0.752,-0.1028,Higher is better,False
+recall,0.5272,0.5235,-0.0037,Higher is better,False
+f1,0.6522,0.6173,-0.0349,Higher is better,False
+pr_auc,0.658,0.6116,-0.0464,Higher is better,False
+roc_auc,0.9083,0.9065,-0.0018,Higher is better,False
+mcc,0.6547,0.6067,-0.048,Higher is better,False
+balanced_accuracy,0.7605,0.7558,-0.0047,Higher is better,False
+false_positives,97.0,187.0,90.0,Lower is better,False
+false_negatives,512.0,516.0,4.0,Lower is better,False
+training_runtime_s,53.4343,26.9496,-26.4847,Lower is better,True
+inference_runtime_s,0.2853,0.268,-0.0173,Lower is better,True

@@ -1,0 +1,74 @@
+{
+  "verified": true,
+  "label": "Explanation consistency between imbalance conditions",
+  "description": "Cross-condition overlap between C0 (Standard BCE) and C1 (Class-Weighted BCE)",
+  "not_stability_or_model_reproducibility": true,
+  "tx_id": 5095686,
+  "matched_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "seed_count": 5,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 2,
+    "selected_edge_count": 1,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "available_edge_count": 2,
+  "selected_edge_count": 1,
+  "feature_consistency_mean": 0.6713286713286714,
+  "feature_consistency_std": 0.08863940951902821,
+  "edge_consistency_mean": 1.0,
+  "edge_consistency_std": 0.0,
+  "c0_full_graph_illicit_probability": 0.0005195771809667349,
+  "c1_full_graph_illicit_probability": 0.010305358096957207,
+  "probability_change_c1_minus_c0": 0.009785780915990472,
+  "c0_operational_prediction": 0,
+  "c1_operational_prediction": 0,
+  "operational_decision_changed": false,
+  "seed_details": [
+    {
+      "explainer_seed": 42,
+      "feature_consistency": 0.6666666666666666,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 43,
+      "feature_consistency": 0.5384615384615384,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 44,
+      "feature_consistency": 0.6666666666666666,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 45,
+      "feature_consistency": 0.6666666666666666,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 46,
+      "feature_consistency": 0.8181818181818182,
+      "edge_consistency": 1.0
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  }
+}

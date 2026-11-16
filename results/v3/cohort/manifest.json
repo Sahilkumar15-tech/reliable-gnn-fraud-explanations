@@ -1,0 +1,48 @@
+{
+  "project": "Reliable GNN Fraud Detection",
+  "project_version": "v3",
+  "model_version": "v3 all-feature",
+  "feature_mode": "all",
+  "status": "complete",
+  "mode": "smoke-test",
+  "cohort_size": 2,
+  "target_cohort_size": 2,
+  "selection_seed": 42,
+  "epochs": 30,
+  "conditions": [
+    "C0",
+    "C1",
+    "C2"
+  ],
+  "model_seeds": [
+    42,
+    123
+  ],
+  "explainer_seeds": [
+    42
+  ],
+  "expected_explanation_count": 12,
+  "selection_protocol": "Round-robin class x test timestep allocation (steps 35-49); only labeled held-out nodes; unlabeled excluded.",
+  "class_counts": {
+    "licit": 1,
+    "illicit": 1
+  },
+  "transactions": [
+    67546875,
+    70383882
+  ],
+  "graph_sha256": "4ac922f2a82a8d13406f2b4f01e671f8c164e9577d0a49f9b08c5ffb641c30c7",
+  "checkpoint_sha256": {
+    "C0/42": "c091077a33bb8191700cf33ffc705e44d1f3332c718aa7a52fb9615d7937c922",
+    "C0/123": "883d18eb22b455e648beed7f63d1dde1bc96209b10ec846b8f2f9928d41c9f86",
+    "C1/42": "76201e8d72633a046ea6737eb6c3cc89e5370714627579a411d83a8bc13150c9",
+    "C1/123": "ee50d91c68f96ed67a39441dec153003003c64f57c0da6455b9f7759666d8382",
+    "C2/42": "bc920f3d5775eace3303df871b176188622f66191d795edd49c81b8e046d70f5",
+    "C2/123": "69bbb0b31862ce43857513d5929e6518f1bb6cd89bdc0cdc355698a9b95cca13"
+  },
+  "timestamp_started": "2026-11-03T08:39:25.528067+00:00",
+  "limitations": "Descriptive stratified cohort. Does not claim broad population equivalence, statistical causality, or single-seed reliability. Unlabeled nodes excluded.",
+  "completed_explanation_count": 12,
+  "elapsed_seconds": 0.5922215999999025,
+  "timestamp_completed": "2026-11-03T08:39:26.123859+00:00"
+}

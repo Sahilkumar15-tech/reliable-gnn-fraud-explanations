@@ -1,0 +1,4 @@
+condition,gnn_method,pgx_method,cosine_similarity,spearman_r,spearman_p,jaccard_top10,gnn_top5,pgx_top5
+C0,GNNExplainer_new_api,GNNExplainer_validated,0.9975,0.9255,0.0,0.5385,"[19, 164, 20, 68, 61]","[67, 79, 164, 20, 157]"
+C1,GNNExplainer_new_api,GNNExplainer_validated,0.9972,0.9774,0.0,0.5385,"[154, 73, 74, 91, 155]","[73, 137, 156, 91, 155]"
+C2,GNNExplainer_new_api,GNNExplainer_validated,0.9988,0.953,0.0,0.6667,"[139, 158, 157, 62, 19]","[158, 139, 62, 157, 61]"

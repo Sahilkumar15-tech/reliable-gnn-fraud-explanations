@@ -1,0 +1,65 @@
+[
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/processed/elliptic_temporal_graphs.pt",
+    "restored_path": "data/processed/elliptic_temporal_graphs.pt",
+    "sha256": "4ac922f2a82a8d13406f2b4f01e671f8c164e9577d0a49f9b08c5ffb641c30c7",
+    "bytes": 143416671
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/raw/elliptic_txs_features.csv",
+    "restored_path": "data/raw/elliptic_txs_features.csv",
+    "sha256": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0",
+    "bytes": 689683771
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/raw/elliptic_txs_classes.csv",
+    "restored_path": "data/raw/elliptic_txs_classes.csv",
+    "sha256": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493",
+    "bytes": 3305144
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/raw/elliptic_txs_edgelist.csv",
+    "restored_path": "data/raw/elliptic_txs_edgelist.csv",
+    "sha256": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e",
+    "bytes": 4470584
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/processed/elliptic_full_graph.pt",
+    "restored_path": "data/processed/elliptic_full_graph.pt",
+    "sha256": "0c3f6b5d013255b3d80d91a1e942302cab652a31315c6b1f7c0100d979bd739a",
+    "bytes": 143946813
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/processed/elliptic_labeled_features.parquet",
+    "restored_path": "data/processed/elliptic_labeled_features.parquet",
+    "sha256": "7511a280144e880250956d4ee0d2311457e3a40a634c48eebe36e30dd62416f0",
+    "bytes": 25475748
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/processed/graph_metadata.json",
+    "restored_path": "data/processed/graph_metadata.json",
+    "sha256": "188dc78aa9d58037c283f279406724fc24a674e575310d9b76d5ec503bb85fcc",
+    "bytes": 964
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/processed/node_id_mapping.csv",
+    "restored_path": "data/processed/node_id_mapping.csv",
+    "sha256": "3359bde063357b0258acb246c53e8bf1bd1d73d79b9684e037a8ba0c47913ee8",
+    "bytes": 4598119
+  },
+  {
+    "source_upload": "sahil.zip (earlier supplied archive)",
+    "zip_member": "data/processed/temporal_masks.pt",
+    "restored_path": "data/processed/temporal_masks.pt",
+    "sha256": "028c7b9bedb78041dca50670b40aa9233cdd784c267f7cce545d4a0c5a86fff9",
+    "bytes": 2041269
+  }
+]

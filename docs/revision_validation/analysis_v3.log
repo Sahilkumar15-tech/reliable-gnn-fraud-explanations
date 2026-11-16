@@ -1,0 +1,6 @@
+/data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Saved actual completed-run summaries: /data/project-corrected/results/v3/analysis
+/data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Saved actual temporal window metrics: /data/project-corrected/results/v3/analysis/temporal_windows.csv

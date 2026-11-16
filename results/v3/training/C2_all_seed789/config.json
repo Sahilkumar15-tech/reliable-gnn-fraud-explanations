@@ -1,0 +1,34 @@
+{
+  "gnn": {
+    "model_name": "GraphSAGE",
+    "in_channels": 165,
+    "hidden_channels": 128,
+    "out_channels": 1,
+    "num_layers": 2,
+    "aggregator": "mean",
+    "aggr": "mean",
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 100,
+    "early_stopping_patience": 15
+  },
+  "condition": "C2",
+  "seed": 789,
+  "feature_mode": "all",
+  "selection_steps": [
+    1,
+    31
+  ],
+  "validation_steps": [
+    32,
+    34
+  ],
+  "test_steps": [
+    35,
+    49
+  ],
+  "threshold_search": "exact",
+  "selection_pos_weight": null,
+  "final_pos_weight": null
+}

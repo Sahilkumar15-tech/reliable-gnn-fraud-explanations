@@ -1,0 +1,147 @@
+{
+  "input_fingerprint": "d4f2c9cda4e9ff3e6e5145cbaf87ba2710adc455a2fd6563769c92844d20aa80",
+  "feature_fidelity": {
+    "scope": "target-node features; unchanged neighbours and edges",
+    "baseline": "zero ablation; may be out of distribution",
+    "preservation_gap": 0.015204735100269318,
+    "removal_drop": -0.056346566416323185
+  },
+  "verified": true,
+  "method": "GNNExplainer",
+  "condition": "C0",
+  "model_seed": 42,
+  "explainer_seed": 42,
+  "epochs": 200,
+  "tx_id": 199945135,
+  "timestep": 36,
+  "dataset_label": 0,
+  "dataset_label_name": "Licit",
+  "full_graph_illicit_probability": 0.06662213057279587,
+  "local_two_hop_illicit_probability": 0.06662213057279587,
+  "local_approximation_absolute_error": 0.0,
+  "operational_threshold": 0.6599999999999999,
+  "operational_prediction": 0,
+  "explainer_target_native_class": 0,
+  "original_target_confidence": 0.9333778694272041,
+  "retained_evidence_target_confidence": 0.7804066091775894,
+  "removed_evidence_target_confidence": 0.99568235501647,
+  "preservation_gap": 0.15297126024961472,
+  "removal_drop": -0.06230448558926582,
+  "edge_fidelity_preservation_gap": 0.15297126024961472,
+  "edge_fidelity_removal_drop": -0.06230448558926582,
+  "two_hop_node_count": 3,
+  "two_hop_edge_count": 2,
+  "available_edge_count": 2,
+  "selected_edge_count": 1,
+  "edge_sparsity": 0.5,
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "feature_sparsity": 0.9393939393939394,
+  "top_k_features": 10,
+  "top_k_edges": 1,
+  "runtime_seconds": 2.9762088999996195,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 2,
+    "selected_edge_count": 1,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "top_features": [
+    {
+      "feature_index": 1,
+      "feature_name": "feature_2",
+      "group": "local",
+      "importance": 0.7425244450569153,
+      "value": -0.05845215544104576
+    },
+    {
+      "feature_index": 4,
+      "feature_name": "feature_5",
+      "group": "local",
+      "importance": 0.6862654089927673,
+      "value": -0.04387454688549042
+    },
+    {
+      "feature_index": 14,
+      "feature_name": "feature_15",
+      "group": "local",
+      "importance": 0.6809046864509583,
+      "value": -0.013281614519655704
+    },
+    {
+      "feature_index": 61,
+      "feature_name": "feature_62",
+      "group": "local",
+      "importance": 0.6792819499969482,
+      "value": 0.9234730005264282
+    },
+    {
+      "feature_index": 163,
+      "feature_name": "feature_164",
+      "group": "aggregated",
+      "importance": 0.6617927551269531,
+      "value": 1.5196995735168457
+    },
+    {
+      "feature_index": 68,
+      "feature_name": "feature_69",
+      "group": "local",
+      "importance": 0.6612898707389832,
+      "value": 0.9231101274490356
+    },
+    {
+      "feature_index": 136,
+      "feature_name": "feature_137",
+      "group": "aggregated",
+      "importance": 0.6470102071762085,
+      "value": 0.5023840069770813
+    },
+    {
+      "feature_index": 164,
+      "feature_name": "feature_165",
+      "group": "aggregated",
+      "importance": 0.6358547806739807,
+      "value": 1.5213994979858398
+    },
+    {
+      "feature_index": 158,
+      "feature_name": "feature_159",
+      "group": "aggregated",
+      "importance": 0.6313645243644714,
+      "value": -0.9785560369491577
+    },
+    {
+      "feature_index": 67,
+      "feature_name": "feature_68",
+      "group": "local",
+      "importance": 0.622962474822998,
+      "value": 0.9235162734985352
+    }
+  ],
+  "top_edges": [
+    {
+      "source_tx_id": 198793587,
+      "target_tx_id": 199945135,
+      "importance": 0.9483438730239868
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  },
+  "interpretation_notes": [
+    "The operational decision uses the validation-tuned threshold on the full graph.",
+    "GNNExplainer targets the model's native binary output boundary at 0.5.",
+    "Preservation gap = abs(original target confidence - retained-evidence target confidence). Lower is better.",
+    "Removal drop = original target confidence - confidence after removing evidence. A larger positive drop indicates influential evidence.",
+    "This single explanation is not a stability or model-seed reproducibility result."
+  ]
+}

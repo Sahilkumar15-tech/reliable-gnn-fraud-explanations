@@ -1,0 +1,44 @@
+.....................F.................................................. [ 47%]
+........................................................................ [ 94%]
+........                                                                 [100%]
+=================================== FAILURES ===================================
+___________________ test_04_model_randomization_sanity_check ___________________
+tests/test_explain.py:204: in test_04_model_randomization_sanity_check
+    assert mean_sp_ss - mean_sp_tr >= 0.15, "Rank sensitivity gap below declared acceptance criterion"
+E   AssertionError: Rank sensitivity gap below declared acceptance criterion
+E   assert (0.5026615553121578 - 0.4039355648759117) >= 0.15
+----------------------------- Captured stdout call -----------------------------
+
+[Test 4] Observed Top-10 Jaccard: Trained-vs-Random = 0.1016, Seed-vs-Seed = 0.6959, Gap = 0.5943
+[Test 4] Observed Mean Spearman: Trained-vs-Random = 0.4039, Seed-vs-Seed = 0.5027, Gap = 0.0987
+=============================== warnings summary ===============================
+../project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491
+  /data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+tests/test_explain.py: 185 warnings
+tests/test_graphsage_training.py: 60 warnings
+tests/test_integrity_fixes.py: 116 warnings
+tests/test_investigation_suite.py: 40 warnings
+tests/test_weighted_bce_training.py: 60 warnings
+  /data/project-review-venv/lib64/python3.13/site-packages/torch_geometric/inspector.py:433: DeprecationWarning: Failing to pass a value to the 'type_params' parameter of 'typing._eval_type' is deprecated, as it leads to incorrect behaviour when calling typing._eval_type on a stringified annotation that references a PEP 695 type parameter. It will be disallowed in Python 3.15.
+    return typing._eval_type(value, _globals, None)  # type: ignore
+
+tests/test_integrity_fixes.py::test_confusion_counts[y0-p0-expected0]
+tests/test_integrity_fixes.py::test_confusion_counts[y0-p0-expected0]
+tests/test_integrity_fixes.py::test_confusion_counts[y1-p1-expected1]
+tests/test_integrity_fixes.py::test_confusion_counts[y1-p1-expected1]
+tests/test_integrity_fixes.py::test_undefined_auc_not_chance
+tests/test_integrity_fixes.py::test_undefined_auc_not_chance
+  /data/project-review-venv/lib64/python3.13/site-packages/sklearn/metrics/_classification.py:614: UserWarning: A single label was found in 'y_true' and 'y_pred'. For the confusion matrix to have the correct shape, use the 'labels' parameter to pass all known labels.
+    warnings.warn(
+
+tests/test_integrity_fixes.py::test_confusion_counts[y0-p0-expected0]
+tests/test_integrity_fixes.py::test_undefined_auc_not_chance
+  /data/project-review-venv/lib64/python3.13/site-packages/sklearn/metrics/_ranking.py:1192: UserWarning: No positive class found in y_true, recall is set to one for all thresholds.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_explain.py::test_04_model_randomization_sanity_check - Asse...
+1 failed, 151 passed, 470 warnings in 423.34s (0:07:03)

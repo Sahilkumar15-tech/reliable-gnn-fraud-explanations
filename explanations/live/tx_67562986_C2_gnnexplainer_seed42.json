@@ -1,0 +1,121 @@
+{
+  "verified": true,
+  "method": "GNNExplainer",
+  "condition": "C2",
+  "model_seed": 42,
+  "explainer_seed": 42,
+  "epochs": 200,
+  "tx_id": 67562986,
+  "timestep": 35,
+  "dataset_label": 0,
+  "dataset_label_name": "Licit",
+  "full_graph_illicit_probability": 0.2724197804927826,
+  "local_two_hop_illicit_probability": 0.2724197804927826,
+  "local_approximation_absolute_error": 0.0,
+  "operational_threshold": 0.6399999999999999,
+  "operational_prediction": 0,
+  "explainer_target_native_class": 0,
+  "original_target_confidence": 0.7275802195072174,
+  "retained_evidence_target_confidence": 0.7918277382850647,
+  "removed_evidence_target_confidence": 0.5199726819992065,
+  "preservation_gap": 0.06424751877784729,
+  "removal_drop": 0.20760753750801086,
+  "edge_fidelity_preservation_gap": 0.06424751877784729,
+  "edge_fidelity_removal_drop": 0.20760753750801086,
+  "two_hop_node_count": 13,
+  "two_hop_edge_count": 13,
+  "available_edge_count": 13,
+  "selected_edge_count": 3,
+  "edge_sparsity": 0.7692307692307692,
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "feature_sparsity": 0.9393939393939394,
+  "top_k_features": 10,
+  "top_k_edges": 3,
+  "runtime_seconds": 16.26788020133972,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 13,
+    "selected_edge_count": 3,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "top_features": [
+    {
+      "feature_index": 140,
+      "importance": 0.817599356174469
+    },
+    {
+      "feature_index": 55,
+      "importance": 0.7788766026496887
+    },
+    {
+      "feature_index": 31,
+      "importance": 0.7643505334854126
+    },
+    {
+      "feature_index": 25,
+      "importance": 0.7621352076530457
+    },
+    {
+      "feature_index": 110,
+      "importance": 0.7615368366241455
+    },
+    {
+      "feature_index": 68,
+      "importance": 0.7599520087242126
+    },
+    {
+      "feature_index": 39,
+      "importance": 0.7595836520195007
+    },
+    {
+      "feature_index": 20,
+      "importance": 0.7581217885017395
+    },
+    {
+      "feature_index": 12,
+      "importance": 0.7568202614784241
+    },
+    {
+      "feature_index": 134,
+      "importance": 0.7554205060005188
+    }
+  ],
+  "top_edges": [
+    {
+      "edge_index": 5444,
+      "source": 1736,
+      "target": 83,
+      "importance": 0.9254328012466431
+    },
+    {
+      "edge_index": 148,
+      "source": 83,
+      "target": 274,
+      "importance": 0.9233375191688538
+    },
+    {
+      "edge_index": 2423,
+      "source": 3066,
+      "target": 274,
+      "importance": 0.9161011576652527
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.6.1"
+  },
+  "interpretation_notes": [
+    "GNNExplainer on C2 (model_seed=42) explainer_seed=42",
+    "tx 67562986 at ts 35, label: Licit",
+    "Illicit prob: 0.2724 (threshold=0.6399999999999999)",
+    "Preservation gap: 0.0642, Removal drop: 0.2076",
+    "Edge sparsity: 0.7692, Feature sparsity: 0.9394"
+  ]
+}

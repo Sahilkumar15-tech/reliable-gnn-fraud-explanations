@@ -1,0 +1,2 @@
+model,condition,seed,feature_mode,tuned_threshold,training_seconds,protocol,precision,recall,f1,pr_auc,roc_auc,mcc,balanced_accuracy,threshold,tp,fp,fn,tn,total
+rf_unweighted,rf_unweighted,1011,all,0.3742831484892059,16.21453670000028,v3_exact_threshold_train_only_weight,0.8431163287086446,0.7294552169898431,0.7821782178217822,0.7946090995235948,0.9295695959905979,0.7704901151134117,0.8600121404767012,0.3742831484892059,790,147,293,15440,16670

@@ -1,0 +1,23 @@
+[
+  {
+    "condition": "C0",
+    "records": 26,
+    "unique_transactions": 26,
+    "constant_edge_masks": 24,
+    "one_edge_masks": 6
+  },
+  {
+    "condition": "C1",
+    "records": 26,
+    "unique_transactions": 26,
+    "constant_edge_masks": 23,
+    "one_edge_masks": 6
+  },
+  {
+    "condition": "C2",
+    "records": 26,
+    "unique_transactions": 26,
+    "constant_edge_masks": 23,
+    "one_edge_masks": 6
+  }
+]

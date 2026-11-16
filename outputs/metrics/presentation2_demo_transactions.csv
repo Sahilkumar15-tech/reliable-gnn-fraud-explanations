@@ -1,0 +1,4 @@
+demo_role,txId,timestep,true_label,c0_probability,c1_probability,c0_prediction,c1_prediction
+Illicit correctly detected by both,6245395,40,1,0.999878,0.999998,1,1
+C0/C1 decision differs,199945135,36,0,0.066622,0.976237,0,1
+Licit correctly classified by both,69016047,35,0,0.010578,0.016623,0,0

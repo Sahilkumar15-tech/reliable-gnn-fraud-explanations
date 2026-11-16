@@ -1,0 +1,4 @@
+comparison,statistic,p_value,significant_p05,metric
+C0 vs C1,0.0,0.0077,True,f1_score
+C0 vs C2,0.0,0.0117,True,f1_score
+C1 vs C2,13.0,0.2604,False,f1_score

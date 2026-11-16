@@ -1,0 +1,135 @@
+{
+  "verified": true,
+  "label": "GNNExplainer run-to-run stability on one trained model checkpoint",
+  "not_model_seed_reproducibility": true,
+  "tx_id": 67603017,
+  "condition": "C0",
+  "model_seed": 42,
+  "explainer_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "run_count": 5,
+  "pair_count": 10,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 1,
+    "selected_edge_count": 1,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "available_edge_count": 1,
+  "selected_edge_count": 1,
+  "feature_stability_mean": 0.8272727272727274,
+  "feature_stability_std": 0.12931265632334468,
+  "edge_stability_mean": 1.0,
+  "edge_stability_std": 0.0,
+  "preservation_gap_mean": 0.0,
+  "preservation_gap_std": 0.0,
+  "removal_drop_mean": 0.0503351092338562,
+  "removal_drop_std": 0.0,
+  "feature_sparsity_mean": 0.9393939393939394,
+  "feature_sparsity_std": 0.0,
+  "edge_sparsity_mean": 0.0,
+  "edge_sparsity_std": 0.0,
+  "runtime_seconds_mean": 0.7535163000001376,
+  "runtime_seconds_std": 0.022323882325916776,
+  "pairwise_comparisons": [
+    {
+      "pair": [
+        42,
+        43
+      ],
+      "feature_jaccard": 0.8181818181818182,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        42,
+        44
+      ],
+      "feature_jaccard": 1.0,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        42,
+        45
+      ],
+      "feature_jaccard": 1.0,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        42,
+        46
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        43,
+        44
+      ],
+      "feature_jaccard": 0.8181818181818182,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        43,
+        45
+      ],
+      "feature_jaccard": 0.8181818181818182,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        43,
+        46
+      ],
+      "feature_jaccard": 0.8181818181818182,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        44,
+        45
+      ],
+      "feature_jaccard": 1.0,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        44,
+        46
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": 1.0
+    },
+    {
+      "pair": [
+        45,
+        46
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": 1.0
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  }
+}

@@ -1,0 +1,7 @@
+/data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+condition  predictions_match_saved_6dp  max_abs_probability_difference  precision   recall       f1   pr_auc  roc_auc      mcc  balanced_accuracy  threshold  tp  fp  fn    tn  total
+       C0                        False                    6.346893e-07   0.854790 0.527239 0.652199 0.657975 0.908304 0.654744           0.760508       0.66 571  97 512 15490  16670
+       C1                        False                    6.352615e-07   0.751989 0.523546 0.617311 0.611645 0.906501 0.606708           0.755774       0.91 567 187 516 15400  16670
+       C2                        False                    6.072865e-07   0.827217 0.499538 0.622913 0.635160 0.908228 0.624956           0.746144       0.64 541 113 542 15474  16670
+FAIL: inspect environment, graphs and checkpoints before trusting reproduction

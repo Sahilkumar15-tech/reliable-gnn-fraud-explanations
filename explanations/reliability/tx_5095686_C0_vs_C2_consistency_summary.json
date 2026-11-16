@@ -1,0 +1,60 @@
+{
+  "verified": true,
+  "label": "Cross-condition: C0 vs C2",
+  "tx_id": 5095686,
+  "condition_a": "C0",
+  "condition_b": "C2",
+  "feature_overlap_jaccard": 0.6666666666666666,
+  "edge_overlap_jaccard": 0.0,
+  "prob_a": 0.0005195771809667349,
+  "prob_b": 0.07918688654899597,
+  "prediction_a": 0,
+  "prediction_b": 0,
+  "prediction_agreement": true,
+  "preservation_gap_a": 0.00011927285231649876,
+  "preservation_gap_b": 0.04810205101966858,
+  "removal_drop_a": 0.005269157001748681,
+  "removal_drop_b": 0.15075315535068512,
+  "top_features_a": [
+    88,
+    4,
+    13,
+    137,
+    160,
+    154,
+    147,
+    139,
+    161,
+    136
+  ],
+  "top_features_b": [
+    13,
+    160,
+    4,
+    88,
+    136,
+    140,
+    161,
+    154,
+    113,
+    147
+  ],
+  "shared_features": [
+    4,
+    13,
+    88,
+    136,
+    147,
+    154,
+    160,
+    161
+  ],
+  "unique_to_a": [
+    137,
+    139
+  ],
+  "unique_to_b": [
+    113,
+    140
+  ]
+}

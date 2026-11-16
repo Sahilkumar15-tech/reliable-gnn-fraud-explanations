@@ -1,0 +1,2 @@
+condition,seed,feature_mode,tuned_threshold,precision,recall,f1,pr_auc,roc_auc,mcc,tp,fp,fn,tn,training_seconds,best_epoch,protocol,selection_pos_weight,final_pos_weight,threshold_source,threshold_transfer_limitation
+C2,456,all,0.6341866850852966,0.8237037037037037,0.5133887349953832,0.6325369738339022,0.638204753026976,0.9098842993732317,0.6323986842825436,556,119,527,15468,62.0,17,v3_exact_threshold_train_only_weight,,,validation steps 32-34 on selection model,threshold transferred to full-development refit; not calibrated on test

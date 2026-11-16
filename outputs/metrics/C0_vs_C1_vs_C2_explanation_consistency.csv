@@ -1,0 +1,4 @@
+comparison,cosine_similarity,spearman_r,spearman_p,jaccard_top10,top5_overlap_ratio,method_A,method_B
+C0_vs_C1,0.7273,0.5882,0.0,0.0,0.0,GNNExplainer_new_api,GNNExplainer_new_api
+C0_vs_C2,0.9602,0.8638,0.0,0.5385,0.2,GNNExplainer_new_api,GNNExplainer_new_api
+C1_vs_C2,0.6838,0.536,0.0,0.0,0.0,GNNExplainer_new_api,GNNExplainer_new_api

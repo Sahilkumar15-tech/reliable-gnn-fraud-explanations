@@ -1,0 +1,101 @@
+# HISTORICAL PLANNING REFERENCE, not the executed v3 configuration.
+# The current runners do not parse this YAML. See src/config.py, runner CLI,
+# results/v3/study_manifest.json and per-run config.json for executed settings.
+# Planned rolling folds, MLP and cohort/PG settings below are not completed runs.
+# Configuration for Reliable Explainable GNN Fraud Detection
+# Research Project: Reliability of Post-Hoc Explanations in Imbalance-Corrected GNNs
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  classes_file: "data/raw/elliptic_txs_classes.csv"
+  edgelist_file: "data/raw/elliptic_txs_edgelist.csv"
+  features_file: "data/raw/elliptic_txs_features.csv"
+  models_dir: "models/checkpoints"
+  outputs_dir: "outputs"
+  metrics_dir: "outputs/metrics"
+  plots_dir: "outputs/plots"
+  logs_dir: "outputs/logs"
+  explanations_dir: "explanations"
+
+dataset:
+  total_timesteps: 49
+  num_features: 165
+  local_features: 93
+  aggregated_features: 72
+  label_mapping:
+    "1": 1        # Illicit
+    "2": 0        # Licit
+    "unknown": -1 # Unlabelled
+
+temporal_splits:
+  train_steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]
+  test_steps: [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+  rolling_validation_folds:
+    - name: "Fold 1"
+      train_range: [1, 24]
+      val_range: [25, 28]
+    - name: "Fold 2"
+      train_range: [1, 28]
+      val_range: [29, 31]
+    - name: "Fold 3"
+      train_range: [1, 31]
+      val_range: [32, 34]
+
+random_seeds: [42, 123, 456, 789, 1011]
+
+conditions:
+  C0:
+    name: "Standard BCE"
+    description: "Unweighted binary cross-entropy loss baseline"
+    loss_type: "bce"
+  C1:
+    name: "Class-Weighted BCE"
+    description: "Binary cross-entropy inversely weighted by class frequencies"
+    loss_type: "weighted_bce"
+    pos_weight: "auto"
+  C2:
+    name: "Focal Loss"
+    description: "Focal loss modulating down easy negative samples"
+    loss_type: "focal"
+    gamma: 2.0
+    alpha: 0.75
+
+gnn:
+  model_name: "GraphSAGE"
+  in_channels: 165
+  hidden_channels: 128
+  out_channels: 1
+  num_layers: 2
+  aggregator: "mean"
+  dropout: 0.3
+  lr: 0.001
+  weight_decay: 0.0001
+  epochs: 100
+  patience: 15
+
+baselines:
+  random_forest:
+    n_estimators: 100
+    max_depth: 15
+    class_weight: "balanced"
+    random_state: 42
+  logistic_regression:
+    max_iter: 1000
+    class_weight: "balanced"
+    random_state: 42
+  mlp:
+    hidden_layer_sizes: [128, 64]
+    max_iter: 100
+    random_state: 42
+
+explainers:
+  cohort_sample_size: 400
+  top_k_edges: [5, 10, 20]
+  noise_sigma: 0.05
+  gnn_explainer:
+    epochs: 200
+    lr: 0.01
+  pg_explainer:
+    epochs: 30
+    lr: 0.003

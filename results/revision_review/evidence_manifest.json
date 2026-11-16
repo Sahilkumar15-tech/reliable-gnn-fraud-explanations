@@ -1,0 +1,13 @@
+{
+  "scope": "saved prediction arithmetic only; no real-data model forward pass",
+  "input_sha256": {
+    "outputs/metrics/graphsage_C0_seed42_predictions.csv": "59fdbe3e1b721cdb0833ce885fe489bc8345e958bde84a2ea36c26bac975ab39",
+    "outputs/metrics/graphsage_C0_seed42_results.csv": "e465ecea1aab12a34983d84a6ad5f3e89837d4cf7d828888400c1327cc3268ca",
+    "outputs/metrics/graphsage_C1_seed42_predictions.csv": "21093f7b0fb70539d145f94c94df147ecb2f11b62d915c8cd61f2bf171c25e77",
+    "outputs/metrics/graphsage_C1_seed42_results.csv": "9ccf627108a813f3cc28a56aced1c3206966d07b7711d0bd7e7a9cf452458824",
+    "outputs/metrics/graphsage_C2_seed42_predictions.csv": "ce7626c5ec4c95006c077c3424b81dcf5f8996048a226299ef5d9d7af91712d0",
+    "outputs/metrics/graphsage_C2_seed42_results.csv": "9f67d3f06b88ab5ea722b05e9564e569db17273e70eef2a8d3fff587dd6f9e43"
+  },
+  "historical_thresholds_preserved": true,
+  "independent_check": "F1 recomputed directly from boolean TP/FP/FN"
+}

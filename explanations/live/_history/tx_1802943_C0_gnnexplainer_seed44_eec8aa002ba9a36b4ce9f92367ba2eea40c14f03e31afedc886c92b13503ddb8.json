@@ -1,0 +1,134 @@
+{
+  "verified": true,
+  "method": "GNNExplainer",
+  "condition": "C0",
+  "model_seed": 42,
+  "explainer_seed": 44,
+  "epochs": 200,
+  "tx_id": 1802943,
+  "timestep": 35,
+  "dataset_label": -1,
+  "dataset_label_name": "Unknown",
+  "full_graph_illicit_probability": 0.0017272111726924777,
+  "local_two_hop_illicit_probability": 0.0017272111726924777,
+  "local_approximation_absolute_error": 0.0,
+  "operational_threshold": 0.6599999999999999,
+  "operational_prediction": 0,
+  "explainer_target_native_class": 0,
+  "original_target_confidence": 0.9982727888273075,
+  "retained_evidence_target_confidence": 0.9982727888273075,
+  "removed_evidence_target_confidence": 0.9982727888273075,
+  "preservation_gap": 0.0,
+  "removal_drop": 0.0,
+  "edge_fidelity_preservation_gap": 0.0,
+  "edge_fidelity_removal_drop": 0.0,
+  "two_hop_node_count": 1,
+  "two_hop_edge_count": 0,
+  "available_edge_count": 0,
+  "selected_edge_count": 0,
+  "edge_sparsity": 1.0,
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "feature_sparsity": 0.9393939393939394,
+  "top_k_features": 10,
+  "top_k_edges": 0,
+  "runtime_seconds": 2.5872526000002836,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 0,
+    "selected_edge_count": 0,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "top_features": [
+    {
+      "feature_index": 130,
+      "feature_name": "feature_131",
+      "group": "aggregated",
+      "importance": 0.8097138404846191,
+      "value": 3.7479898929595947
+    },
+    {
+      "feature_index": 154,
+      "feature_name": "feature_155",
+      "group": "aggregated",
+      "importance": 0.8080238699913025,
+      "value": 2.3406732082366943
+    },
+    {
+      "feature_index": 12,
+      "feature_name": "feature_13",
+      "group": "local",
+      "importance": 0.7802699208259583,
+      "value": 2.4153249263763428
+    },
+    {
+      "feature_index": 88,
+      "feature_name": "feature_89",
+      "group": "local",
+      "importance": 0.7712444067001343,
+      "value": 1.6063225269317627
+    },
+    {
+      "feature_index": 11,
+      "feature_name": "feature_12",
+      "group": "local",
+      "importance": 0.5175177454948425,
+      "value": 2.1367287635803223
+    },
+    {
+      "feature_index": 131,
+      "feature_name": "feature_132",
+      "group": "aggregated",
+      "importance": 0.46767657995224,
+      "value": 0.9588660001754761
+    },
+    {
+      "feature_index": 32,
+      "feature_name": "feature_33",
+      "group": "local",
+      "importance": 0.1714177280664444,
+      "value": 2.6653075218200684
+    },
+    {
+      "feature_index": 91,
+      "feature_name": "feature_92",
+      "group": "local",
+      "importance": 0.16858609020709991,
+      "value": 0.15626566112041473
+    },
+    {
+      "feature_index": 105,
+      "feature_name": "feature_106",
+      "group": "aggregated",
+      "importance": 0.16361233592033386,
+      "value": -0.12742777168750763
+    },
+    {
+      "feature_index": 64,
+      "feature_name": "feature_65",
+      "group": "local",
+      "importance": 0.1619359850883484,
+      "value": -0.17265506088733673
+    }
+  ],
+  "top_edges": [],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  },
+  "interpretation_notes": [
+    "The operational decision uses the validation-tuned threshold on the full graph.",
+    "GNNExplainer targets the model's native binary output boundary at 0.5.",
+    "Preservation gap = abs(original target confidence - retained-evidence target confidence). Lower is better.",
+    "Removal drop = original target confidence - confidence after removing evidence. A larger positive drop indicates influential evidence.",
+    "This single explanation is not a stability or model-seed reproducibility result."
+  ]
+}

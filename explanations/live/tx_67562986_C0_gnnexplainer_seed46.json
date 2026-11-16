@@ -1,0 +1,121 @@
+{
+  "verified": true,
+  "method": "GNNExplainer",
+  "condition": "C0",
+  "model_seed": 42,
+  "explainer_seed": 46,
+  "epochs": 200,
+  "tx_id": 67562986,
+  "timestep": 35,
+  "dataset_label": 0,
+  "full_graph_illicit_probability": 0.0643911212682724,
+  "local_two_hop_illicit_probability": 0.0643911212682724,
+  "local_approximation_absolute_error": 0.0,
+  "explainer_target_native_class": 0,
+  "operational_threshold": 0.6599999999999999,
+  "operational_prediction": 0,
+  "two_hop_node_count": 4,
+  "two_hop_edge_count": 3,
+  "runtime_seconds": 2.2141885999990336,
+  "top_k_features": 10,
+  "top_k_edges": 3,
+  "edge_sparsity": 0.0,
+  "edge_fidelity_preservation_gap": 0.0,
+  "edge_fidelity_removal_drop": 0.08647346496582031,
+  "top_features": [
+    {
+      "feature_index": 98,
+      "feature_name": "feature_99",
+      "group": "aggregated",
+      "importance": 0.7195578217506409,
+      "value": 2.532288074493408
+    },
+    {
+      "feature_index": 140,
+      "feature_name": "feature_141",
+      "group": "aggregated",
+      "importance": 0.7186926603317261,
+      "value": 1.3407326936721802
+    },
+    {
+      "feature_index": 56,
+      "feature_name": "feature_57",
+      "group": "local",
+      "importance": 0.7182711958885193,
+      "value": 2.9373433589935303
+    },
+    {
+      "feature_index": 55,
+      "feature_name": "feature_56",
+      "group": "local",
+      "importance": 0.7050543427467346,
+      "value": 2.939462423324585
+    },
+    {
+      "feature_index": 12,
+      "feature_name": "feature_13",
+      "group": "local",
+      "importance": 0.6925478577613831,
+      "value": 2.4153249263763428
+    },
+    {
+      "feature_index": 104,
+      "feature_name": "feature_105",
+      "group": "aggregated",
+      "importance": 0.686884343624115,
+      "value": -2.9502100944519043
+    },
+    {
+      "feature_index": 134,
+      "feature_name": "feature_135",
+      "group": "aggregated",
+      "importance": 0.6741691827774048,
+      "value": 1.0637874603271484
+    },
+    {
+      "feature_index": 133,
+      "feature_name": "feature_134",
+      "group": "aggregated",
+      "importance": 0.6711246967315674,
+      "value": 1.0642045736312866
+    },
+    {
+      "feature_index": 139,
+      "feature_name": "feature_140",
+      "group": "aggregated",
+      "importance": 0.6704338192939758,
+      "value": 1.3420029878616333
+    },
+    {
+      "feature_index": 39,
+      "feature_name": "feature_40",
+      "group": "local",
+      "importance": 0.667608916759491,
+      "value": -0.22721543908119202
+    }
+  ],
+  "top_edges": [
+    {
+      "source_tx_id": 67611122,
+      "target_tx_id": 67562986,
+      "importance": 0.9690526127815247
+    },
+    {
+      "source_tx_id": 69598371,
+      "target_tx_id": 70352984,
+      "importance": 0.9283456206321716
+    },
+    {
+      "source_tx_id": 70352984,
+      "target_tx_id": 67562986,
+      "importance": 0.07026737928390503
+    }
+  ],
+  "interpretation_notes": [
+    "The operational decision uses the validation-tuned threshold.",
+    "GNNExplainer targets the model's native binary output boundary at 0.5.",
+    "Preservation gap is lower when retained important edges preserve target confidence.",
+    "Removal drop is higher when removing important edges reduces target confidence.",
+    "This single explanation is not a stability or model-seed reproducibility result."
+  ]
+}

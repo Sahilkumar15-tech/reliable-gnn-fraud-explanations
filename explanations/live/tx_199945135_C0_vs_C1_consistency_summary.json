@@ -1,0 +1,121 @@
+{
+  "verified": true,
+  "label": "Explanation consistency between imbalance conditions",
+  "description": "Cross-condition overlap between C0 and C1 for matched explainer seeds",
+  "not_stability_or_model_reproducibility": true,
+  "tx_id": 199945135,
+  "model_version": "v3 all-feature",
+  "feature_mode": "all",
+  "C0_checkpoint_sha256": "c091077a33bb8191700cf33ffc705e44d1f3332c718aa7a52fb9615d7937c922",
+  "C1_checkpoint_sha256": "76201e8d72633a046ea6737eb6c3cc89e5370714627579a411d83a8bc13150c9",
+  "condition_pair": [
+    "C0",
+    "C1"
+  ],
+  "matched_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "seed_count": 5,
+  "feature_consistency_mean": 0.010526315789473684,
+  "feature_consistency_std": 0.021052631578947364,
+  "feature_consistency_min": 0.0,
+  "feature_consistency_max": 0.05263157894736842,
+  "edge_consistency_mean": 1.0,
+  "edge_consistency_std": 0.0,
+  "edge_consistency_min": 1.0,
+  "edge_consistency_max": 1.0,
+  "undefined_feature_seed_count": 0,
+  "undefined_edge_seed_count": 0,
+  "seed_details": [
+    {
+      "explainer_seed": 42,
+      "feature_consistency": 0.05263157894736842,
+      "edge_consistency": 1.0,
+      "feature_status": "valid",
+      "edge_status": "valid"
+    },
+    {
+      "explainer_seed": 43,
+      "feature_consistency": 0.0,
+      "edge_consistency": 1.0,
+      "feature_status": "valid",
+      "edge_status": "valid"
+    },
+    {
+      "explainer_seed": 44,
+      "feature_consistency": 0.0,
+      "edge_consistency": 1.0,
+      "feature_status": "valid",
+      "edge_status": "valid"
+    },
+    {
+      "explainer_seed": 45,
+      "feature_consistency": 0.0,
+      "edge_consistency": 1.0,
+      "feature_status": "valid",
+      "edge_status": "valid"
+    },
+    {
+      "explainer_seed": 46,
+      "feature_consistency": 0.0,
+      "edge_consistency": 1.0,
+      "feature_status": "valid",
+      "edge_status": "valid"
+    }
+  ],
+  "paired_probabilities": [
+    {
+      "explainer_seed": 42,
+      "C0": 0.0705995261669159,
+      "C1": 0.976652979850769,
+      "probability_difference_right_minus_left": 0.9060534536838531,
+      "C0_decision": 0,
+      "C1_decision": 1
+    },
+    {
+      "explainer_seed": 43,
+      "C0": 0.0705995261669159,
+      "C1": 0.976652979850769,
+      "probability_difference_right_minus_left": 0.9060534536838531,
+      "C0_decision": 0,
+      "C1_decision": 1
+    },
+    {
+      "explainer_seed": 44,
+      "C0": 0.0705995261669159,
+      "C1": 0.976652979850769,
+      "probability_difference_right_minus_left": 0.9060534536838531,
+      "C0_decision": 0,
+      "C1_decision": 1
+    },
+    {
+      "explainer_seed": 45,
+      "C0": 0.0705995261669159,
+      "C1": 0.976652979850769,
+      "probability_difference_right_minus_left": 0.9060534536838531,
+      "C0_decision": 0,
+      "C1_decision": 1
+    },
+    {
+      "explainer_seed": 46,
+      "C0": 0.0705995261669159,
+      "C1": 0.976652979850769,
+      "probability_difference_right_minus_left": 0.9060534536838531,
+      "C0_decision": 0,
+      "C1_decision": 1
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  }
+}

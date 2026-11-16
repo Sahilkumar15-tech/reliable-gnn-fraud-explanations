@@ -1,0 +1,8 @@
+model_key,model_name,val_tuned_threshold,test_precision_tuned,test_recall_tuned,test_f1_tuned,test_mcc_tuned,test_balanced_acc_tuned,tp_tuned,fp_tuned,fn_tuned,tn_tuned,test_precision_th05,test_recall_th05,test_f1_th05,test_mcc_th05,test_balanced_acc_th05,tp_th05,fp_th05,fn_th05,tn_th05,test_pr_auc,test_roc_auc,train_runtime_seconds,inference_runtime_seconds,test_samples,test_illicit_samples
+logistic_unweighted,Logistic Regression (Unweighted),0.63,0.3529,0.6002,0.4444,0.4117,0.7619,650,1192,433,14395,0.2927,0.651,0.4038,0.3797,0.7708,705,1704,378,13883,0.3619,0.8916,3.4434,0.0263,16670,1083
+logistic_balanced,Logistic Regression (Balanced),0.94,0.3633,0.5605,0.4408,0.404,0.7461,607,1064,476,14523,0.1834,0.8781,0.3035,0.323,0.8033,951,4233,132,11354,0.2895,0.8823,4.5693,0.0279,16670,1083
+random_forest_unweighted,Random Forest (Unweighted),0.46,0.9493,0.7258,0.8226,0.8203,0.8615,786,42,297,15545,0.969,0.7221,0.8275,0.8273,0.8602,782,25,301,15562,0.7953,0.9305,2.2534,0.0864,16670,1083
+random_forest_balanced,Random Forest (Balanced),0.39,0.7755,0.7368,0.7557,0.7394,0.861,798,231,285,15356,0.8946,0.7211,0.7986,0.7913,0.8576,781,92,302,15495,0.7967,0.9387,2.0131,0.0988,16670,1083
+graphsage_c0,GraphSAGE (C0: Standard BCE),0.66,0.8548,0.5272,0.6522,0.6547,0.7605,571,97,512,15490,0.7453,0.5863,0.6563,0.6406,0.7862,635,217,448,15370,0.658,0.9083,53.4343,0.2853,16670,1083
+graphsage_c1,GraphSAGE (C1: Class-Weighted BCE),0.91,0.752,0.5235,0.6173,0.6067,0.7558,567,187,516,15400,0.3118,0.7248,0.436,0.4224,0.8068,785,1733,298,13854,0.6116,0.9065,26.9496,0.268,16670,1083
+graphsage_c2,GraphSAGE (C2: Focal Loss),0.64,0.8272,0.4995,0.6229,0.625,0.7461,541,113,542,15474,0.521,0.6408,0.5747,0.5453,0.7999,694,638,389,14949,0.6352,0.9082,21.3338,0.2032,16670,1083

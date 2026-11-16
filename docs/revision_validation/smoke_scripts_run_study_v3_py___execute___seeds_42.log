@@ -1,0 +1,22 @@
+{
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.14.1+cpu",
+    "torch-geometric": "2.8.1",
+    "streamlit": "1.66.0",
+    "pytest": "9.1.1",
+    "pyarrow": "26.0.0"
+  },
+  "raw_files": {
+    "data/raw/elliptic_txs_classes.csv": false,
+    "data/raw/elliptic_txs_edgelist.csv": false,
+    "data/raw/elliptic_txs_features.csv": false
+  },
+  "processed_graph_present": false,
+  "training_prerequisites_present": false,
+  "warning": "Presence is not validation. No data-dependent experiments executed by preflight."
+}
+BLOCKED: processed graph or required packages missing; no training started

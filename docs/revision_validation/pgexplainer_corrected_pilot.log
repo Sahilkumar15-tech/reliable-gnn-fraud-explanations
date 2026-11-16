@@ -1,0 +1,51 @@
+/data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+======================================================================
+PHASE 1 TASK 2.5: REAL PGEXPLAINER PIPELINE & COMPARISON
+======================================================================
+Selected reference node + 25 test nodes (total 26 nodes) across timesteps 35-49.
+
+Processing Condition C0...
+  Training on 20 nodes sampled from timesteps 1-34 across 20 epochs...
+/data/project-review-venv/lib64/python3.13/site-packages/torch_geometric/explain/algorithm/pg_explainer.py:224: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+    Epoch 01/20 - Mean Loss: 0.4617
+    Epoch 05/20 - Mean Loss: 0.2283
+    Epoch 10/20 - Mean Loss: 0.1924
+    Epoch 15/20 - Mean Loss: 0.1909
+    Epoch 20/20 - Mean Loss: 0.1906
+/data/project-corrected/scripts/run_real_pgexplainer.py:246: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  sp_val, _ = spearmanr(pg_edges, gnn_edges)
+Saved C0 PGExplainer artifacts to results/v3/explanations/pgexplainer/C0_pgexplainer.json
+
+Processing Condition C1...
+  Training on 20 nodes sampled from timesteps 1-34 across 20 epochs...
+    Epoch 01/20 - Mean Loss: 0.5398
+    Epoch 05/20 - Mean Loss: 0.3148
+    Epoch 10/20 - Mean Loss: 0.2284
+    Epoch 15/20 - Mean Loss: 0.2115
+    Epoch 20/20 - Mean Loss: 0.2102
+Saved C1 PGExplainer artifacts to results/v3/explanations/pgexplainer/C1_pgexplainer.json
+
+Processing Condition C2...
+  Training on 20 nodes sampled from timesteps 1-34 across 20 epochs...
+    Epoch 01/20 - Mean Loss: 0.7254
+    Epoch 05/20 - Mean Loss: 0.3860
+    Epoch 10/20 - Mean Loss: 0.2974
+    Epoch 15/20 - Mean Loss: 0.2877
+    Epoch 20/20 - Mean Loss: 0.2869
+Saved C2 PGExplainer artifacts to results/v3/explanations/pgexplainer/C2_pgexplainer.json
+
+Saved edge mask comparison CSV to results/v3/explanations/pgexplainer/pgexplainer_vs_gnnexplainer_edge_comparison.csv
+
+==================================================
+EDGE MASK ANALYSIS SUMMARY:
+==================================================
+Total Explained Node Instances: 78
+Instances with >= 3 Edges in Subgraph: 24 / 78 (30.8%)
+Overall Top-1 Edge Agreement (GNN vs PG): 0.2667 (26.7%)
+Mean Edge Rank Spearman (for edges >= 2): -0.5000
+  C0: ge_3_edges=8/26, top1_match=0.2500, mean_spearman=-1.0000
+  C1: ge_3_edges=8/26, top1_match=0.2500, mean_spearman=-0.3333
+  C2: ge_3_edges=8/26, top1_match=0.3000, mean_spearman=-0.3333

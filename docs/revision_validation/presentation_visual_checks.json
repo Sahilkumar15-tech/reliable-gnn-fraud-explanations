@@ -1,0 +1,19 @@
+{
+  "visually_inspected_modified_slides": [
+    4,
+    5,
+    15,
+    21,
+    22,
+    24,
+    25,
+    27,
+    28,
+    31
+  ],
+  "modified_slides_visible_text_fit": "pass",
+  "all_source_slides_visually_reverified": false,
+  "template_audit": "pass",
+  "general_package_audit": "inherited overlaps on slides 8 and 28 plus source metadata warnings; not a clean pass",
+  "citation_review": "not performed"
+}

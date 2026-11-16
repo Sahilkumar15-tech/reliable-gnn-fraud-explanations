@@ -1,0 +1,480 @@
+....FF.FFFF.F.....EEEEE..EEEEEEEEEEEEEEE................................ [ 47%]
+......................EEEEEEEEEEEEEEEEEEEEEEEEE......................... [ 94%]
+........                                                                 [100%]
+==================================== ERRORS ====================================
+________________ ERROR at setup of test_01_seed_reproducibility ________________
+tests/test_explain.py:24: in shared_context
+    assert graphs_path.exists(), f"Missing processed graphs: {graphs_path}"
+E   AssertionError: Missing processed graphs: data/processed/elliptic_temporal_graphs.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('data/processed/elliptic_temporal_graphs.pt').exists
+_______ ERROR at setup of test_02_different_seeds_give_different_results _______
+tests/test_explain.py:24: in shared_context
+    assert graphs_path.exists(), f"Missing processed graphs: {graphs_path}"
+E   AssertionError: Missing processed graphs: data/processed/elliptic_temporal_graphs.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('data/processed/elliptic_temporal_graphs.pt').exists
+______________ ERROR at setup of test_03_probability_consistency _______________
+tests/test_explain.py:24: in shared_context
+    assert graphs_path.exists(), f"Missing processed graphs: {graphs_path}"
+E   AssertionError: Missing processed graphs: data/processed/elliptic_temporal_graphs.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('data/processed/elliptic_temporal_graphs.pt').exists
+__________ ERROR at setup of test_04_model_randomization_sanity_check __________
+tests/test_explain.py:24: in shared_context
+    assert graphs_path.exists(), f"Missing processed graphs: {graphs_path}"
+E   AssertionError: Missing processed graphs: data/processed/elliptic_temporal_graphs.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('data/processed/elliptic_temporal_graphs.pt').exists
+_________________ ERROR at setup of test_05_feature_mask_shape _________________
+tests/test_explain.py:24: in shared_context
+    assert graphs_path.exists(), f"Missing processed graphs: {graphs_path}"
+E   AssertionError: Missing processed graphs: data/processed/elliptic_temporal_graphs.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('data/processed/elliptic_temporal_graphs.pt').exists
+_____ ERROR at setup of TestGraphBuilder.test_all_49_temporal_graphs_exist _____
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_ ERROR at setup of TestGraphBuilder.test_cross_timestep_edge_count_equals_zero _
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_ ERROR at setup of TestGraphBuilder.test_development_and_test_masks_do_not_overlap _
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_______ ERROR at setup of TestGraphBuilder.test_edge_count_equals_234355 _______
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_______ ERROR at setup of TestGraphBuilder.test_edge_index_dtype_is_long _______
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_____ ERROR at setup of TestGraphBuilder.test_every_edge_endpoint_is_valid _____
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+___ ERROR at setup of TestGraphBuilder.test_feature_shape_equals_203769_165 ____
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+__ ERROR at setup of TestGraphBuilder.test_final_test_steps_are_only_35_to_49 __
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+___ ERROR at setup of TestGraphBuilder.test_label_values_are_only_minus1_0_1 ___
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_______ ERROR at setup of TestGraphBuilder.test_node_count_equals_203769 _______
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_ ERROR at setup of TestGraphBuilder.test_sum_of_temporal_graph_edge_counts_equals_234355 _
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_ ERROR at setup of TestGraphBuilder.test_sum_of_temporal_graph_node_counts_equals_203769 _
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_ ERROR at setup of TestGraphBuilder.test_unknown_nodes_are_excluded_from_supervised_masks _
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_____ ERROR at setup of TestGraphBuilder.test_unknown_nodes_are_preserved ______
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+__________ ERROR at setup of TestGraphBuilder.test_x_dtype_is_float32 __________
+tests/test_graph_builder.py:34: in setUpClass
+    assert ELLIPTIC_FULL_GRAPH_PT.exists(), f"Missing {ELLIPTIC_FULL_GRAPH_PT}"
+E   AssertionError: Missing /data/project-corrected/data/processed/elliptic_full_graph.pt
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/data/project-corrected/data/processed/elliptic_full_graph.pt').exists
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_01_valid_elliptic_transaction_id _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_02_numeric_id_not_found _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_03_bitcoin_transaction_hash _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_____ ERROR at setup of TestUnifiedInvestigationSuite.test_04_invalid_text _____
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_05_labelled_licit_held_out _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_06_labelled_illicit_held_out _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_07_unknown_label_transaction _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_08_transaction_with_very_small_neighbourhood _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_09_one_hop_visualization _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_10_two_hop_visualization _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_11_two_d_visualization __
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_12_three_d_visualization _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+____ ERROR at setup of TestUnifiedInvestigationSuite.test_13_node_selection ____
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_14_edge_inspection_selector _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+____ ERROR at setup of TestUnifiedInvestigationSuite.test_15_c0_prediction _____
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+____ ERROR at setup of TestUnifiedInvestigationSuite.test_16_c1_prediction _____
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_17_c2_shown_as_pending __
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+__ ERROR at setup of TestUnifiedInvestigationSuite.test_18_quick_explanation ___
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_19_complete_10_run_reliability _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_20_reloading_cached_saved_explanations _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+__ ERROR at setup of TestUnifiedInvestigationSuite.test_21_missing_checkpoint __
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_22_missing_processed_graph _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_23_missing_explanation_directory _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_24_consistency_between_typed_and_visual_workflows _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+_ ERROR at setup of TestUnifiedInvestigationSuite.test_regression_transaction_199945135 _
+tests/test_investigation_suite.py:69: in setUpClass
+    cls.bundle = load_runtime_bundle("cpu")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/transaction_investigation.py:138: in load_runtime_bundle
+    raise FileNotFoundError(
+E   FileNotFoundError: Live transaction analysis cannot run because these verified artifacts are missing: /data/project-corrected/data/processed/elliptic_temporal_graphs.pt
+=================================== FAILURES ===================================
+_________________ TestDataLoader.test_dataset_summary_metrics __________________
+tests/test_data_loader.py:49: in test_dataset_summary_metrics
+    summary = get_dataset_summary()
+              ^^^^^^^^^^^^^^^^^^^^^
+src/data_loader.py:75: in get_dataset_summary
+    classes_df = load_classes()
+                 ^^^^^^^^^^^^^^
+src/data_loader.py:29: in load_classes
+    raise FileNotFoundError(f"Classes file not found at {path}")
+E   FileNotFoundError: Classes file not found at /data/project-corrected/data/raw/elliptic_txs_classes.csv
+_______________ TestDataLoader.test_dataset_validation_integrity _______________
+tests/test_data_loader.py:58: in test_dataset_validation_integrity
+    report = validate_dataset_integrity(check_features_chunks=False)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/data_loader.py:113: in validate_dataset_integrity
+    classes_df = load_classes()
+                 ^^^^^^^^^^^^^^
+src/data_loader.py:29: in load_classes
+    raise FileNotFoundError(f"Classes file not found at {path}")
+E   FileNotFoundError: Classes file not found at /data/project-corrected/data/raw/elliptic_txs_classes.csv
+______________ TestDataLoader.test_load_classes_shape_and_values _______________
+tests/test_data_loader.py:38: in test_load_classes_shape_and_values
+    df_classes = load_classes()
+                 ^^^^^^^^^^^^^^
+src/data_loader.py:29: in load_classes
+    raise FileNotFoundError(f"Classes file not found at {path}")
+E   FileNotFoundError: Classes file not found at /data/project-corrected/data/raw/elliptic_txs_classes.csv
+______________ TestDataLoader.test_load_features_memory_efficient ______________
+tests/test_data_loader.py:75: in test_load_features_memory_efficient
+    feat_sample = load_features(usecols=[0, 1], nrows=100)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/data_loader.py:61: in load_features
+    raise FileNotFoundError(f"Features file not found at {path}")
+E   FileNotFoundError: Features file not found at /data/project-corrected/data/raw/elliptic_txs_features.csv
+_________________ TestDataLoader.test_prepare_temporal_arrays __________________
+tests/test_data_loader.py:100: in test_prepare_temporal_arrays
+    df = load_or_create_labeled_dataset()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/preprocessing.py:97: in load_or_create_labeled_dataset
+    classes_df = pd.read_csv(cls_path)
+                 ^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:872: in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:300: in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:1643: in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:1907: in _make_engine
+    self.handles = get_handle(
+/usr/local/lib64/python3.13/site-packages/pandas/io/common.py:930: in get_handle
+    handle = open(
+E   FileNotFoundError: [Errno 2] No such file or directory: '/data/project-corrected/data/raw/elliptic_txs_classes.csv'
+_____________________ TestDataLoader.test_raw_files_exist ______________________
+tests/test_data_loader.py:33: in test_raw_files_exist
+    self.assertTrue(CLASSES_PATH.exists(), f"Classes file missing at {CLASSES_PATH}")
+E   AssertionError: False is not true : Classes file missing at /data/project-corrected/data/raw/elliptic_txs_classes.csv
+_________________ TestDataLoader.test_unknown_label_exclusion __________________
+tests/test_data_loader.py:90: in test_unknown_label_exclusion
+    df = load_or_create_labeled_dataset()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/preprocessing.py:97: in load_or_create_labeled_dataset
+    classes_df = pd.read_csv(cls_path)
+                 ^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:872: in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:300: in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:1643: in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib64/python3.13/site-packages/pandas/io/parsers/readers.py:1907: in _make_engine
+    self.handles = get_handle(
+/usr/local/lib64/python3.13/site-packages/pandas/io/common.py:930: in get_handle
+    handle = open(
+E   FileNotFoundError: [Errno 2] No such file or directory: '/data/project-corrected/data/raw/elliptic_txs_classes.csv'
+=============================== warnings summary ===============================
+../project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491
+  /data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+tests/test_graphsage_training.py: 61 warnings
+tests/test_integrity_fixes.py: 116 warnings
+tests/test_weighted_bce_training.py: 60 warnings
+  /data/project-review-venv/lib64/python3.13/site-packages/torch_geometric/inspector.py:433: DeprecationWarning: Failing to pass a value to the 'type_params' parameter of 'typing._eval_type' is deprecated, as it leads to incorrect behaviour when calling typing._eval_type on a stringified annotation that references a PEP 695 type parameter. It will be disallowed in Python 3.15.
+    return typing._eval_type(value, _globals, None)  # type: ignore
+
+tests/test_integrity_fixes.py::test_confusion_counts[y0-p0-expected0]
+tests/test_integrity_fixes.py::test_confusion_counts[y0-p0-expected0]
+tests/test_integrity_fixes.py::test_confusion_counts[y1-p1-expected1]
+tests/test_integrity_fixes.py::test_confusion_counts[y1-p1-expected1]
+tests/test_integrity_fixes.py::test_undefined_auc_not_chance
+tests/test_integrity_fixes.py::test_undefined_auc_not_chance
+  /data/project-review-venv/lib64/python3.13/site-packages/sklearn/metrics/_classification.py:614: UserWarning: A single label was found in 'y_true' and 'y_pred'. For the confusion matrix to have the correct shape, use the 'labels' parameter to pass all known labels.
+    warnings.warn(
+
+tests/test_integrity_fixes.py::test_confusion_counts[y0-p0-expected0]
+tests/test_integrity_fixes.py::test_undefined_auc_not_chance
+  /data/project-review-venv/lib64/python3.13/site-packages/sklearn/metrics/_ranking.py:1192: UserWarning: No positive class found in y_true, recall is set to one for all thresholds.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_data_loader.py::TestDataLoader::test_dataset_summary_metrics
+FAILED tests/test_data_loader.py::TestDataLoader::test_dataset_validation_integrity
+FAILED tests/test_data_loader.py::TestDataLoader::test_load_classes_shape_and_values
+FAILED tests/test_data_loader.py::TestDataLoader::test_load_features_memory_efficient
+FAILED tests/test_data_loader.py::TestDataLoader::test_prepare_temporal_arrays
+FAILED tests/test_data_loader.py::TestDataLoader::test_raw_files_exist - Asse...
+FAILED tests/test_data_loader.py::TestDataLoader::test_unknown_label_exclusion
+ERROR tests/test_explain.py::test_01_seed_reproducibility - AssertionError: M...
+ERROR tests/test_explain.py::test_02_different_seeds_give_different_results
+ERROR tests/test_explain.py::test_03_probability_consistency - AssertionError...
+ERROR tests/test_explain.py::test_04_model_randomization_sanity_check - Asser...
+ERROR tests/test_explain.py::test_05_feature_mask_shape - AssertionError: Mis...
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_all_49_temporal_graphs_exist
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_cross_timestep_edge_count_equals_zero
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_development_and_test_masks_do_not_overlap
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_edge_count_equals_234355
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_edge_index_dtype_is_long
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_every_edge_endpoint_is_valid
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_feature_shape_equals_203769_165
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_final_test_steps_are_only_35_to_49
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_label_values_are_only_minus1_0_1
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_node_count_equals_203769
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_sum_of_temporal_graph_edge_counts_equals_234355
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_sum_of_temporal_graph_node_counts_equals_203769
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_unknown_nodes_are_excluded_from_supervised_masks
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_unknown_nodes_are_preserved
+ERROR tests/test_graph_builder.py::TestGraphBuilder::test_x_dtype_is_float32
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_01_valid_elliptic_transaction_id
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_02_numeric_id_not_found
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_03_bitcoin_transaction_hash
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_04_invalid_text
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_05_labelled_licit_held_out
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_06_labelled_illicit_held_out
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_07_unknown_label_transaction
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_08_transaction_with_very_small_neighbourhood
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_09_one_hop_visualization
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_10_two_hop_visualization
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_11_two_d_visualization
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_12_three_d_visualization
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_13_node_selection
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_14_edge_inspection_selector
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_15_c0_prediction
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_16_c1_prediction
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_17_c2_shown_as_pending
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_18_quick_explanation
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_19_complete_10_run_reliability
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_20_reloading_cached_saved_explanations
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_21_missing_checkpoint
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_22_missing_processed_graph
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_23_missing_explanation_directory
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_24_consistency_between_typed_and_visual_workflows
+ERROR tests/test_investigation_suite.py::TestUnifiedInvestigationSuite::test_regression_transaction_199945135
+7 failed, 100 passed, 246 warnings, 45 errors in 9.27s

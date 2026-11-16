@@ -1,0 +1,26 @@
+/data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Executing trial run for Condition=C0, Seed=42, FeatureMode=all...
+
+Trial Run Complete:
+  condition: C0
+  seed: 42
+  feature_mode: all
+  tuned_threshold: 0.6949974894523621
+  precision: 0.8789808917197452
+  recall: 0.5096952908587258
+  f1: 0.6452367036820573
+  pr_auc: 0.6574525266371996
+  roc_auc: 0.9081937317724758
+  mcc: 0.6534652275049859
+  tp: 552
+  fp: 76
+  fn: 531
+  tn: 15511
+  training_seconds: 43.04
+  best_epoch: 22
+  protocol: v3_exact_threshold_train_only_weight
+  selection_pos_weight: None
+  final_pos_weight: None
+  threshold_source: validation steps 32-34 on selection model
+  threshold_transfer_limitation: threshold transferred to full-development refit; not calibrated on test

@@ -1,0 +1,4 @@
+seed_A,seed_B,cosine_similarity,jaccard_top10
+42,123,1.0,1.0
+42,456,1.0,1.0
+123,456,1.0,1.0

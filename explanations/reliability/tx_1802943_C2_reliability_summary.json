@@ -1,0 +1,182 @@
+{
+  "verified": true,
+  "status": "complete",
+  "label": "Single-transaction explainer-seed stability on one trained model checkpoint",
+  "scope": "single-transaction explainer-seed stability",
+  "not_model_seed_reproducibility": true,
+  "tx_id": 1802943,
+  "condition": "C2",
+  "feature_mode": "all",
+  "model_seed": 42,
+  "model_version": "v3 all-feature",
+  "checkpoint_sha256": "bc920f3d5775eace3303df871b176188622f66191d795edd49c81b8e046d70f5",
+  "explainer_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "completed_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "missing_seeds": [],
+  "failed_runs": {},
+  "expected_run_count": 5,
+  "run_count": 5,
+  "pair_count": 10,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 0,
+    "selected_edge_count": 0,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "available_edge_count": 0,
+  "selected_edge_count": 0,
+  "feature_mask_status": "valid",
+  "edge_mask_status": "missing",
+  "undefined_feature_pair_count": 0,
+  "undefined_edge_pair_count": 10,
+  "feature_stability_mean": 0.7151515151515151,
+  "feature_stability_std": 0.10514758529028773,
+  "feature_stability_min": 0.6666666666666666,
+  "feature_stability_max": 1.0,
+  "edge_stability_mean": null,
+  "edge_stability_std": null,
+  "edge_stability_min": null,
+  "edge_stability_max": null,
+  "preservation_gap_mean": 0.019465358555316926,
+  "preservation_gap_std": 0.009933173462138758,
+  "preservation_gap_min": 0.00841272622346878,
+  "preservation_gap_max": 0.031608112156391144,
+  "removal_drop_mean": -0.006494754552841186,
+  "removal_drop_std": 0.023382863603418125,
+  "removal_drop_min": -0.03368891775608063,
+  "removal_drop_max": 0.02925076335668564,
+  "feature_sparsity_mean": 0.9393939393939394,
+  "feature_sparsity_std": 0.0,
+  "edge_sparsity_mean": 1.0,
+  "edge_sparsity_std": 0.0,
+  "runtime_seconds_mean": 3.5526867600001424,
+  "runtime_seconds_std": 1.214853840554998,
+  "pairwise_comparisons": [
+    {
+      "pair": [
+        42,
+        43
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        42,
+        44
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        42,
+        45
+      ],
+      "feature_jaccard": 0.8181818181818182,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        42,
+        46
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        43,
+        44
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        43,
+        45
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        43,
+        46
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        44,
+        45
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        44,
+        46
+      ],
+      "feature_jaccard": 1.0,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    },
+    {
+      "pair": [
+        45,
+        46
+      ],
+      "feature_jaccard": 0.6666666666666666,
+      "edge_jaccard": null,
+      "feature_status": "valid",
+      "edge_status": "missing"
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  }
+}

@@ -1,0 +1,12 @@
+metric,saved_in_csv,recomputed,difference,status
+test_precision,0.752,0.752,1.1e-05,MATCH
+test_recall,0.5235,0.5235,4.6e-05,MATCH
+test_f1,0.6173,0.6173,1.1e-05,MATCH
+test_pr_auc,0.6116,0.6116,1.5e-05,MATCH
+test_roc_auc,0.9065,0.9065,2.6e-05,MATCH
+test_mcc,0.6067,0.6067,8e-06,MATCH
+balanced_accuracy,0.7558,0.7558,2.6e-05,MATCH
+tp,567.0,567.0,0.0,MATCH
+fp,187.0,187.0,0.0,MATCH
+fn,516.0,516.0,0.0,MATCH
+tn,15400.0,15400.0,0.0,MATCH

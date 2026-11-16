@@ -1,0 +1,78 @@
+{
+  "verified": true,
+  "label": "Explanation consistency between imbalance conditions",
+  "description": "Cross-condition overlap between C0 (Standard BCE) and C1 (Class-Weighted BCE)",
+  "not_stability_or_model_reproducibility": true,
+  "tx_id": 1802943,
+  "matched_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "seed_count": 5,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 0,
+    "selected_edge_count": 0,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "available_edge_count": 0,
+  "selected_edge_count": 0,
+  "feature_consistency_mean": 0.5641025641025641,
+  "feature_consistency_std": 0.05128205128205127,
+  "feature_consistency_min": 0.5384615384615384,
+  "feature_consistency_max": 0.6666666666666666,
+  "edge_consistency_mean": 1.0,
+  "edge_consistency_std": 0.0,
+  "edge_consistency_min": 1.0,
+  "edge_consistency_max": 1.0,
+  "c0_full_graph_illicit_probability": 0.0017272111726924777,
+  "c1_full_graph_illicit_probability": 0.01631997525691986,
+  "probability_change_c1_minus_c0": 0.014592764084227383,
+  "c0_operational_prediction": 0,
+  "c1_operational_prediction": 0,
+  "operational_decision_changed": false,
+  "seed_details": [
+    {
+      "explainer_seed": 42,
+      "feature_consistency": 0.5384615384615384,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 43,
+      "feature_consistency": 0.6666666666666666,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 44,
+      "feature_consistency": 0.5384615384615384,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 45,
+      "feature_consistency": 0.5384615384615384,
+      "edge_consistency": 1.0
+    },
+    {
+      "explainer_seed": 46,
+      "feature_consistency": 0.5384615384615384,
+      "edge_consistency": 1.0
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  }
+}

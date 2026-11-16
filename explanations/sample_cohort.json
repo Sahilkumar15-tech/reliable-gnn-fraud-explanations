@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "verified": true,
+  "cohort_dir": "results/v3/cohort",
+  "selected_count": 2,
+  "target_cohort_size": 2,
+  "mode": "smoke-test",
+  "selection_protocol": "Round-robin class x test timestep allocation on labeled held-out test nodes (steps 35-49).",
+  "note": "v3 all-feature explanation cohort results verified against current model checkpoints."
+}

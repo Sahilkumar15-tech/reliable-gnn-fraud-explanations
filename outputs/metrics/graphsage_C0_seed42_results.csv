@@ -1,0 +1,2 @@
+condition,model,seed,training_steps,validation_steps,test_steps,best_epoch,selected_threshold,test_precision,test_recall,test_f1,test_pr_auc,test_roc_auc,test_mcc,balanced_accuracy,tp,fp,fn,tn,test_precision_th05,test_recall_th05,test_f1_th05,test_mcc_th05,test_balanced_acc_th05,tp_th05,fp_th05,fn_th05,tn_th05,training_runtime,inference_runtime
+C0,GraphSAGE,42,1-31,32-34,35-49,22,0.66,0.8548,0.5272,0.6522,0.658,0.9083,0.6547,0.7605,571,97,512,15490,0.7453,0.5863,0.6563,0.6406,0.7862,635,217,448,15370,53.4343,0.2853

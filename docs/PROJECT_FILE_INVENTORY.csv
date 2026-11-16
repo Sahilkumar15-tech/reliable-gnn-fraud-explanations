@@ -1,0 +1,768 @@
+relative_path,extension,size_bytes,text_line_count_if_small_source_doc,study_category
+.gitignore,[no extension],792,,project support file
+configs\config.yaml,.yaml,2726,101,project support file
+conftest.py,.py,164,6,automated test code
+dashboard\app.py,.py,4842,72,application or research source code
+dashboard\Home.py,.py,267,10,application or research source code
+dashboard\pages\1_Data_Overview.py,.py,253,8,application or research source code
+dashboard\pages\1_Overview.py,.py,4124,66,application or research source code
+dashboard\pages\2_Dataset_Explorer.py,.py,5747,150,application or research source code
+dashboard\pages\2_Model_Performance.py,.py,257,8,application or research source code
+dashboard\pages\3_Model_Comparison.py,.py,2871,83,application or research source code
+dashboard\pages\3_Statistical_Tests.py,.py,1340,26,application or research source code
+dashboard\pages\4_Explanation_Analysis.py,.py,1236,30,application or research source code
+dashboard\pages\4_Transaction_Explorer.py,.py,5076,141,application or research source code
+dashboard\pages\5_Explanation_Comparison.py,.py,3172,70,application or research source code
+dashboard\pages\6_Reliability_Analytics.py,.py,9484,208,application or research source code
+dashboard\pages\7_Transaction_Investigation_Lab.py,.py,97551,2033,application or research source code
+dashboard\utils.py,.py,24053,545,application or research source code
+data\processed\elliptic_full_graph.pt,.pt,143946813,,input or processed dataset
+data\processed\elliptic_labeled_features.parquet,.parquet,25475748,,input or processed dataset
+data\processed\elliptic_temporal_graphs.pt,.pt,143416671,,input or processed dataset
+data\processed\graph_metadata.json,.json,964,,input or processed dataset
+data\processed\node_id_mapping.csv,.csv,4598119,,input or processed dataset
+data\processed\temporal_masks.pt,.pt,2041269,,input or processed dataset
+data\raw\elliptic_txs_classes.csv,.csv,3305144,,input or processed dataset
+data\raw\elliptic_txs_edgelist.csv,.csv,4470584,,input or processed dataset
+data\raw\elliptic_txs_features.csv,.csv,689683771,,input or processed dataset
+data\README_RESTORED.md,.md,691,5,input or processed dataset
+docs\audit_report.md,.md,11968,209,documentation or audit record
+docs\BEGINNER_PROJECT_STUDY_GUIDE.md,.md,34154,453,documentation or audit record
+docs\claims_ledger.md,.md,9729,66,documentation or audit record
+docs\environment_snapshot.txt,.txt,474,22,documentation or audit record
+docs\fix_round1_report.md,.md,8460,74,documentation or audit record
+docs\historical_artifact_integrity.json,.json,23522,,documentation or audit record
+docs\phase0_phase1_verification.md,.md,14923,107,documentation or audit record
+docs\phase2_analysis_plan.md,.md,6050,102,documentation or audit record
+docs\project_audit_full.md,.md,41400,251,documentation or audit record
+docs\PROJECT_FILE_INVENTORY.csv,.csv,77932,,documentation or audit record
+docs\README_CURRENT_STATE.md,.md,442,3,documentation or audit record
+docs\release_preflight.json,.json,597,,documentation or audit record
+docs\release_preflight_restored.json,.json,592,,documentation or audit record
+docs\research_log.md,.md,9759,171,documentation or audit record
+docs\restored_data_provenance.json,.json,2641,,documentation or audit record
+docs\review_environment_freeze.txt,.txt,2634,147,documentation or audit record
+docs\revision_changes.patch,.patch,245589,,documentation or audit record
+docs\revision_source_changes.json,.json,9601,,documentation or audit record
+docs\REVISION_STATUS.md,.md,14450,116,documentation or audit record
+docs\revision_validation\analysis_v3.log,.log,589,,documentation or audit record
+docs\revision_validation\checkpoint_inference.log,.log,1009,,documentation or audit record
+docs\revision_validation\checkpoint_inference_cross_environment.log,.log,1142,,documentation or audit record
+docs\revision_validation\dashboard.json,.json,1336,,documentation or audit record
+docs\revision_validation\dashboard.log,.log,9225,,documentation or audit record
+docs\revision_validation\dashboard_before_data_restore.json,.json,1407,,documentation or audit record
+docs\revision_validation\dashboard_before_data_restore.log,.log,6785,,documentation or audit record
+docs\revision_validation\dashboard_final.log,.log,9469,,documentation or audit record
+docs\revision_validation\data_restore_checksum_check.log,.log,602,,documentation or audit record
+docs\revision_validation\final_dashboard_integrity.log,.log,98,,documentation or audit record
+docs\revision_validation\final_targeted_suite.log,.log,2069,,documentation or audit record
+docs\revision_validation\full_test_suite.log,.log,33673,,documentation or audit record
+docs\revision_validation\full_test_suite_final.log,.log,3343,,documentation or audit record
+docs\revision_validation\full_test_suite_restored_data.log,.log,3301,,documentation or audit record
+docs\revision_validation\independent_v3_artifact_check.json,.json,320,,documentation or audit record
+docs\revision_validation\pgexplainer_corrected_pilot.log,.log,2811,,documentation or audit record
+docs\revision_validation\pptx_package_audit.log,.log,162563,,documentation or audit record
+docs\revision_validation\pptx_render.log,.log,207,,documentation or audit record
+docs\revision_validation\pptx_render_final.log,.log,289,,documentation or audit record
+docs\revision_validation\pptx_template_audit.log,.log,137,,documentation or audit record
+docs\revision_validation\presentation_visual_checks.json,.json,404,,documentation or audit record
+docs\revision_validation\randomization_production_budget.log,.log,1803,,documentation or audit record
+docs\revision_validation\raw_data_check.log,.log,363,,documentation or audit record
+docs\revision_validation\smoke_scripts_analyse_study_v3_py.log,.log,260,,documentation or audit record
+docs\revision_validation\smoke_scripts_preflight_release_py.log,.log,597,,documentation or audit record
+docs\revision_validation\smoke_scripts_run_cohort_v3_py.log,.log,1639,,documentation or audit record
+docs\revision_validation\smoke_scripts_run_cohort_v3_py___execute___size_1___model_seeds_42___explainer_seeds_42.log,.log,705,,documentation or audit record
+docs\revision_validation\smoke_scripts_run_study_v3_py.log,.log,597,,documentation or audit record
+docs\revision_validation\smoke_scripts_run_study_v3_py___execute___seeds_42.log,.log,672,,documentation or audit record
+docs\revision_validation\smoke_scripts_verify_checkpoint_inference_py.log,.log,277,,documentation or audit record
+docs\revision_validation\smoke_scripts_week10_completion_report_py.log,.log,594,,documentation or audit record
+docs\revision_validation\study_v3_execution.log,.log,1314,,documentation or audit record
+docs\revision_validation\syntax.json,.json,2470,,documentation or audit record
+docs\revision_validation\timed_C0_seed42.log,.log,899,,documentation or audit record
+docs\test_step_summary.csv,.csv,836,,documentation or audit record
+explanations\live\_history\tx_1802943_C0_gnnexplainer_seed42_18d7cac54a09778fc640da93584cfd20ec5da1063f4b5b291e4e833dca696be9.json,.json,4338,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed42_5884d5044b4f0bf6030529a963de8654862420c844ee7852d20b7b4de50f36c6.json,.json,4440,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed42_7d6ed651197cd33f81fca8fadd3e7fada8db00e413fb74c4e65e1697d71b3988.json,.json,4797,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed42_bf019c69ffe2ecae2a8b8ac76d2c520715bfb081a5142c174f3a6ecee651c04e.json,.json,4797,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed42_f71842511a6cbcebe2cd31fe4fc368a2b13cc4bb07d1081690f370ff8f0a808b.json,.json,4666,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed43_5fdc855551b7938fd7e931a5f147807479d50953d5eb8479f30fa4efad0daa8f.json,.json,4438,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed43_d23e26cb34e691321ff8b2f42f9df0b10f100a8efaa6ad94749a56a63a6c086c.json,.json,4777,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed43_d47efc377f9845f739eb70ec6a2a3a98f06abd428d8162008b06d2bfbdef46c8.json,.json,4646,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed44_4d5997f24612cf436de667cb26e00a9fccb3d4e29ae2f7f1b9ee994cbf2c5699.json,.json,4647,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed44_97f02f8e56956408892817f6825d63d2b4b353085587fc0ba79445e60878a1e5.json,.json,4782,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed44_f5ee07026e4312245dcaf187af1cb2f51b7a2914aa88295950a17b6711f10917.json,.json,4438,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed45_003c4271202244635ad9ce770d28aede35ac354bf3bb3084a09dbb247b269f9b.json,.json,4785,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed45_0fa535aef50042b50d0fd7bafe1f261deca6a619922dfb1de6a21c1b69ee76c7.json,.json,4652,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed45_861e8d481c3c1896bd774929bc49c195acb3fb4d62f8d9262b286a53e26970d1.json,.json,4443,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed46_37befaf2f551e5574e8eadbf7b9d326cba2d3e1906ec4d9feac02c4c13ec5c30.json,.json,4654,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed46_83b664efb268720d398ce03c55fcc42f4e00d9615ca212233b831508942f2924.json,.json,4443,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C0_gnnexplainer_seed46_9d0a13e85b723e7ffc17ef65679eef16e662111853c56efe76c6e639ee1c3a61.json,.json,4784,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed42_07a66debb68dac9cda8bde8eb31797fb8e532509c460630211d96c8b9b1b27de.json,.json,4807,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed42_71f52487b83860e8de6e893e0894465a7add2a71d4421d28827d9a0c3fbe33f8.json,.json,4676,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed42_c1c2fbd8e79656a780ad0ab288006c148cbe4140f425e4dcc25fa7afbbf91799.json,.json,4442,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed43_024430c424401588f44e43f8c6f0c1a305177a5892c858ff6315dabbdf85b1f2.json,.json,4808,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed43_78c5d7d882bb86d845ee755baacfda74a28e7bdbcdc7ca4a49b07689e0c41274.json,.json,4678,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed43_ea9998b7e9204e59a7c2c159123f3fc46bbf4f8aeb2a5dae804b929eb1a1f5e9.json,.json,4451,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed44_4c5959bbb7da14e8313e457afd16357e566aa6b16d5ad7dfa3b2b49e32af845c.json,.json,4659,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed44_4dd15e530d6a50cda7388e5bd2d15a825c65062cdc5bdaa4f063e11cfbbc8efb.json,.json,4791,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed44_844ef2c64ac1aa01e38e0633ab97cc2dbadab6f3710eb588a10da636870f87c1.json,.json,4452,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed45_43756eab7d35f89ebb14e8ec15ff3e40962e5a2197ed69a18a0a41f393a2c3da.json,.json,4457,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed45_4fe82032984bed989bdcfa63a7d4abeed730e110f13feb1d68862bbf94f8d402.json,.json,4802,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed45_5c6edf0c625020f249e7b5ff36c5a5779d8cbbe5c63340e5f098da6af2172efc.json,.json,4672,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed46_26dd13fe068dceb7ba6e2cab4d5514a12694770d95e07054e2dc517cfe4d1372.json,.json,4809,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed46_40df6d9baad7c9feee1030aeb45f47e32f5551f46e6fbf63bd4cbedc08c46655.json,.json,4459,,generated or saved evidence artifact
+explanations\live\_history\tx_199945135_C1_gnnexplainer_seed46_b6eb065a3ed5fd901cc479021b71cd453cc9b471ca4aedb25a4f86d8cc9918f0.json,.json,4680,,generated or saved evidence artifact
+explanations\live\tx_100795612_C0_gnnexplainer_seed42.json,.json,4464,,generated or saved evidence artifact
+explanations\live\tx_100795612_C0_gnnexplainer_seed43.json,.json,4456,,generated or saved evidence artifact
+explanations\live\tx_100795612_C0_gnnexplainer_seed44.json,.json,4455,,generated or saved evidence artifact
+explanations\live\tx_100795612_C0_gnnexplainer_seed45.json,.json,4454,,generated or saved evidence artifact
+explanations\live\tx_100795612_C0_gnnexplainer_seed46.json,.json,4463,,generated or saved evidence artifact
+explanations\live\tx_100795612_C0_reliability_summary.json,.json,3146,,generated or saved evidence artifact
+explanations\live\tx_100795612_C0_vs_C1_consistency_summary.json,.json,2255,,generated or saved evidence artifact
+explanations\live\tx_100795612_C1_gnnexplainer_seed42.json,.json,4457,,generated or saved evidence artifact
+explanations\live\tx_100795612_C1_gnnexplainer_seed43.json,.json,4462,,generated or saved evidence artifact
+explanations\live\tx_100795612_C1_gnnexplainer_seed44.json,.json,4460,,generated or saved evidence artifact
+explanations\live\tx_100795612_C1_gnnexplainer_seed45.json,.json,4469,,generated or saved evidence artifact
+explanations\live\tx_100795612_C1_gnnexplainer_seed46.json,.json,4459,,generated or saved evidence artifact
+explanations\live\tx_100795612_C1_reliability_summary.json,.json,3151,,generated or saved evidence artifact
+explanations\live\tx_100795612_C2_gnnexplainer_seed42.json,.json,3166,,generated or saved evidence artifact
+explanations\live\tx_100795612_C2_gnnexplainer_seed43.json,.json,3165,,generated or saved evidence artifact
+explanations\live\tx_100795612_C2_gnnexplainer_seed44.json,.json,3165,,generated or saved evidence artifact
+explanations\live\tx_100795612_C2_gnnexplainer_seed45.json,.json,3165,,generated or saved evidence artifact
+explanations\live\tx_100795612_C2_gnnexplainer_seed46.json,.json,3166,,generated or saved evidence artifact
+explanations\live\tx_100795612_C2_reliability_summary.json,.json,1577,,generated or saved evidence artifact
+explanations\live\tx_1802943_C0_gnnexplainer_seed42.json,.json,4683,,generated or saved evidence artifact
+explanations\live\tx_1802943_C0_gnnexplainer_seed43.json,.json,4262,,generated or saved evidence artifact
+explanations\live\tx_1802943_C0_gnnexplainer_seed44.json,.json,4269,,generated or saved evidence artifact
+explanations\live\tx_1802943_C0_gnnexplainer_seed45.json,.json,4267,,generated or saved evidence artifact
+explanations\live\tx_1802943_C0_gnnexplainer_seed46.json,.json,4268,,generated or saved evidence artifact
+explanations\live\tx_1802943_C0_reliability_summary.json,.json,3448,,generated or saved evidence artifact
+explanations\live\tx_1802943_C0_vs_C1_consistency_summary.json,.json,2417,,generated or saved evidence artifact
+explanations\live\tx_1802943_C1_gnnexplainer_seed42.json,.json,4248,,generated or saved evidence artifact
+explanations\live\tx_1802943_C1_gnnexplainer_seed43.json,.json,4251,,generated or saved evidence artifact
+explanations\live\tx_1802943_C1_gnnexplainer_seed44.json,.json,4252,,generated or saved evidence artifact
+explanations\live\tx_1802943_C1_gnnexplainer_seed45.json,.json,4248,,generated or saved evidence artifact
+explanations\live\tx_1802943_C1_gnnexplainer_seed46.json,.json,4249,,generated or saved evidence artifact
+explanations\live\tx_1802943_C1_reliability_summary.json,.json,3230,,generated or saved evidence artifact
+explanations\live\tx_1802943_C2_gnnexplainer_seed42.json,.json,4169,,generated or saved evidence artifact
+explanations\live\tx_1802943_C2_gnnexplainer_seed43.json,.json,4173,,generated or saved evidence artifact
+explanations\live\tx_1802943_C2_gnnexplainer_seed44.json,.json,4170,,generated or saved evidence artifact
+explanations\live\tx_1802943_C2_gnnexplainer_seed45.json,.json,4172,,generated or saved evidence artifact
+explanations\live\tx_1802943_C2_gnnexplainer_seed46.json,.json,4175,,generated or saved evidence artifact
+explanations\live\tx_1802943_C2_reliability_summary.json,.json,1580,,generated or saved evidence artifact
+explanations\live\tx_199945135_C0_gnnexplainer_seed42.json,.json,5257,,generated or saved evidence artifact
+explanations\live\tx_199945135_C0_gnnexplainer_seed43.json,.json,5241,,generated or saved evidence artifact
+explanations\live\tx_199945135_C0_gnnexplainer_seed44.json,.json,5244,,generated or saved evidence artifact
+explanations\live\tx_199945135_C0_gnnexplainer_seed45.json,.json,5243,,generated or saved evidence artifact
+explanations\live\tx_199945135_C0_gnnexplainer_seed46.json,.json,5244,,generated or saved evidence artifact
+explanations\live\tx_199945135_C0_reliability_summary.json,.json,3556,,generated or saved evidence artifact
+explanations\live\tx_199945135_C0_vs_C1_consistency_summary.json,.json,2569,,generated or saved evidence artifact
+explanations\live\tx_199945135_C1_gnnexplainer_seed42.json,.json,5247,,generated or saved evidence artifact
+explanations\live\tx_199945135_C1_gnnexplainer_seed43.json,.json,5249,,generated or saved evidence artifact
+explanations\live\tx_199945135_C1_gnnexplainer_seed44.json,.json,5236,,generated or saved evidence artifact
+explanations\live\tx_199945135_C1_gnnexplainer_seed45.json,.json,5245,,generated or saved evidence artifact
+explanations\live\tx_199945135_C1_gnnexplainer_seed46.json,.json,5247,,generated or saved evidence artifact
+explanations\live\tx_199945135_C1_reliability_summary.json,.json,3610,,generated or saved evidence artifact
+explanations\live\tx_199945135_C2_gnnexplainer_seed42.json,.json,3745,,generated or saved evidence artifact
+explanations\live\tx_199945135_C2_gnnexplainer_seed43.json,.json,3740,,generated or saved evidence artifact
+explanations\live\tx_199945135_C2_gnnexplainer_seed44.json,.json,3744,,generated or saved evidence artifact
+explanations\live\tx_199945135_C2_gnnexplainer_seed45.json,.json,3741,,generated or saved evidence artifact
+explanations\live\tx_199945135_C2_gnnexplainer_seed46.json,.json,3745,,generated or saved evidence artifact
+explanations\live\tx_199945135_C2_reliability_summary.json,.json,1579,,generated or saved evidence artifact
+explanations\live\tx_5095686_C0_gnnexplainer_seed42.json,.json,4476,,generated or saved evidence artifact
+explanations\live\tx_5095686_C0_gnnexplainer_seed43.json,.json,4476,,generated or saved evidence artifact
+explanations\live\tx_5095686_C0_gnnexplainer_seed44.json,.json,4482,,generated or saved evidence artifact
+explanations\live\tx_5095686_C0_gnnexplainer_seed45.json,.json,4477,,generated or saved evidence artifact
+explanations\live\tx_5095686_C0_gnnexplainer_seed46.json,.json,4479,,generated or saved evidence artifact
+explanations\live\tx_5095686_C0_reliability_summary.json,.json,3051,,generated or saved evidence artifact
+explanations\live\tx_5095686_C0_vs_C1_consistency_summary.json,.json,2254,,generated or saved evidence artifact
+explanations\live\tx_5095686_C1_gnnexplainer_seed42.json,.json,4465,,generated or saved evidence artifact
+explanations\live\tx_5095686_C1_gnnexplainer_seed43.json,.json,4467,,generated or saved evidence artifact
+explanations\live\tx_5095686_C1_gnnexplainer_seed44.json,.json,4467,,generated or saved evidence artifact
+explanations\live\tx_5095686_C1_gnnexplainer_seed45.json,.json,4464,,generated or saved evidence artifact
+explanations\live\tx_5095686_C1_gnnexplainer_seed46.json,.json,4465,,generated or saved evidence artifact
+explanations\live\tx_5095686_C1_reliability_summary.json,.json,3126,,generated or saved evidence artifact
+explanations\live\tx_5095686_C2_gnnexplainer_seed42.json,.json,4191,,generated or saved evidence artifact
+explanations\live\tx_5095686_C2_gnnexplainer_seed43.json,.json,4193,,generated or saved evidence artifact
+explanations\live\tx_5095686_C2_gnnexplainer_seed44.json,.json,4192,,generated or saved evidence artifact
+explanations\live\tx_5095686_C2_gnnexplainer_seed45.json,.json,4192,,generated or saved evidence artifact
+explanations\live\tx_5095686_C2_gnnexplainer_seed46.json,.json,4190,,generated or saved evidence artifact
+explanations\live\tx_5095686_C2_reliability_summary.json,.json,1581,,generated or saved evidence artifact
+explanations\live\tx_67562986_C0_gnnexplainer_seed42.json,.json,3454,,generated or saved evidence artifact
+explanations\live\tx_67562986_C0_gnnexplainer_seed43.json,.json,3460,,generated or saved evidence artifact
+explanations\live\tx_67562986_C0_gnnexplainer_seed44.json,.json,3456,,generated or saved evidence artifact
+explanations\live\tx_67562986_C0_gnnexplainer_seed45.json,.json,3444,,generated or saved evidence artifact
+explanations\live\tx_67562986_C0_gnnexplainer_seed46.json,.json,3464,,generated or saved evidence artifact
+explanations\live\tx_67562986_C1_gnnexplainer_seed42.json,.json,3469,,generated or saved evidence artifact
+explanations\live\tx_67562986_C2_gnnexplainer_seed42.json,.json,3414,,generated or saved evidence artifact
+explanations\live\tx_67562986_C2_gnnexplainer_seed43.json,.json,3416,,generated or saved evidence artifact
+explanations\live\tx_67562986_C2_gnnexplainer_seed44.json,.json,3417,,generated or saved evidence artifact
+explanations\live\tx_67562986_C2_gnnexplainer_seed45.json,.json,3415,,generated or saved evidence artifact
+explanations\live\tx_67562986_C2_gnnexplainer_seed46.json,.json,3417,,generated or saved evidence artifact
+explanations\live\tx_67562986_C2_reliability_summary.json,.json,1578,,generated or saved evidence artifact
+explanations\live\tx_67603017_C0_gnnexplainer_seed42.json,.json,4422,,generated or saved evidence artifact
+explanations\live\tx_67603017_C0_gnnexplainer_seed43.json,.json,4415,,generated or saved evidence artifact
+explanations\live\tx_67603017_C0_gnnexplainer_seed44.json,.json,4422,,generated or saved evidence artifact
+explanations\live\tx_67603017_C0_gnnexplainer_seed45.json,.json,4420,,generated or saved evidence artifact
+explanations\live\tx_67603017_C0_gnnexplainer_seed46.json,.json,4419,,generated or saved evidence artifact
+explanations\live\tx_67603017_C0_reliability_summary.json,.json,3031,,generated or saved evidence artifact
+explanations\live\tx_67603017_C0_vs_C1_consistency_summary.json,.json,2233,,generated or saved evidence artifact
+explanations\live\tx_67603017_C1_gnnexplainer_seed42.json,.json,4422,,generated or saved evidence artifact
+explanations\live\tx_67603017_C1_gnnexplainer_seed43.json,.json,4417,,generated or saved evidence artifact
+explanations\live\tx_67603017_C1_gnnexplainer_seed44.json,.json,4415,,generated or saved evidence artifact
+explanations\live\tx_67603017_C1_gnnexplainer_seed45.json,.json,4422,,generated or saved evidence artifact
+explanations\live\tx_67603017_C1_gnnexplainer_seed46.json,.json,4415,,generated or saved evidence artifact
+explanations\live\tx_67603017_C1_reliability_summary.json,.json,3015,,generated or saved evidence artifact
+explanations\live\tx_67603017_C2_gnnexplainer_seed42.json,.json,4176,,generated or saved evidence artifact
+explanations\live\tx_67603017_C2_gnnexplainer_seed43.json,.json,4173,,generated or saved evidence artifact
+explanations\live\tx_67603017_C2_gnnexplainer_seed44.json,.json,4174,,generated or saved evidence artifact
+explanations\live\tx_67603017_C2_gnnexplainer_seed45.json,.json,4175,,generated or saved evidence artifact
+explanations\live\tx_67603017_C2_gnnexplainer_seed46.json,.json,4174,,generated or saved evidence artifact
+explanations\live\tx_67603017_C2_reliability_summary.json,.json,1579,,generated or saved evidence artifact
+explanations\live\tx_9011863_C0_gnnexplainer_seed42.json,.json,4454,,generated or saved evidence artifact
+explanations\live\tx_9011863_C0_gnnexplainer_seed43.json,.json,4451,,generated or saved evidence artifact
+explanations\live\tx_9011863_C0_gnnexplainer_seed44.json,.json,4453,,generated or saved evidence artifact
+explanations\live\tx_9011863_C0_gnnexplainer_seed45.json,.json,4454,,generated or saved evidence artifact
+explanations\live\tx_9011863_C0_gnnexplainer_seed46.json,.json,4452,,generated or saved evidence artifact
+explanations\live\tx_9011863_C0_reliability_summary.json,.json,3407,,generated or saved evidence artifact
+explanations\live\tx_9011863_C0_vs_C1_consistency_summary.json,.json,2419,,generated or saved evidence artifact
+explanations\live\tx_9011863_C1_gnnexplainer_seed42.json,.json,4467,,generated or saved evidence artifact
+explanations\live\tx_9011863_C1_gnnexplainer_seed43.json,.json,4462,,generated or saved evidence artifact
+explanations\live\tx_9011863_C1_gnnexplainer_seed44.json,.json,4474,,generated or saved evidence artifact
+explanations\live\tx_9011863_C1_gnnexplainer_seed45.json,.json,4482,,generated or saved evidence artifact
+explanations\live\tx_9011863_C1_gnnexplainer_seed46.json,.json,4465,,generated or saved evidence artifact
+explanations\live\tx_9011863_C1_reliability_summary.json,.json,3453,,generated or saved evidence artifact
+explanations\live\tx_9011863_C2_gnnexplainer_seed42.json,.json,3526,,generated or saved evidence artifact
+explanations\live\tx_9011863_C2_gnnexplainer_seed43.json,.json,3520,,generated or saved evidence artifact
+explanations\live\tx_9011863_C2_gnnexplainer_seed44.json,.json,3519,,generated or saved evidence artifact
+explanations\live\tx_9011863_C2_gnnexplainer_seed45.json,.json,3514,,generated or saved evidence artifact
+explanations\live\tx_9011863_C2_gnnexplainer_seed46.json,.json,3524,,generated or saved evidence artifact
+explanations\live\tx_9011863_C2_reliability_summary.json,.json,1566,,generated or saved evidence artifact
+explanations\reliability\tx_100795612_C0_reliability_summary.json,.json,3146,,generated or saved evidence artifact
+explanations\reliability\tx_100795612_C0_vs_C1_consistency_summary.json,.json,2255,,generated or saved evidence artifact
+explanations\reliability\tx_100795612_C0_vs_C2_consistency_summary.json,.json,1010,,generated or saved evidence artifact
+explanations\reliability\tx_100795612_C1_reliability_summary.json,.json,3151,,generated or saved evidence artifact
+explanations\reliability\tx_100795612_C1_vs_C2_consistency_summary.json,.json,1012,,generated or saved evidence artifact
+explanations\reliability\tx_100795612_C2_reliability_summary.json,.json,1577,,generated or saved evidence artifact
+explanations\reliability\tx_1802943_C0_reliability_summary.json,.json,3448,,generated or saved evidence artifact
+explanations\reliability\tx_1802943_C0_vs_C1_consistency_summary.json,.json,2417,,generated or saved evidence artifact
+explanations\reliability\tx_1802943_C0_vs_C2_consistency_summary.json,.json,957,,generated or saved evidence artifact
+explanations\reliability\tx_1802943_C1_reliability_summary.json,.json,3230,,generated or saved evidence artifact
+explanations\reliability\tx_1802943_C1_vs_C2_consistency_summary.json,.json,936,,generated or saved evidence artifact
+explanations\reliability\tx_1802943_C2_reliability_summary.json,.json,1580,,generated or saved evidence artifact
+explanations\reliability\tx_199945135_C0_reliability_summary.json,.json,3556,,generated or saved evidence artifact
+explanations\reliability\tx_199945135_C0_vs_C1_consistency_summary.json,.json,2569,,generated or saved evidence artifact
+explanations\reliability\tx_199945135_C0_vs_C2_consistency_summary.json,.json,1005,,generated or saved evidence artifact
+explanations\reliability\tx_199945135_C1_reliability_summary.json,.json,3610,,generated or saved evidence artifact
+explanations\reliability\tx_199945135_C1_vs_C2_consistency_summary.json,.json,1031,,generated or saved evidence artifact
+explanations\reliability\tx_199945135_C2_reliability_summary.json,.json,1579,,generated or saved evidence artifact
+explanations\reliability\tx_5095686_C0_reliability_summary.json,.json,3051,,generated or saved evidence artifact
+explanations\reliability\tx_5095686_C0_vs_C1_consistency_summary.json,.json,2254,,generated or saved evidence artifact
+explanations\reliability\tx_5095686_C0_vs_C2_consistency_summary.json,.json,986,,generated or saved evidence artifact
+explanations\reliability\tx_5095686_C1_reliability_summary.json,.json,3126,,generated or saved evidence artifact
+explanations\reliability\tx_5095686_C1_vs_C2_consistency_summary.json,.json,991,,generated or saved evidence artifact
+explanations\reliability\tx_5095686_C2_reliability_summary.json,.json,1581,,generated or saved evidence artifact
+explanations\reliability\tx_67562986_C0_vs_C2_consistency_summary.json,.json,978,,generated or saved evidence artifact
+explanations\reliability\tx_67562986_C2_reliability_summary.json,.json,1578,,generated or saved evidence artifact
+explanations\reliability\tx_67603017_C0_reliability_summary.json,.json,3031,,generated or saved evidence artifact
+explanations\reliability\tx_67603017_C0_vs_C1_consistency_summary.json,.json,2233,,generated or saved evidence artifact
+explanations\reliability\tx_67603017_C1_reliability_summary.json,.json,3015,,generated or saved evidence artifact
+explanations\reliability\tx_67603017_C2_reliability_summary.json,.json,1579,,generated or saved evidence artifact
+explanations\reliability\tx_9011863_C0_reliability_summary.json,.json,3407,,generated or saved evidence artifact
+explanations\reliability\tx_9011863_C0_vs_C1_consistency_summary.json,.json,2419,,generated or saved evidence artifact
+explanations\reliability\tx_9011863_C1_reliability_summary.json,.json,3453,,generated or saved evidence artifact
+explanations\reliability\tx_9011863_C2_reliability_summary.json,.json,1566,,generated or saved evidence artifact
+explanations\sample_cohort.json,.json,327,,generated or saved evidence artifact
+explanations\subgraphs\.gitkeep,[no extension],35,,generated or saved evidence artifact
+FEATURE_AUDIT.md,.md,31683,209,documentation or audit record
+models\baselines\logistic_balanced.joblib,.joblib,2191,,generated or saved evidence artifact
+models\baselines\logistic_balanced_scaler.joblib,.joblib,4527,,generated or saved evidence artifact
+models\baselines\logistic_unweighted.joblib,.joblib,2191,,generated or saved evidence artifact
+models\baselines\logistic_unweighted_scaler.joblib,.joblib,4527,,generated or saved evidence artifact
+models\baselines\random_forest_balanced.joblib,.joblib,5385273,,generated or saved evidence artifact
+models\baselines\random_forest_unweighted.joblib,.joblib,5373417,,generated or saved evidence artifact
+models\checkpoints\.gitkeep,[no extension],66,,generated or saved evidence artifact
+models\checkpoints\graphsage_C0_seed42.pt,.pt,521027,,generated or saved evidence artifact
+models\checkpoints\graphsage_C1_seed42.pt,.pt,521155,,generated or saved evidence artifact
+models\checkpoints\graphsage_C1_seed42_metadata.json,.json,1679,,generated or saved evidence artifact
+models\checkpoints\graphsage_C2_seed42.pt,.pt,521155,,generated or saved evidence artifact
+models\checkpoints\graphsage_C2_seed42_metadata.json,.json,1666,,generated or saved evidence artifact
+models\checkpoints\v2\graphsage_C0_seed123.pt,.pt,521057,,generated or saved evidence artifact
+notebooks\01_dataset_eda.ipynb,.ipynb,2285767,,interactive notebook; inspect cells before running
+notebooks\02_baseline_models.ipynb,.ipynb,1690919,,interactive notebook; inspect cells before running
+notebooks\03_graph_construction.ipynb,.ipynb,611645,,interactive notebook; inspect cells before running
+notebooks\04_graphsage_baseline.ipynb,.ipynb,48583,,interactive notebook; inspect cells before running
+notebooks\05_graphsage_weighted_bce.ipynb,.ipynb,63652,,interactive notebook; inspect cells before running
+notebooks\06_presentation2_demo.ipynb,.ipynb,5151,,interactive notebook; inspect cells before running
+outputs\explanations\gnnexplainer\C0_explanation.json,.json,5476,,generated or saved evidence artifact
+outputs\explanations\gnnexplainer\C1_explanation.json,.json,5461,,generated or saved evidence artifact
+outputs\explanations\gnnexplainer\C2_explanation.json,.json,5480,,generated or saved evidence artifact
+outputs\logs\.gitkeep,[no extension],0,,generated or saved evidence artifact
+outputs\logs\graphsage_C0_seed42_training.csv,.csv,2299,,generated or saved evidence artifact
+outputs\logs\graphsage_C1_seed42_training.csv,.csv,2016,,generated or saved evidence artifact
+outputs\logs\graphsage_C2_seed42_training.csv,.csv,1966,,generated or saved evidence artifact
+outputs\metrics\.gitkeep,[no extension],28,,generated or saved evidence artifact
+outputs\metrics\C0_vs_C1_comparison.csv,.csv,691,,generated or saved evidence artifact
+outputs\metrics\C0_vs_C1_vs_C2_comparison.csv,.csv,229,,generated or saved evidence artifact
+outputs\metrics\C0_vs_C1_vs_C2_explanation_consistency.csv,.csv,339,,generated or saved evidence artifact
+outputs\metrics\checkpoint_reproduction_v2.csv,.csv,461,,generated or saved evidence artifact
+outputs\metrics\class_by_timestep.csv,.csv,1618,,generated or saved evidence artifact
+outputs\metrics\dataset_eda_summary.csv,.csv,842,,generated or saved evidence artifact
+outputs\metrics\degree_by_class.csv,.csv,472,,generated or saved evidence artifact
+outputs\metrics\graph_construction_summary.csv,.csv,3023,,generated or saved evidence artifact
+outputs\metrics\graphsage_C0_seed42_predictions.csv,.csv,671280,,generated or saved evidence artifact
+outputs\metrics\graphsage_C0_seed42_results.csv,.csv,523,,generated or saved evidence artifact
+outputs\metrics\graphsage_C0_temporal_results.csv,.csv,1210,,generated or saved evidence artifact
+outputs\metrics\graphsage_C1_seed42_predictions.csv,.csv,676754,,generated or saved evidence artifact
+outputs\metrics\graphsage_C1_seed42_results.csv,.csv,523,,generated or saved evidence artifact
+outputs\metrics\graphsage_C1_temporal_results.csv,.csv,1217,,generated or saved evidence artifact
+outputs\metrics\graphsage_C2_seed42_predictions.csv,.csv,682573,,generated or saved evidence artifact
+outputs\metrics\graphsage_C2_seed42_results.csv,.csv,523,,generated or saved evidence artifact
+outputs\metrics\graphsage_C2_temporal_results.csv,.csv,1213,,generated or saved evidence artifact
+outputs\metrics\presentation2_audit.md,.md,692,10,generated or saved evidence artifact
+outputs\metrics\presentation2_demo_transactions.csv,.csv,294,,generated or saved evidence artifact
+outputs\metrics\tabular_baseline_predictions.csv,.csv,1709463,,generated or saved evidence artifact
+outputs\metrics\tabular_baseline_results.csv,.csv,1198,,generated or saved evidence artifact
+outputs\metrics\tabular_validation_results.csv,.csv,3211,,generated or saved evidence artifact
+outputs\metrics\verified_model_benchmark_results.csv,.csv,1778,,generated or saved evidence artifact
+outputs\metrics\week7_verification_report.json,.json,2800,,generated or saved evidence artifact
+outputs\metrics\week7_verification_summary.csv,.csv,444,,generated or saved evidence artifact
+outputs\metrics\wilcoxon_test_results.csv,.csv,160,,generated or saved evidence artifact
+outputs\plots\.gitkeep,[no extension],28,,generated or saved evidence artifact
+outputs\plots\baseline_confusion_matrices.png,.png,293464,,generated or saved evidence artifact
+outputs\plots\baseline_model_comparison.png,.png,160574,,generated or saved evidence artifact
+outputs\plots\baseline_pr_curves.png,.png,283840,,generated or saved evidence artifact
+outputs\plots\baseline_temporal_performance.png,.png,501929,,generated or saved evidence artifact
+outputs\plots\C0_vs_C1_performance_comparison.png,.png,145735,,generated or saved evidence artifact
+outputs\plots\C0_vs_C1_pr_curves.png,.png,264441,,generated or saved evidence artifact
+outputs\plots\C0_vs_C1_temporal_comparison.png,.png,316648,,generated or saved evidence artifact
+outputs\plots\class_distribution.png,.png,265317,,generated or saved evidence artifact
+outputs\plots\degree_distribution.png,.png,586828,,generated or saved evidence artifact
+outputs\plots\explanations\explanation_jaccard_heatmap.png,.png,40131,,generated or saved evidence artifact
+outputs\plots\explanations\feature_importance_comparison.png,.png,94766,,generated or saved evidence artifact
+outputs\plots\explanations\feature_importance_overlay.png,.png,51814,,generated or saved evidence artifact
+outputs\plots\explanations\spearman_correlation.png,.png,42299,,generated or saved evidence artifact
+outputs\plots\final\figure1_model_performance.png,.png,161525,,generated or saved evidence artifact
+outputs\plots\final\figure2_wilcoxon_tests.png,.png,271391,,generated or saved evidence artifact
+outputs\plots\final\figure3_explanation_consistency.png,.png,160923,,generated or saved evidence artifact
+outputs\plots\final\figure4_dashboard.png,.png,285189,,generated or saved evidence artifact
+outputs\plots\graphsage_C0_confusion_matrix.png,.png,66498,,generated or saved evidence artifact
+outputs\plots\graphsage_C0_pr_curve.png,.png,157546,,generated or saved evidence artifact
+outputs\plots\graphsage_C0_temporal_performance.png,.png,183956,,generated or saved evidence artifact
+outputs\plots\graphsage_C0_training_curve.png,.png,295337,,generated or saved evidence artifact
+outputs\plots\graphsage_C1_confusion_matrix.png,.png,65309,,generated or saved evidence artifact
+outputs\plots\graphsage_C1_training_curve.png,.png,306906,,generated or saved evidence artifact
+outputs\plots\graphsage_C2_confusion_matrix.png,.png,49647,,generated or saved evidence artifact
+outputs\plots\graphsage_C2_pr_curve.png,.png,70036,,generated or saved evidence artifact
+outputs\plots\graphsage_C2_training_curve.png,.png,120199,,generated or saved evidence artifact
+outputs\plots\illicit_rate_by_timestep.png,.png,827713,,generated or saved evidence artifact
+outputs\plots\sample_transaction_subgraph.png,.png,433027,,generated or saved evidence artifact
+paper\diagrams\data_document_structure.dot,.dot,1049,,research communication artifact
+paper\diagrams\data_document_structure.mmd,.mmd,541,,research communication artifact
+paper\diagrams\data_document_structure.png,.png,80648,,research communication artifact
+paper\diagrams\data_document_structure.svg,.svg,7017,,research communication artifact
+paper\diagrams\implementation_status.dot,.dot,1410,,research communication artifact
+paper\diagrams\implementation_status.mmd,.mmd,433,,research communication artifact
+paper\diagrams\implementation_status.png,.png,103362,,research communication artifact
+paper\diagrams\implementation_status.svg,.svg,9776,,research communication artifact
+paper\diagrams\ml_process_flow.dot,.dot,991,,research communication artifact
+paper\diagrams\ml_process_flow.mmd,.mmd,376,,research communication artifact
+paper\diagrams\ml_process_flow.png,.png,109735,,research communication artifact
+paper\diagrams\ml_process_flow.svg,.svg,7225,,research communication artifact
+paper\diagrams\system_architecture.dot,.dot,1427,,research communication artifact
+paper\diagrams\system_architecture.mmd,.mmd,479,,research communication artifact
+paper\diagrams\system_architecture.png,.png,152040,,research communication artifact
+paper\diagrams\system_architecture.svg,.svg,12014,,research communication artifact
+paper\graph_construction_pseudocode.md,.md,13735,298,research communication artifact
+paper\graphsage_training_pseudocode.md,.md,8405,167,research communication artifact
+paper\ieee_paper_draft.md,.md,10046,96,research communication artifact
+paper\ieee_paper_final.md,.md,10046,96,research communication artifact
+paper\README_DO_NOT_SUBMIT.md,.md,520,3,research communication artifact
+paper\weighted_bce_pseudocode.md,.md,13119,213,research communication artifact
+presentation\Presentation_Corrected_Pilot.pptx,.pptx,1680657,,research communication artifact
+presentation\README.md,.md,824,5,research communication artifact
+presentation\slide-map.json,.json,3714,,research communication artifact
+PRESENTATION2_DEMO.md,.md,969,11,documentation or audit record
+PROJECT_SYNOPSIS.md,.md,6902,47,documentation or audit record
+README.md,.md,7995,70,documentation or audit record
+requirements.txt,.txt,589,29,project support file
+results\_legacy_unverified\explanations\old_mask_type_reference_node_5seeds.json,.json,26747,,generated or saved evidence artifact
+results\_legacy_unverified\explanations\pgexplainer\C0_pgexplainer.json,.json,5158,,generated or saved evidence artifact
+results\_legacy_unverified\explanations\pgexplainer\C1_pgexplainer.json,.json,5145,,generated or saved evidence artifact
+results\_legacy_unverified\explanations\pgexplainer\C2_pgexplainer.json,.json,5156,,generated or saved evidence artifact
+results\_legacy_unverified\metrics\explanation_seed_stability.csv,.csv,96,,generated or saved evidence artifact
+results\_legacy_unverified\metrics\gnnexplainer_vs_pgexplainer_comparison.csv,.csv,475,,generated or saved evidence artifact
+results\_legacy_unverified\plots\gnn_vs_pg_comparison.png,.png,141894,,generated or saved evidence artifact
+results\_legacy_unverified\README.md,.md,4051,62,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\docs\claims_ledger.md,.md,18976,110,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\paper\ieee_paper_draft.md,.md,14923,178,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\paper\ieee_paper_final.md,.md,14915,178,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\paper\README_DO_NOT_SUBMIT.md,.md,4461,55,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\PRESENTATION2_DEMO.md,.md,2512,44,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\PROJECT_SYNOPSIS.md,.md,19030,356,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\README.md,.md,2540,84,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\scripts\week10_completion_report.py,.py,2363,53,generated or saved evidence artifact
+results\_legacy_unverified\text_before_revision\TRANSACTION_INVESTIGATION_DEMO.md,.md,2120,62,generated or saved evidence artifact
+results\revision_review\checkpoint_inference.csv,.csv,769,,generated or saved evidence artifact
+results\revision_review\checkpoint_inference_cross_environment.csv,.csv,853,,generated or saved evidence artifact
+results\revision_review\evidence_manifest.json,.json,970,,generated or saved evidence artifact
+results\revision_review\pg_pilot_inventory.json,.json,413,,generated or saved evidence artifact
+results\revision_review\pg_pilot_rank_summary.csv,.csv,131,,generated or saved evidence artifact
+results\revision_review\raw_data_counts.json,.json,362,,generated or saved evidence artifact
+results\revision_review\raw_test_timestep_counts.csv,.csv,188,,generated or saved evidence artifact
+results\revision_review\saved_prediction_verification.csv,.csv,662,,generated or saved evidence artifact
+results\v2\explanations\C0\reference_node_5seeds.json,.json,31308,,generated or saved evidence artifact
+results\v2\explanations\pgexplainer\C0_pgexplainer.json,.json,52039,,generated or saved evidence artifact
+results\v2\explanations\pgexplainer\C1_pgexplainer.json,.json,52030,,generated or saved evidence artifact
+results\v2\explanations\pgexplainer\C2_pgexplainer.json,.json,52046,,generated or saved evidence artifact
+results\v2\explanations\pgexplainer\pgexplainer_vs_gnnexplainer_edge_comparison.csv,.csv,3092,,generated or saved evidence artifact
+results\v2\predictions\C0_seed123.npz,.npz,126907,,generated or saved evidence artifact
+results\v3\analysis\friedman_omnibus.csv,.csv,214,,generated or saved evidence artifact
+results\v3\analysis\paired_comparisons.csv,.csv,1847,,generated or saved evidence artifact
+results\v3\analysis\README.md,.md,553,8,generated or saved evidence artifact
+results\v3\analysis\summary.csv,.csv,4057,,generated or saved evidence artifact
+results\v3\analysis\temporal_windows.csv,.csv,14521,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_all_seed1011.pt,.pt,521399,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_all_seed123.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_all_seed42.pt,.pt,521339,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_all_seed456.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_all_seed789.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_local_seed1011.pt,.pt,300275,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_local_seed123.pt,.pt,300245,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_local_seed42.pt,.pt,300215,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_local_seed456.pt,.pt,300245,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C0_local_seed789.pt,.pt,300245,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C1_all_seed1011.pt,.pt,521399,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C1_all_seed123.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C1_all_seed42.pt,.pt,521339,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C1_all_seed456.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C1_all_seed789.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C2_all_seed1011.pt,.pt,521399,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C2_all_seed123.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C2_all_seed42.pt,.pt,521339,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C2_all_seed456.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\checkpoints\graphsage_C2_all_seed789.pt,.pt,521369,,generated or saved evidence artifact
+results\v3\explanations\pgexplainer\C0_pgexplainer.json,.json,52018,,generated or saved evidence artifact
+results\v3\explanations\pgexplainer\C1_pgexplainer.json,.json,52021,,generated or saved evidence artifact
+results\v3\explanations\pgexplainer\C2_pgexplainer.json,.json,52034,,generated or saved evidence artifact
+results\v3\explanations\pgexplainer\pgexplainer_vs_gnnexplainer_edge_comparison.csv,.csv,3222,,generated or saved evidence artifact
+results\v3\predictions\C0_all_seed1011.npz,.npz,126960,,generated or saved evidence artifact
+results\v3\predictions\C0_all_seed123.npz,.npz,126943,,generated or saved evidence artifact
+results\v3\predictions\C0_all_seed42.npz,.npz,126856,,generated or saved evidence artifact
+results\v3\predictions\C0_all_seed456.npz,.npz,127023,,generated or saved evidence artifact
+results\v3\predictions\C0_all_seed789.npz,.npz,126979,,generated or saved evidence artifact
+results\v3\predictions\C0_local_seed1011.npz,.npz,126677,,generated or saved evidence artifact
+results\v3\predictions\C0_local_seed123.npz,.npz,126577,,generated or saved evidence artifact
+results\v3\predictions\C0_local_seed42.npz,.npz,126537,,generated or saved evidence artifact
+results\v3\predictions\C0_local_seed456.npz,.npz,126688,,generated or saved evidence artifact
+results\v3\predictions\C0_local_seed789.npz,.npz,126693,,generated or saved evidence artifact
+results\v3\predictions\C1_all_seed1011.npz,.npz,126384,,generated or saved evidence artifact
+results\v3\predictions\C1_all_seed123.npz,.npz,126592,,generated or saved evidence artifact
+results\v3\predictions\C1_all_seed42.npz,.npz,126548,,generated or saved evidence artifact
+results\v3\predictions\C1_all_seed456.npz,.npz,126747,,generated or saved evidence artifact
+results\v3\predictions\C1_all_seed789.npz,.npz,126662,,generated or saved evidence artifact
+results\v3\predictions\C2_all_seed1011.npz,.npz,124785,,generated or saved evidence artifact
+results\v3\predictions\C2_all_seed123.npz,.npz,125496,,generated or saved evidence artifact
+results\v3\predictions\C2_all_seed42.npz,.npz,125142,,generated or saved evidence artifact
+results\v3\predictions\C2_all_seed456.npz,.npz,125236,,generated or saved evidence artifact
+results\v3\predictions\C2_all_seed789.npz,.npz,125039,,generated or saved evidence artifact
+results\v3\study_manifest.json,.json,1038,,generated or saved evidence artifact
+results\v3\training\C0_all_seed1011\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_all_seed1011\config.json,.json,601,,generated or saved evidence artifact
+results\v3\training\C0_all_seed1011\per_timestep.csv,.csv,1356,,generated or saved evidence artifact
+results\v3\training\C0_all_seed1011\summary.csv,.csv,541,,generated or saved evidence artifact
+results\v3\training\C0_all_seed1011\training_curve.csv,.csv,2855,,generated or saved evidence artifact
+results\v3\training\C0_all_seed123\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_all_seed123\config.json,.json,600,,generated or saved evidence artifact
+results\v3\training\C0_all_seed123\per_timestep.csv,.csv,1353,,generated or saved evidence artifact
+results\v3\training\C0_all_seed123\summary.csv,.csv,541,,generated or saved evidence artifact
+results\v3\training\C0_all_seed123\training_curve.csv,.csv,3095,,generated or saved evidence artifact
+results\v3\training\C0_all_seed42\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_all_seed42\config.json,.json,599,,generated or saved evidence artifact
+results\v3\training\C0_all_seed42\per_timestep.csv,.csv,1340,,generated or saved evidence artifact
+results\v3\training\C0_all_seed42\summary.csv,.csv,539,,generated or saved evidence artifact
+results\v3\training\C0_all_seed42\training_curve.csv,.csv,3017,,generated or saved evidence artifact
+results\v3\training\C0_all_seed456\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_all_seed456\config.json,.json,600,,generated or saved evidence artifact
+results\v3\training\C0_all_seed456\per_timestep.csv,.csv,1350,,generated or saved evidence artifact
+results\v3\training\C0_all_seed456\summary.csv,.csv,540,,generated or saved evidence artifact
+results\v3\training\C0_all_seed456\training_curve.csv,.csv,2762,,generated or saved evidence artifact
+results\v3\training\C0_all_seed789\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_all_seed789\config.json,.json,600,,generated or saved evidence artifact
+results\v3\training\C0_all_seed789\per_timestep.csv,.csv,1416,,generated or saved evidence artifact
+results\v3\training\C0_all_seed789\summary.csv,.csv,540,,generated or saved evidence artifact
+results\v3\training\C0_all_seed789\training_curve.csv,.csv,3010,,generated or saved evidence artifact
+results\v3\training\C0_local_seed1011\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_local_seed1011\config.json,.json,603,,generated or saved evidence artifact
+results\v3\training\C0_local_seed1011\per_timestep.csv,.csv,1442,,generated or saved evidence artifact
+results\v3\training\C0_local_seed1011\summary.csv,.csv,542,,generated or saved evidence artifact
+results\v3\training\C0_local_seed1011\training_curve.csv,.csv,3564,,generated or saved evidence artifact
+results\v3\training\C0_local_seed123\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_local_seed123\config.json,.json,602,,generated or saved evidence artifact
+results\v3\training\C0_local_seed123\per_timestep.csv,.csv,1433,,generated or saved evidence artifact
+results\v3\training\C0_local_seed123\summary.csv,.csv,542,,generated or saved evidence artifact
+results\v3\training\C0_local_seed123\training_curve.csv,.csv,3657,,generated or saved evidence artifact
+results\v3\training\C0_local_seed42\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_local_seed42\config.json,.json,601,,generated or saved evidence artifact
+results\v3\training\C0_local_seed42\per_timestep.csv,.csv,1383,,generated or saved evidence artifact
+results\v3\training\C0_local_seed42\summary.csv,.csv,541,,generated or saved evidence artifact
+results\v3\training\C0_local_seed42\training_curve.csv,.csv,4769,,generated or saved evidence artifact
+results\v3\training\C0_local_seed456\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_local_seed456\config.json,.json,602,,generated or saved evidence artifact
+results\v3\training\C0_local_seed456\per_timestep.csv,.csv,1433,,generated or saved evidence artifact
+results\v3\training\C0_local_seed456\summary.csv,.csv,543,,generated or saved evidence artifact
+results\v3\training\C0_local_seed456\training_curve.csv,.csv,5812,,generated or saved evidence artifact
+results\v3\training\C0_local_seed789\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C0_local_seed789\config.json,.json,602,,generated or saved evidence artifact
+results\v3\training\C0_local_seed789\per_timestep.csv,.csv,1434,,generated or saved evidence artifact
+results\v3\training\C0_local_seed789\summary.csv,.csv,540,,generated or saved evidence artifact
+results\v3\training\C0_local_seed789\training_curve.csv,.csv,4360,,generated or saved evidence artifact
+results\v3\training\C1_all_seed1011\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C1_all_seed1011\config.json,.json,626,,generated or saved evidence artifact
+results\v3\training\C1_all_seed1011\per_timestep.csv,.csv,1398,,generated or saved evidence artifact
+results\v3\training\C1_all_seed1011\summary.csv,.csv,574,,generated or saved evidence artifact
+results\v3\training\C1_all_seed1011\training_curve.csv,.csv,2511,,generated or saved evidence artifact
+results\v3\training\C1_all_seed123\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C1_all_seed123\config.json,.json,625,,generated or saved evidence artifact
+results\v3\training\C1_all_seed123\per_timestep.csv,.csv,1334,,generated or saved evidence artifact
+results\v3\training\C1_all_seed123\summary.csv,.csv,573,,generated or saved evidence artifact
+results\v3\training\C1_all_seed123\training_curve.csv,.csv,3154,,generated or saved evidence artifact
+results\v3\training\C1_all_seed42\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C1_all_seed42\config.json,.json,624,,generated or saved evidence artifact
+results\v3\training\C1_all_seed42\per_timestep.csv,.csv,1355,,generated or saved evidence artifact
+results\v3\training\C1_all_seed42\summary.csv,.csv,572,,generated or saved evidence artifact
+results\v3\training\C1_all_seed42\training_curve.csv,.csv,2584,,generated or saved evidence artifact
+results\v3\training\C1_all_seed456\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C1_all_seed456\config.json,.json,625,,generated or saved evidence artifact
+results\v3\training\C1_all_seed456\per_timestep.csv,.csv,1386,,generated or saved evidence artifact
+results\v3\training\C1_all_seed456\summary.csv,.csv,570,,generated or saved evidence artifact
+results\v3\training\C1_all_seed456\training_curve.csv,.csv,2896,,generated or saved evidence artifact
+results\v3\training\C1_all_seed789\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C1_all_seed789\config.json,.json,625,,generated or saved evidence artifact
+results\v3\training\C1_all_seed789\per_timestep.csv,.csv,1382,,generated or saved evidence artifact
+results\v3\training\C1_all_seed789\summary.csv,.csv,574,,generated or saved evidence artifact
+results\v3\training\C1_all_seed789\training_curve.csv,.csv,2902,,generated or saved evidence artifact
+results\v3\training\C2_all_seed1011\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C2_all_seed1011\config.json,.json,601,,generated or saved evidence artifact
+results\v3\training\C2_all_seed1011\per_timestep.csv,.csv,1407,,generated or saved evidence artifact
+results\v3\training\C2_all_seed1011\summary.csv,.csv,542,,generated or saved evidence artifact
+results\v3\training\C2_all_seed1011\training_curve.csv,.csv,2169,,generated or saved evidence artifact
+results\v3\training\C2_all_seed123\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C2_all_seed123\config.json,.json,600,,generated or saved evidence artifact
+results\v3\training\C2_all_seed123\per_timestep.csv,.csv,1370,,generated or saved evidence artifact
+results\v3\training\C2_all_seed123\summary.csv,.csv,541,,generated or saved evidence artifact
+results\v3\training\C2_all_seed123\training_curve.csv,.csv,3159,,generated or saved evidence artifact
+results\v3\training\C2_all_seed42\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C2_all_seed42\config.json,.json,599,,generated or saved evidence artifact
+results\v3\training\C2_all_seed42\per_timestep.csv,.csv,1369,,generated or saved evidence artifact
+results\v3\training\C2_all_seed42\summary.csv,.csv,539,,generated or saved evidence artifact
+results\v3\training\C2_all_seed42\training_curve.csv,.csv,2586,,generated or saved evidence artifact
+results\v3\training\C2_all_seed456\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C2_all_seed456\config.json,.json,600,,generated or saved evidence artifact
+results\v3\training\C2_all_seed456\per_timestep.csv,.csv,1335,,generated or saved evidence artifact
+results\v3\training\C2_all_seed456\summary.csv,.csv,539,,generated or saved evidence artifact
+results\v3\training\C2_all_seed456\training_curve.csv,.csv,2668,,generated or saved evidence artifact
+results\v3\training\C2_all_seed789\COMPLETE,[no extension],69,,generated or saved evidence artifact
+results\v3\training\C2_all_seed789\config.json,.json,600,,generated or saved evidence artifact
+results\v3\training\C2_all_seed789\per_timestep.csv,.csv,1395,,generated or saved evidence artifact
+results\v3\training\C2_all_seed789\summary.csv,.csv,540,,generated or saved evidence artifact
+results\v3\training\C2_all_seed789\training_curve.csv,.csv,2339,,generated or saved evidence artifact
+results\v3\training\lr_balanced_all_seed42\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\lr_balanced_all_seed42\model.joblib,.joblib,5981,,generated or saved evidence artifact
+results\v3\training\lr_balanced_all_seed42\per_timestep.csv,.csv,2813,,generated or saved evidence artifact
+results\v3\training\lr_balanced_all_seed42\predictions.npz,.npz,125229,,generated or saved evidence artifact
+results\v3\training\lr_balanced_all_seed42\summary.csv,.csv,442,,generated or saved evidence artifact
+results\v3\training\per_timestep.csv,.csv,82747,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed1011\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed1011\model.joblib,.joblib,5401961,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed1011\per_timestep.csv,.csv,2765,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed1011\predictions.npz,.npz,141413,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed1011\summary.csv,.csv,447,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed123\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed123\model.joblib,.joblib,5425161,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed123\per_timestep.csv,.csv,2604,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed123\predictions.npz,.npz,139385,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed123\summary.csv,.csv,443,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed42\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed42\model.joblib,.joblib,5516201,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed42\per_timestep.csv,.csv,2720,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed42\predictions.npz,.npz,137564,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed42\summary.csv,.csv,443,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed456\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed456\model.joblib,.joblib,5412681,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed456\per_timestep.csv,.csv,2720,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed456\predictions.npz,.npz,140060,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed456\summary.csv,.csv,444,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed789\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed789\model.joblib,.joblib,5437161,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed789\per_timestep.csv,.csv,2737,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed789\predictions.npz,.npz,144790,,generated or saved evidence artifact
+results\v3\training\rf_balanced_all_seed789\summary.csv,.csv,446,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed1011\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed1011\model.joblib,.joblib,5459705,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed1011\per_timestep.csv,.csv,2657,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed1011\predictions.npz,.npz,154376,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed1011\summary.csv,.csv,448,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed123\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed123\model.joblib,.joblib,5451545,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed123\per_timestep.csv,.csv,2638,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed123\predictions.npz,.npz,156209,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed123\summary.csv,.csv,446,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed42\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed42\model.joblib,.joblib,5373465,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed42\per_timestep.csv,.csv,2717,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed42\predictions.npz,.npz,154660,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed42\summary.csv,.csv,448,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed456\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed456\model.joblib,.joblib,5391705,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed456\per_timestep.csv,.csv,2641,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed456\predictions.npz,.npz,153038,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed456\summary.csv,.csv,446,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed789\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed789\model.joblib,.joblib,5398905,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed789\per_timestep.csv,.csv,2654,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed789\predictions.npz,.npz,147082,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_all_seed789\summary.csv,.csv,449,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed1011\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed1011\model.joblib,.joblib,5701145,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed1011\per_timestep.csv,.csv,2720,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed1011\predictions.npz,.npz,148494,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed1011\summary.csv,.csv,444,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed123\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed123\model.joblib,.joblib,5656025,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed123\per_timestep.csv,.csv,2665,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed123\predictions.npz,.npz,150483,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed123\summary.csv,.csv,448,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed42\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed42\model.joblib,.joblib,5637145,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed42\per_timestep.csv,.csv,2697,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed42\predictions.npz,.npz,148519,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed42\summary.csv,.csv,449,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed456\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed456\model.joblib,.joblib,5524665,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed456\per_timestep.csv,.csv,2721,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed456\predictions.npz,.npz,149045,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed456\summary.csv,.csv,452,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed789\COMPLETE,[no extension],9,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed789\model.joblib,.joblib,5699865,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed789\per_timestep.csv,.csv,2717,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed789\predictions.npz,.npz,148774,,generated or saved evidence artifact
+results\v3\training\rf_unweighted_local_seed789\summary.csv,.csv,452,,generated or saved evidence artifact
+results\v3\training\runs.csv,.csv,11667,,generated or saved evidence artifact
+results\v3_10seed\checkpoints\graphsage_C0_all_seed42.pt,.pt,521339,,generated or saved evidence artifact
+results\v3_10seed\predictions\C0_all_seed42.npz,.npz,126829,,generated or saved evidence artifact
+results\v3_10seed\study_manifest.json,.json,1129,,generated or saved evidence artifact
+results\v3_10seed\training\C0_all_seed42\COMPLETE,[no extension],70,,generated or saved evidence artifact
+results\v3_10seed\training\C0_all_seed42\config.json,.json,632,,generated or saved evidence artifact
+results\v3_10seed\training\C0_all_seed42\per_timestep.csv,.csv,1357,,generated or saved evidence artifact
+results\v3_10seed\training\C0_all_seed42\summary.csv,.csv,542,,generated or saved evidence artifact
+results\v3_10seed\training\C0_all_seed42\training_curve.csv,.csv,3046,,generated or saved evidence artifact
+scratch\audit_item1.py,.py,3068,61,historical scratch work; inspect before running
+scratch\audit_item4.py,.py,6889,140,historical scratch work; inspect before running
+scratch\audit_item_caches.py,.py,3932,99,historical scratch work; inspect before running
+scratch\audit_item_probabilities.py,.py,4082,98,historical scratch work; inspect before running
+scratch\audit_item_thresholds.py,.py,3283,69,historical scratch work; inspect before running
+scratch\audit_read_only_corrections.py,.py,5037,111,historical scratch work; inspect before running
+scratch\check_api.py,.py,1137,44,historical scratch work; inspect before running
+scratch\check_tx_199945135_subgraph.py,.py,1860,47,historical scratch work; inspect before running
+scratch\execute_week10_task1.py,.py,8183,202,historical scratch work; inspect before running
+scratch\execute_week9.py,.py,31642,635,historical scratch work; inspect before running
+scratch\generate_final_figures.py,.py,8004,165,historical scratch work; inspect before running
+scratch\measure_after.py,.py,9950,238,historical scratch work; inspect before running
+scratch\measure_before.py,.py,10221,243,historical scratch work; inspect before running
+scratch\plot_cross_method.py,.py,1725,40,historical scratch work; inspect before running
+scratch\run_behavioural_check.py,.py,1807,49,historical scratch work; inspect before running
+scratch\run_deep_checkup.py,.py,15089,238,historical scratch work; inspect before running
+scratch\run_final_week10_audit.py,.py,4460,100,historical scratch work; inspect before running
+scratch\run_full_requirements_audit.py,.py,15405,254,historical scratch work; inspect before running
+scratch\run_week10_task1.py,.py,4862,99,historical scratch work; inspect before running
+scratch\run_week10_task2.py,.py,1808,33,historical scratch work; inspect before running
+scratch\task2.py,.py,3108,161,historical scratch work; inspect before running
+scratch\task3.py,.py,3545,149,historical scratch work; inspect before running
+scratch\task4.py,.py,5761,221,historical scratch work; inspect before running
+scratch\task5.py,.py,12642,359,historical scratch work; inspect before running
+scratch\task6.py,.py,2622,107,historical scratch work; inspect before running
+scratch\test_20epochs.py,.py,1797,50,historical scratch work; inspect before running
+scratch\test_acceptance_criteria.py,.py,3491,81,historical scratch work; inspect before running
+scratch\test_c0_explainer.py,.py,2463,59,historical scratch work; inspect before running
+scratch\test_explainer_wrapper.py,.py,3111,98,historical scratch work; inspect before running
+scratch\test_hard_masks.py,.py,1021,31,historical scratch work; inspect before running
+scratch\test_mask_types.py,.py,1586,43,historical scratch work; inspect before running
+scratch\test_pg_call.py,.py,1418,41,historical scratch work; inspect before running
+scratch\test_pg_debug.py,.py,2031,52,historical scratch work; inspect before running
+scratch\test_pg_embed.py,.py,162,5,historical scratch work; inspect before running
+scratch\test_pg_full.py,.py,1330,41,historical scratch work; inspect before running
+scratch\test_pg_inputs.py,.py,223,6,historical scratch work; inspect before running
+scratch\test_pg_loss.py,.py,218,6,historical scratch work; inspect before running
+scratch\test_pg_node0.py,.py,1362,41,historical scratch work; inspect before running
+scratch\test_pg_reg.py,.py,171,5,historical scratch work; inspect before running
+scratch\test_pg_sig.py,.py,560,17,historical scratch work; inspect before running
+scratch\test_pg_train.py,.py,1644,50,historical scratch work; inspect before running
+scratch\test_pg_train_src.py,.py,152,5,historical scratch work; inspect before running
+scratch\test_pgexplainer_api.py,.py,851,28,historical scratch work; inspect before running
+scratch\test_random_check.py,.py,3065,87,historical scratch work; inspect before running
+scratch\test_seeding_real.py,.py,2752,86,historical scratch work; inspect before running
+scratch\test_subgraph_check.py,.py,1722,36,historical scratch work; inspect before running
+scratch\test_top10_spearman.py,.py,1169,28,historical scratch work; inspect before running
+scratch\week10_task1.py,.py,7946,192,historical scratch work; inspect before running
+scratch\week10_task2_cross_method.py,.py,2091,58,historical scratch work; inspect before running
+scratch\week9_complete_c2.py,.py,16176,350,historical scratch work; inspect before running
+scratch\week9_user_prompt.txt,.txt,4219,185,historical scratch work; inspect before running
+scratch\week9_user_prompt_full.txt,.txt,9680,437,historical scratch work; inspect before running
+scripts\analyse_study_v3.py,.py,3826,65,application or research source code
+scripts\check_presentation2_integrity.py,.py,2517,33,application or research source code
+scripts\compare_three_way.py,.py,1500,35,application or research source code
+scripts\compute_wilcoxon.py,.py,1178,42,application or research source code
+scripts\generate_reference_explanation_5seeds.py,.py,4190,127,application or research source code
+scripts\preflight_release.py,.py,1191,21,application or research source code
+scripts\prepare_data_safe.py,.py,2706,46,application or research source code
+scripts\report_temporal_drift_v3.py,.py,1531,28,application or research source code
+scripts\restore_supplied_data.py,.py,1940,34,application or research source code
+scripts\run_cohort_v3.py,.py,9499,156,application or research source code
+scripts\run_real_pgexplainer.py,.py,12642,314,application or research source code
+scripts\run_study_v3.py,.py,6255,106,application or research source code
+scripts\run_transaction_investigation_reliability.py,.py,3936,81,application or research source code
+scripts\run_week8_audit.py,.py,6805,131,application or research source code
+scripts\train_c2.py,.py,18986,439,application or research source code
+scripts\train_gnn_condition.py,.py,12807,309,application or research source code
+scripts\update_benchmark.py,.py,2414,53,application or research source code
+scripts\verify_c2.py,.py,2561,51,application or research source code
+scripts\verify_checkpoint_inference.py,.py,3726,60,application or research source code
+scripts\verify_checkpoints_v2.py,.py,5363,152,application or research source code
+scripts\verify_raw_data.py,.py,1615,25,application or research source code
+scripts\verify_saved_evidence.py,.py,2096,35,application or research source code
+scripts\verify_seed_reproducibility.py,.py,1375,44,application or research source code
+scripts\verify_transaction_investigation.py,.py,1648,52,application or research source code
+scripts\verify_v3_artifacts.py,.py,3517,39,application or research source code
+scripts\verify_week7.py,.py,19695,434,application or research source code
+scripts\week10_completion_report.py,.py,923,17,application or research source code
+scripts\week8_completion_report.py,.py,2498,48,application or research source code
+src\__init__.py,.py,1593,43,application or research source code
+src\config.py,.py,8479,202,application or research source code
+src\data_loader.py,.py,10638,271,application or research source code
+src\evaluate.py,.py,7911,207,application or research source code
+src\explain.py,.py,15158,410,application or research source code
+src\graph_builder.py,.py,34596,952,application or research source code
+src\models.py,.py,7118,198,application or research source code
+src\preprocessing.py,.py,6842,196,application or research source code
+src\train.py,.py,20159,532,application or research source code
+src\transaction_investigation.py,.py,111597,2685,application or research source code
+START_HERE.md,.md,2235,37,documentation or audit record
+tests\test_dashboard_integrity.py,.py,1448,29,automated test code
+tests\test_dashboard_v3_comparison.py,.py,3857,96,automated test code
+tests\test_data_loader.py,.py,4814,112,automated test code
+tests\test_evaluate.py,.py,2985,85,automated test code
+tests\test_explain.py,.py,12743,307,automated test code
+tests\test_explanation_c2_reliability.py,.py,4776,134,automated test code
+tests\test_graph_builder.py,.py,6250,148,automated test code
+tests\test_graphsage_training.py,.py,7798,188,automated test code
+tests\test_integrity_fixes.py,.py,7801,157,automated test code
+tests\test_investigation_suite.py,.py,18191,414,automated test code
+tests\test_models.py,.py,2454,67,automated test code
+tests\test_page_7_streamlit_apptest.py,.py,7901,161,automated test code
+tests\test_transaction_explorer_c2.py,.py,12629,342,automated test code
+tests\test_transaction_investigation_reliability.py,.py,10623,234,automated test code
+tests\test_transaction_lab_formula.py,.py,2576,77,automated test code
+tests\test_transaction_picker.py,.py,8089,225,automated test code
+tests\test_weighted_bce_training.py,.py,11662,248,automated test code
+TRANSACTION_INVESTIGATION_DEMO.md,.md,1875,15,documentation or audit record

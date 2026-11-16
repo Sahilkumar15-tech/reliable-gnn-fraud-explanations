@@ -1,0 +1,6653 @@
+{
+  "input": "/data/project-corrected/presentation/Presentation_Corrected_Pilot.pptx",
+  "valid": false,
+  "package": {
+    "entries": 146,
+    "uncompressedBytes": 2235295
+  },
+  "slideSize": {
+    "widthEmu": 12192000,
+    "heightEmu": 6858000
+  },
+  "slideCount": 32,
+  "metadata": {},
+  "slides": [
+    {
+      "slide": 1,
+      "shapes": [
+        {
+          "shapeId": 14,
+          "name": "Straight Connector 13",
+          "type": "LINE (9)",
+          "boundsEmu": [
+            4648856,
+            2200000,
+            10504063,
+            2200000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 23,
+          "name": "Group 22",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            349466,
+            11832251,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 19,
+          "name": "Rectangle 18",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3890097,
+            1150000,
+            10680970,
+            2050000
+          ],
+          "textCharacters": 79,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 2,
+          "name": "Picture 1",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            544937,
+            679837,
+            2830937,
+            4432939
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 4,
+          "name": "Rectangle 3",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            2095884,
+            5141065,
+            6346756,
+            6156728
+          ],
+          "textCharacters": 66,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 6,
+          "name": "Rectangle 5",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7581379,
+            5110432,
+            11832251,
+            6126095
+          ],
+          "textCharacters": 80,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "TextBox 9",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4648856,
+            2300000,
+            11035875,
+            2585421
+          ],
+          "textCharacters": 37,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 12,
+          "name": "Slide Number Placeholder 11",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6375806,
+            11353800,
+            6740931
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 13,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Working evidence-review presentation, not a certified final academic submission. Classification results on slide 22 are historical seed-42 results."
+    },
+    {
+      "slide": 2,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 38,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1500000,
+            10600000,
+            2260000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            800000,
+            1560000,
+            10400000,
+            2220000
+          ],
+          "textCharacters": 138,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            2500000,
+            10600000,
+            6200000
+          ],
+          "textCharacters": 1091,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 3,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1500000,
+            5450000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            1700000,
+            5230000,
+            6010000
+          ],
+          "textCharacters": 545,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "Rounded Rectangle 29",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            1500000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            1700000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 481,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 4,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "TextBox 27",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            1500000,
+            4100000,
+            3300000
+          ],
+          "textCharacters": 54,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            4400000,
+            1500000,
+            7350000,
+            3725000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4620000,
+            1700000,
+            7130000,
+            3585000
+          ],
+          "textCharacters": 91,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7550000,
+            1500000,
+            10500000,
+            3725000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7770000,
+            1700000,
+            10280000,
+            3585000
+          ],
+          "textCharacters": 93,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "Rounded Rectangle 32",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            4400000,
+            3925000,
+            7350000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4620000,
+            4125000,
+            7130000,
+            6010000
+          ],
+          "textCharacters": 84,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "Rounded Rectangle 34",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7550000,
+            3925000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7770000,
+            4125000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 102,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 5,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 2,
+          "name": "Picture 1",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 5,
+          "name": "TextBox 4",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 50,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 100,
+          "name": "Module TextBox 1",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1349262,
+            10523283,
+            2180259
+          ],
+          "textCharacters": 171,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 101,
+          "name": "Module TextBox 2",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            3321451,
+            10350812,
+            4152448
+          ],
+          "textCharacters": 161,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 102,
+          "name": "Module TextBox 3",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            2309269,
+            10629837,
+            3140266
+          ],
+          "textCharacters": 166,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 103,
+          "name": "Module TextBox 4",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            4442224,
+            10743452,
+            5273221
+          ],
+          "textCharacters": 192,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 104,
+          "name": "Module TextBox 5",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            440247,
+            5454406,
+            11751752,
+            6304406
+          ],
+          "textCharacters": 176,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 6,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 52,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "TextBox 27",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            1500000,
+            2750000,
+            2020000
+          ],
+          "textCharacters": 7,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            2060000,
+            2750000,
+            2360000
+          ],
+          "textCharacters": 17,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2850000,
+            1500000,
+            5000000,
+            2020000
+          ],
+          "textCharacters": 7,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2850000,
+            2060000,
+            5000000,
+            2360000
+          ],
+          "textCharacters": 27,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5100000,
+            1500000,
+            7250000,
+            2020000
+          ],
+          "textCharacters": 2,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "TextBox 32",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5100000,
+            2060000,
+            7250000,
+            2360000
+          ],
+          "textCharacters": 27,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            2850000,
+            2750000,
+            3370000
+          ],
+          "textCharacters": 3,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "TextBox 34",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            3410000,
+            2750000,
+            3710000
+          ],
+          "textCharacters": 14,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2850000,
+            2850000,
+            5000000,
+            3370000
+          ],
+          "textCharacters": 6,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 37,
+          "name": "TextBox 36",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2850000,
+            3410000,
+            5000000,
+            3710000
+          ],
+          "textCharacters": 21,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 38,
+          "name": "TextBox 37",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5100000,
+            2850000,
+            7250000,
+            3370000
+          ],
+          "textCharacters": 5,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 39,
+          "name": "TextBox 38",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5100000,
+            3410000,
+            7250000,
+            3710000
+          ],
+          "textCharacters": 34,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 40,
+          "name": "TextBox 39",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            4350000,
+            7200000,
+            6150000
+          ],
+          "textCharacters": 270,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 41,
+          "name": "Rounded Rectangle 40",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7450000,
+            1500000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 42,
+          "name": "TextBox 41",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7670000,
+            1700000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 342,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 7,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 52,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Picture 27",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            600000,
+            1810544,
+            6900000,
+            5839455
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7150000,
+            1500000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7370000,
+            1700000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 279,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 8,
+      "shapes": [
+        {
+          "shapeId": 14,
+          "name": "Straight Connector 13",
+          "type": "LINE (9)",
+          "boundsEmu": [
+            4287946,
+            3020912,
+            8869395,
+            3020913
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 23,
+          "name": "Group 22",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            349466,
+            11832251,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 19,
+          "name": "Rectangle 18",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            4287946,
+            2300000,
+            11785160,
+            2946331
+          ],
+          "textCharacters": 26,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Picture 27",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            1229360,
+            1702366,
+            3535679,
+            5250858
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 4,
+          "name": "Slide Number Placeholder 3",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 5,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4287946,
+            1050000,
+            7287946,
+            1450000
+          ],
+          "textCharacters": 7,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4287946,
+            1350000,
+            7287946,
+            2150000
+          ],
+          "textCharacters": 2,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [
+        {
+          "firstShapeId": 29,
+          "firstShapeName": "TextBox 28",
+          "secondShapeId": 30,
+          "secondShapeName": "TextBox 29",
+          "widthEmu": 3000000,
+          "heightEmu": 100000
+        }
+      ],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 9,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 52,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 93,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Table 28",
+          "type": "TABLE (19)",
+          "boundsEmu": [
+            600000,
+            1900000,
+            10799998,
+            5500000
+          ],
+          "textCharacters": 492,
+          "placeholder": false,
+          "picture": false,
+          "table": true,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 10,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 55,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 54,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            3766666,
+            4950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            2150000,
+            3546666,
+            4810000
+          ],
+          "textCharacters": 77,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            1950000,
+            7133332,
+            4950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            2150000,
+            6913332,
+            4810000
+          ],
+          "textCharacters": 81,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "Rounded Rectangle 32",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            1950000,
+            10499998,
+            4950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            2150000,
+            10279998,
+            4810000
+          ],
+          "textCharacters": 93,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 11,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 47,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1650000,
+            5450000,
+            5250000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            1850000,
+            5230000,
+            5110000
+          ],
+          "textCharacters": 177,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "Rounded Rectangle 29",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            1650000,
+            10500000,
+            5250000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            1850000,
+            10280000,
+            5110000
+          ],
+          "textCharacters": 148,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 12,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 51,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 44,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            5450000,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            2150000,
+            5230000,
+            3810000
+          ],
+          "textCharacters": 69,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            1950000,
+            10500000,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            2150000,
+            10280000,
+            3810000
+          ],
+          "textCharacters": 67,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "Rounded Rectangle 32",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            4150000,
+            5450000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            4350000,
+            5230000,
+            6010000
+          ],
+          "textCharacters": 93,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "Rounded Rectangle 34",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            4150000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            4350000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 96,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 13,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1550000,
+            5450000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            1750000,
+            5230000,
+            6010000
+          ],
+          "textCharacters": 238,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "Rounded Rectangle 29",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            1550000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            1750000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 238,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 14,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 40,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 99,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Table 28",
+          "type": "TABLE (19)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            10799997,
+            5790000
+          ],
+          "textCharacters": 340,
+          "placeholder": false,
+          "picture": false,
+          "table": true,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 15,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Table 27",
+          "type": "TABLE (19)",
+          "boundsEmu": [
+            600000,
+            1600000,
+            10499998,
+            5700000
+          ],
+          "textCharacters": 747,
+          "placeholder": false,
+          "picture": false,
+          "table": true,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 16,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 44,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 32,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            5450000,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            2150000,
+            5230000,
+            3810000
+          ],
+          "textCharacters": 114,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            1950000,
+            10500000,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            2150000,
+            10280000,
+            3810000
+          ],
+          "textCharacters": 95,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "Rounded Rectangle 32",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            4150000,
+            5450000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            4350000,
+            5230000,
+            6010000
+          ],
+          "textCharacters": 136,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "Rounded Rectangle 34",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            4150000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            4350000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 120,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 17,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 50,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1550000,
+            3766666,
+            3750000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            1750000,
+            3546666,
+            3610000
+          ],
+          "textCharacters": 29,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "Rounded Rectangle 29",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            1550000,
+            7133332,
+            3750000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            1750000,
+            6913332,
+            3610000
+          ],
+          "textCharacters": 33,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "Rounded Rectangle 31",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            1550000,
+            10499998,
+            3750000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "TextBox 32",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            1750000,
+            10279998,
+            3610000
+          ],
+          "textCharacters": 29,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "Rounded Rectangle 33",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            3950000,
+            3766666,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "TextBox 34",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            4150000,
+            3546666,
+            6010000
+          ],
+          "textCharacters": 21,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "Rounded Rectangle 35",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            3950000,
+            7133332,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 37,
+          "name": "TextBox 36",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            4150000,
+            6913332,
+            6010000
+          ],
+          "textCharacters": 32,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 38,
+          "name": "Rounded Rectangle 37",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            3950000,
+            10499998,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 39,
+          "name": "TextBox 38",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            4150000,
+            10279998,
+            6010000
+          ],
+          "textCharacters": 25,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 18,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 44,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Picture 27",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            600000,
+            1773444,
+            10500000,
+            3776556
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Picture 28",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            600000,
+            4105508,
+            10500000,
+            6044491
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 19,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 50,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1550000,
+            6900000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            1750000,
+            6680000,
+            6010000
+          ],
+          "textCharacters": 328,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "Picture 29",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            7882353,
+            1450000,
+            9817647,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 20,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 82,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            5450000,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            2150000,
+            5230000,
+            3810000
+          ],
+          "textCharacters": 90,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            1950000,
+            10500000,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            2150000,
+            10280000,
+            3810000
+          ],
+          "textCharacters": 94,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "Rounded Rectangle 32",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            4150000,
+            5450000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            4350000,
+            5230000,
+            6010000
+          ],
+          "textCharacters": 82,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "Rounded Rectangle 34",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            5650000,
+            4150000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5870000,
+            4350000,
+            10280000,
+            6010000
+          ],
+          "textCharacters": 98,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 21,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1550000,
+            3766666,
+            3750000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            1750000,
+            3546666,
+            3610000
+          ],
+          "textCharacters": 25,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "Rounded Rectangle 29",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            1550000,
+            7133332,
+            3750000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            1750000,
+            6913332,
+            3610000
+          ],
+          "textCharacters": 23,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "Rounded Rectangle 31",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            1550000,
+            10499998,
+            3750000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "TextBox 32",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            1750000,
+            10279998,
+            3610000
+          ],
+          "textCharacters": 22,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "Rounded Rectangle 33",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            3950000,
+            3766666,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "TextBox 34",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            4150000,
+            3546666,
+            6010000
+          ],
+          "textCharacters": 22,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "Rounded Rectangle 35",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            3950000,
+            7133332,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 37,
+          "name": "TextBox 36",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            4150000,
+            6913332,
+            6010000
+          ],
+          "textCharacters": 33,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 38,
+          "name": "Rounded Rectangle 37",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            3950000,
+            10499998,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 39,
+          "name": "TextBox 38",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            4150000,
+            10279998,
+            6010000
+          ],
+          "textCharacters": 35,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 22,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 51,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 95,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Table 28",
+          "type": "TABLE (19)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            10799999,
+            5870000
+          ],
+          "textCharacters": 295,
+          "placeholder": false,
+          "picture": false,
+          "table": true,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 23,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 55,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1550000,
+            4900000,
+            2950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            1750000,
+            4680000,
+            2810000
+          ],
+          "textCharacters": 69,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "Rounded Rectangle 29",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            3100000,
+            4900000,
+            4500000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            3300000,
+            4680000,
+            4360000
+          ],
+          "textCharacters": 56,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "Rounded Rectangle 31",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            4650000,
+            4900000,
+            6050000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "TextBox 32",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            4850000,
+            4680000,
+            5910000
+          ],
+          "textCharacters": 58,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "Picture 33",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            5150000,
+            2320312,
+            10500000,
+            5329687
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 24,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 32,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Picture 27",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            600000,
+            2025000,
+            7000000,
+            5625000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7250000,
+            1550000,
+            10500000,
+            6100000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7470000,
+            1750000,
+            10280000,
+            5960000
+          ],
+          "textCharacters": 142,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 25,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 46,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            3766666,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            2150000,
+            3546666,
+            3810000
+          ],
+          "textCharacters": 27,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            1950000,
+            7133332,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            2150000,
+            6913332,
+            3810000
+          ],
+          "textCharacters": 23,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "Rounded Rectangle 32",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            1950000,
+            10499998,
+            3950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            2150000,
+            10279998,
+            3810000
+          ],
+          "textCharacters": 32,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "Rounded Rectangle 34",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            4150000,
+            3766666,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            4350000,
+            3546666,
+            6010000
+          ],
+          "textCharacters": 31,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 37,
+          "name": "Rounded Rectangle 36",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            4150000,
+            7133332,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 38,
+          "name": "TextBox 37",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            4350000,
+            6913332,
+            6010000
+          ],
+          "textCharacters": 31,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 39,
+          "name": "Rounded Rectangle 38",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            4150000,
+            10499998,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 40,
+          "name": "TextBox 39",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            4350000,
+            10279998,
+            6010000
+          ],
+          "textCharacters": 32,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 26,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 52,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 40,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            3766666,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            820000,
+            2150000,
+            3546666,
+            6010000
+          ],
+          "textCharacters": 83,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            3966666,
+            1950000,
+            7133332,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            4186666,
+            2150000,
+            6913332,
+            6010000
+          ],
+          "textCharacters": 96,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "Rounded Rectangle 32",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            7333332,
+            1950000,
+            10499998,
+            6150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            7553332,
+            2150000,
+            10279998,
+            6010000
+          ],
+          "textCharacters": 103,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    },
+    {
+      "slide": 27,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Rounded Rectangle 27",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1500000,
+            10500000,
+            2300000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            1500000,
+            2850000,
+            2300000
+          ],
+          "textCharacters": 2,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2900000,
+            1500000,
+            10300000,
+            2300000
+          ],
+          "textCharacters": 58,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "Rounded Rectangle 30",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            2430000,
+            10500000,
+            3230000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "TextBox 31",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            2430000,
+            2850000,
+            3230000
+          ],
+          "textCharacters": 5,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "TextBox 32",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2900000,
+            2430000,
+            10300000,
+            3230000
+          ],
+          "textCharacters": 59,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "Rounded Rectangle 33",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            3360000,
+            10500000,
+            4160000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "TextBox 34",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            3360000,
+            2850000,
+            4160000
+          ],
+          "textCharacters": 6,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2900000,
+            3360000,
+            10300000,
+            4160000
+          ],
+          "textCharacters": 48,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 37,
+          "name": "Rounded Rectangle 36",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            4290000,
+            10500000,
+            5090000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 38,
+          "name": "TextBox 37",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            4290000,
+            2850000,
+            5090000
+          ],
+          "textCharacters": 3,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 39,
+          "name": "TextBox 38",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2900000,
+            4290000,
+            10300000,
+            5090000
+          ],
+          "textCharacters": 56,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 40,
+          "name": "Rounded Rectangle 39",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            5220000,
+            10500000,
+            6020000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 41,
+          "name": "TextBox 40",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            5220000,
+            2850000,
+            6020000
+          ],
+          "textCharacters": 5,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 42,
+          "name": "TextBox 41",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2900000,
+            5220000,
+            10300000,
+            6020000
+          ],
+          "textCharacters": 64,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 28,
+      "shapes": [
+        {
+          "shapeId": 7,
+          "name": "Picture 6",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10340330,
+            423662,
+            11189995,
+            1800179
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 3,
+          "name": "TextBox 2",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            492842,
+            619869,
+            9291484,
+            1012284
+          ],
+          "textCharacters": 59,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "TextBox 9",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            779513,
+            3590925,
+            3139808,
+            3775591
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 19,
+          "name": "TextBox 18",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            3817066,
+            3623558,
+            6177361,
+            3808224
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 23,
+          "name": "TextBox 22",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            3817066,
+            4230000,
+            6064966,
+            4397675
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 25,
+          "name": "Slide Number Placeholder 24",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 2,
+          "name": "Table 1",
+          "type": "TABLE (19)",
+          "boundsEmu": [
+            1119673,
+            1446245,
+            9345376,
+            6439112
+          ],
+          "textCharacters": 1162,
+          "placeholder": false,
+          "picture": false,
+          "table": true,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [
+        {
+          "firstShapeId": 25,
+          "firstShapeName": "Slide Number Placeholder 24",
+          "secondShapeId": 2,
+          "secondShapeName": "Table 1",
+          "widthEmu": 734776,
+          "heightEmu": 82762
+        },
+        {
+          "firstShapeId": 26,
+          "firstShapeName": "Footer Placeholder 18",
+          "secondShapeId": 2,
+          "secondShapeName": "Table 1",
+          "widthEmu": 4114800,
+          "heightEmu": 82762
+        }
+      ],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 29,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 44,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "TextBox 27",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            1550000,
+            5400000,
+            6150000
+          ],
+          "textCharacters": 214,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5700000,
+            1550000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 198,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 30,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 41,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "TextBox 27",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            600000,
+            1550000,
+            5400000,
+            6150000
+          ],
+          "textCharacters": 350,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "TextBox 28",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            5700000,
+            1550000,
+            10500000,
+            6150000
+          ],
+          "textCharacters": 280,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Literature note: citation details and novelty claims were not independently reverified in this revision; check primary publications before submission."
+    },
+    {
+      "slide": 31,
+      "shapes": [
+        {
+          "shapeId": 20,
+          "name": "Group 19",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            5489699,
+            1380739,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 26,
+          "name": "Picture 25",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            10743452,
+            407539,
+            11593117,
+            1836070
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 9,
+          "name": "Slide Number Placeholder 8",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 10,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 27,
+          "name": "Title",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            668050,
+            10350812,
+            1060465
+          ],
+          "textCharacters": 35,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 28,
+          "name": "Tagline",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            359563,
+            1230000,
+            10350812,
+            1560000
+          ],
+          "textCharacters": 56,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 29,
+          "name": "Rounded Rectangle 28",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            1950000,
+            10500000,
+            3150000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 30,
+          "name": "TextBox 29",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            1950000,
+            2050000,
+            3150000
+          ],
+          "textCharacters": 2,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 31,
+          "name": "TextBox 30",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2200000,
+            1950000,
+            10300000,
+            3150000
+          ],
+          "textCharacters": 56,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 32,
+          "name": "Rounded Rectangle 31",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            3350000,
+            10500000,
+            4550000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 33,
+          "name": "TextBox 32",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            3350000,
+            2050000,
+            4550000
+          ],
+          "textCharacters": 2,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 34,
+          "name": "TextBox 33",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2200000,
+            3350000,
+            10300000,
+            4550000
+          ],
+          "textCharacters": 85,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 35,
+          "name": "Rounded Rectangle 34",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            600000,
+            4750000,
+            10500000,
+            5950000
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 36,
+          "name": "TextBox 35",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            850000,
+            4750000,
+            2050000,
+            5950000
+          ],
+          "textCharacters": 2,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 37,
+          "name": "TextBox 36",
+          "type": "TEXT_BOX (17)",
+          "boundsEmu": [
+            2200000,
+            4750000,
+            10300000,
+            5950000
+          ],
+          "textCharacters": 85,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": "Correction: pilot evidence only; see docs/REVISION_STATUS.md. Do not infer a project grade or completed broad reliability study."
+    },
+    {
+      "slide": 32,
+      "shapes": [
+        {
+          "shapeId": 14,
+          "name": "Straight Connector 13",
+          "type": "LINE (9)",
+          "boundsEmu": [
+            4287946,
+            3020912,
+            8869395,
+            3020913
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 23,
+          "name": "Group 22",
+          "type": "GROUP (6)",
+          "boundsEmu": [
+            313844,
+            349466,
+            11832251,
+            6567854
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 19,
+          "name": "Rectangle 18",
+          "type": "AUTO_SHAPE (1)",
+          "boundsEmu": [
+            4287946,
+            2037337,
+            11785160,
+            2683668
+          ],
+          "textCharacters": 9,
+          "placeholder": false,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 3,
+          "name": "Picture 2",
+          "type": "PICTURE (13)",
+          "boundsEmu": [
+            1229360,
+            1702366,
+            3535679,
+            5250858
+          ],
+          "textCharacters": 0,
+          "placeholder": false,
+          "picture": true,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 4,
+          "name": "Slide Number Placeholder 3",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            8610600,
+            6356350,
+            11353800,
+            6721475
+          ],
+          "textCharacters": 1,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        },
+        {
+          "shapeId": 5,
+          "name": "Footer Placeholder 18",
+          "type": "PLACEHOLDER (14)",
+          "boundsEmu": [
+            4038600,
+            6356350,
+            8153400,
+            6721475
+          ],
+          "textCharacters": 35,
+          "placeholder": true,
+          "picture": false,
+          "table": false,
+          "chart": false,
+          "links": [],
+          "artifactMetadata": {}
+        }
+      ],
+      "emptyPlaceholders": 0,
+      "textOverlaps": [],
+      "intentionalOverlaps": [],
+      "notes": ""
+    }
+  ],
+  "issues": [
+    {
+      "code": "text_bounds_overlap",
+      "message": "Text-bearing shape bounds overlap without an explicit allowOverlapReason",
+      "slide": 8,
+      "overlaps": [
+        {
+          "firstShapeId": 29,
+          "firstShapeName": "TextBox 28",
+          "secondShapeId": 30,
+          "secondShapeName": "TextBox 29",
+          "widthEmu": 3000000,
+          "heightEmu": 100000
+        }
+      ]
+    },
+    {
+      "code": "text_bounds_overlap",
+      "message": "Text-bearing shape bounds overlap without an explicit allowOverlapReason",
+      "slide": 28,
+      "overlaps": [
+        {
+          "firstShapeId": 25,
+          "firstShapeName": "Slide Number Placeholder 24",
+          "secondShapeId": 2,
+          "secondShapeName": "Table 1",
+          "widthEmu": 734776,
+          "heightEmu": 82762
+        },
+        {
+          "firstShapeId": 26,
+          "firstShapeName": "Footer Placeholder 18",
+          "secondShapeId": 2,
+          "secondShapeName": "Table 1",
+          "widthEmu": 4114800,
+          "heightEmu": 82762
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "slide_size_type_mismatch",
+      "message": "p:sldSz/@type does not match the slide dimensions",
+      "declared": null,
+      "expected": "screen16x9"
+    },
+    {
+      "code": "metadata_slide_count_mismatch",
+      "message": "docProps/app.xml has a stale slide count",
+      "declared": "8",
+      "actual": 32
+    },
+    {
+      "code": "metadata_notes_count_mismatch",
+      "message": "docProps/app.xml has a stale notes count",
+      "declared": "0",
+      "actual": 18
+    },
+    {
+      "code": "embedded_thumbnail",
+      "message": "The package contains an embedded thumbnail; verify that it matches the current presentation",
+      "parts": [
+        "docProps/thumbnail.jpeg"
+      ]
+    },
+    {
+      "code": "incompatible_notes_master_placeholders",
+      "message": "Notes masters may contain only slide-image and body placeholders",
+      "placeholderTypes": [
+        "dt",
+        "ftr",
+        "hdr",
+        "sldNum"
+      ]
+    }
+  ]
+}

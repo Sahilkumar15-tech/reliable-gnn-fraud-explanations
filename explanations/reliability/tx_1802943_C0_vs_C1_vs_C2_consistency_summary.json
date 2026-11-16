@@ -1,0 +1,311 @@
+{
+  "verified": true,
+  "label": "Cross-condition explanation consistency for matched transactions and explainer seeds",
+  "not_stability_or_model_reproducibility": true,
+  "tx_id": 1802943,
+  "feature_mode": "all",
+  "model_seed": 42,
+  "model_version": "v3 all-feature",
+  "conditions": [
+    "C0",
+    "C1",
+    "C2"
+  ],
+  "comparisons": [
+    {
+      "condition_pair": [
+        "C0",
+        "C1"
+      ],
+      "status": "complete",
+      "matched_seeds": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "seed_count": 4,
+      "feature_consistency_mean": 0.6025641025641025,
+      "feature_consistency_std": 0.0641025641025641,
+      "feature_consistency_min": 0.5384615384615384,
+      "feature_consistency_max": 0.6666666666666666,
+      "edge_consistency_mean": null,
+      "edge_consistency_std": null,
+      "edge_consistency_min": null,
+      "edge_consistency_max": null,
+      "undefined_feature_seed_count": 0,
+      "undefined_edge_seed_count": 4,
+      "seed_details": [
+        {
+          "explainer_seed": 42,
+          "feature_consistency": 0.5384615384615384,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 43,
+          "feature_consistency": 0.6666666666666666,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 44,
+          "feature_consistency": 0.5384615384615384,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 45,
+          "feature_consistency": 0.6666666666666666,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        }
+      ],
+      "paired_probabilities": [
+        {
+          "explainer_seed": 42,
+          "C0": 0.0017441930249333382,
+          "C1": 0.01597541756927967,
+          "probability_difference_right_minus_left": 0.014231224544346333,
+          "C0_decision": 0,
+          "C1_decision": 0
+        },
+        {
+          "explainer_seed": 43,
+          "C0": 0.0017441930249333382,
+          "C1": 0.01597541756927967,
+          "probability_difference_right_minus_left": 0.014231224544346333,
+          "C0_decision": 0,
+          "C1_decision": 0
+        },
+        {
+          "explainer_seed": 44,
+          "C0": 0.0017441930249333382,
+          "C1": 0.01597541756927967,
+          "probability_difference_right_minus_left": 0.014231224544346333,
+          "C0_decision": 0,
+          "C1_decision": 0
+        },
+        {
+          "explainer_seed": 45,
+          "C0": 0.0017441930249333382,
+          "C1": 0.01597541756927967,
+          "probability_difference_right_minus_left": 0.014231224544346333,
+          "C0_decision": 0,
+          "C1_decision": 0
+        }
+      ],
+      "left_checkpoint_sha256": "c091077a33bb8191700cf33ffc705e44d1f3332c718aa7a52fb9615d7937c922",
+      "right_checkpoint_sha256": "76201e8d72633a046ea6737eb6c3cc89e5370714627579a411d83a8bc13150c9"
+    },
+    {
+      "condition_pair": [
+        "C0",
+        "C2"
+      ],
+      "status": "complete",
+      "matched_seeds": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "seed_count": 4,
+      "feature_consistency_mean": 0.510989010989011,
+      "feature_consistency_std": 0.047583813394749375,
+      "feature_consistency_min": 0.42857142857142855,
+      "feature_consistency_max": 0.5384615384615384,
+      "edge_consistency_mean": null,
+      "edge_consistency_std": null,
+      "edge_consistency_min": null,
+      "edge_consistency_max": null,
+      "undefined_feature_seed_count": 0,
+      "undefined_edge_seed_count": 4,
+      "seed_details": [
+        {
+          "explainer_seed": 42,
+          "feature_consistency": 0.42857142857142855,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 43,
+          "feature_consistency": 0.5384615384615384,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 44,
+          "feature_consistency": 0.5384615384615384,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 45,
+          "feature_consistency": 0.5384615384615384,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        }
+      ],
+      "paired_probabilities": [
+        {
+          "explainer_seed": 42,
+          "C0": 0.0017441930249333382,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.11329831462353468,
+          "C0_decision": 0,
+          "C2_decision": 0
+        },
+        {
+          "explainer_seed": 43,
+          "C0": 0.0017441930249333382,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.11329831462353468,
+          "C0_decision": 0,
+          "C2_decision": 0
+        },
+        {
+          "explainer_seed": 44,
+          "C0": 0.0017441930249333382,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.11329831462353468,
+          "C0_decision": 0,
+          "C2_decision": 0
+        },
+        {
+          "explainer_seed": 45,
+          "C0": 0.0017441930249333382,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.11329831462353468,
+          "C0_decision": 0,
+          "C2_decision": 0
+        }
+      ],
+      "left_checkpoint_sha256": "c091077a33bb8191700cf33ffc705e44d1f3332c718aa7a52fb9615d7937c922",
+      "right_checkpoint_sha256": "bc920f3d5775eace3303df871b176188622f66191d795edd49c81b8e046d70f5"
+    },
+    {
+      "condition_pair": [
+        "C1",
+        "C2"
+      ],
+      "status": "complete",
+      "matched_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "seed_count": 5,
+      "feature_consistency_mean": 0.7016317016317016,
+      "feature_consistency_std": 0.10605420201470704,
+      "feature_consistency_min": 0.5384615384615384,
+      "feature_consistency_max": 0.8181818181818182,
+      "edge_consistency_mean": null,
+      "edge_consistency_std": null,
+      "edge_consistency_min": null,
+      "edge_consistency_max": null,
+      "undefined_feature_seed_count": 0,
+      "undefined_edge_seed_count": 5,
+      "seed_details": [
+        {
+          "explainer_seed": 42,
+          "feature_consistency": 0.5384615384615384,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 43,
+          "feature_consistency": 0.6666666666666666,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 44,
+          "feature_consistency": 0.8181818181818182,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 45,
+          "feature_consistency": 0.6666666666666666,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        },
+        {
+          "explainer_seed": 46,
+          "feature_consistency": 0.8181818181818182,
+          "edge_consistency": null,
+          "feature_status": "valid",
+          "edge_status": "undefined empty masks"
+        }
+      ],
+      "paired_probabilities": [
+        {
+          "explainer_seed": 42,
+          "C1": 0.01597541756927967,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.09906709007918835,
+          "C1_decision": 0,
+          "C2_decision": 0
+        },
+        {
+          "explainer_seed": 43,
+          "C1": 0.01597541756927967,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.09906709007918835,
+          "C1_decision": 0,
+          "C2_decision": 0
+        },
+        {
+          "explainer_seed": 44,
+          "C1": 0.01597541756927967,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.09906709007918835,
+          "C1_decision": 0,
+          "C2_decision": 0
+        },
+        {
+          "explainer_seed": 45,
+          "C1": 0.01597541756927967,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.09906709007918835,
+          "C1_decision": 0,
+          "C2_decision": 0
+        },
+        {
+          "explainer_seed": 46,
+          "C1": 0.01597541756927967,
+          "C2": 0.11504250764846802,
+          "probability_difference_right_minus_left": 0.09906709007918835,
+          "C1_decision": 0,
+          "C2_decision": 0
+        }
+      ],
+      "left_checkpoint_sha256": "76201e8d72633a046ea6737eb6c3cc89e5370714627579a411d83a8bc13150c9",
+      "right_checkpoint_sha256": "bc920f3d5775eace3303df871b176188622f66191d795edd49c81b8e046d70f5"
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.8.0.post1",
+    "streamlit": "1.58.0",
+    "sklearn": "1.8.0"
+  }
+}

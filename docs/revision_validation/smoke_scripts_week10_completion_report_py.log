@@ -1,0 +1,5 @@
+C0 stored edge-pilot records: 26 unique transactions: 26
+C1 stored edge-pilot records: 26 unique transactions: 26
+C2 stored edge-pilot records: 26 unique transactions: 26
+Declared cohort: {'status': 'pending', 'verified': False, 'target_cohort_size': 400, 'selected_count': 0, 'selection_protocol': 'Stratify final-test transactions by class and time step after C0, C1, C2 and five-seed model runs are complete.', 'note': 'No explanation cohort is presented as complete in the Presentation-2 build.'}
+Inventory only: real-data regeneration and matched-target/cohort validity are not certified.

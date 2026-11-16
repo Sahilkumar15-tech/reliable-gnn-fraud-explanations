@@ -1,0 +1,77 @@
+{
+  "dataset_name": "Bitcoin-OTC Network",
+  "slug": "bitcoin_otc",
+  "source_url": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.csv.gz",
+  "source_provenance": "Stanford Network Analysis Project (SNAP). Hosted file: soc-sign-bitcoinotc.csv.gz.",
+  "license_notice": "Academic/educational research use per Stanford SNAP terms. Formal license text is not embedded in the raw CSV header.",
+  "archive_filename": "soc-sign-bitcoinotc.csv.gz",
+  "archive_size_bytes": 397258,
+  "archive_sha256": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373",
+  "extracted_csv_filename": "soc-sign-bitcoinotc.csv",
+  "extracted_csv_sha256": "76bd9d8f1d3ff9a1813d9fc8e6902a0ee4d0a2f8c1003842dbc9ec79149ab60c",
+  "total_nodes": 5881,
+  "total_edges": 35592,
+  "node_id_min": 1,
+  "node_id_max": 6005,
+  "raw_edge_columns": [
+    "source",
+    "target",
+    "rating",
+    "time"
+  ],
+  "has_timestamps": true,
+  "time_min_unix": 1289241911,
+  "time_max_unix": 1453684323,
+  "time_span_days": 1903.3,
+  "ground_truth_labeling_rule": "DEFINED BY STUDENT, not a ground-truth fraud label: In forward window (T_k, T_{k+1}], target node is labeled Illicit (1) if net received rating < 0; Licit (0) if net >= 0; Unknown (-1) if node received 0 ratings in that window.",
+  "sensitivity_labeling_rule": "DEFINED BY STUDENT (SENSITIVITY CHECK): Illicit (1) if net received rating < 0 AND at least one received rating <= -5; else Licit (0).",
+  "temporal_split_protocol": "protocol differs from Elliptic: 3 temporal windows using edge timestamp quantiles (60/80/90%). Features and message-passing edges strictly use ratings with t <= T. Labels strictly use ratings in forward window (T_k, T_{k+1}].",
+  "temporal_windows": {
+    "train": {
+      "feature_cutoff_T": 1365874045.42,
+      "label_window": [1365874045.42, 1382721027.43],
+      "feature_edges": 21355,
+      "label_edges": 7119,
+      "labeled_nodes": 1591,
+      "primary_illicit_nodes": 254,
+      "primary_licit_nodes": 1337,
+      "strict_illicit_nodes": 223,
+      "strict_licit_nodes": 1368,
+      "unknown_nodes": 4290,
+      "imbalance_ratio": 5.26
+    },
+    "val": {
+      "feature_cutoff_T": 1382721027.43,
+      "label_window": [1382721027.43, 1398339757.12],
+      "feature_edges": 28473,
+      "label_edges": 3560,
+      "labeled_nodes": 1088,
+      "primary_illicit_nodes": 315,
+      "primary_licit_nodes": 773,
+      "strict_illicit_nodes": 215,
+      "strict_licit_nodes": 873,
+      "unknown_nodes": 4793,
+      "imbalance_ratio": 2.45
+    },
+    "test": {
+      "feature_cutoff_T": 1398339757.12,
+      "label_window": [1398339757.12, 1453684324.0],
+      "feature_edges": 32032,
+      "label_edges": 3559,
+      "labeled_nodes": 905,
+      "primary_illicit_nodes": 180,
+      "primary_licit_nodes": 725,
+      "strict_illicit_nodes": 134,
+      "strict_licit_nodes": 771,
+      "unknown_nodes": 4976,
+      "imbalance_ratio": 4.03
+    }
+  },
+  "leakage_audit": {
+    "test_name": "Logistic Regression Leakage Audit on 8 past-window features vs forward labels",
+    "validation_roc_auc": 0.5889,
+    "test_roc_auc": 0.6557,
+    "leakage_flag": false,
+    "comment": "ROC-AUC is well below 0.95 threshold (0.5889 on validation, 0.6557 on test), confirming zero trivial label leakage across the temporal boundary."
+  }
+}

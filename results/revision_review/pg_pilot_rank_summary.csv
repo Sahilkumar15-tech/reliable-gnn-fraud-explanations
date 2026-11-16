@@ -1,0 +1,4 @@
+condition,records,rank_defined,mean_spearman,ge_3_edges
+C0,26,2,-1.0,8
+C1,26,3,-0.3333333333333333,8
+C2,26,3,-0.3333333333333333,8

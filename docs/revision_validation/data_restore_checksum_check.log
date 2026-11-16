@@ -1,0 +1,10 @@
+Verified existing data/processed/elliptic_temporal_graphs.pt
+Verified existing data/raw/elliptic_txs_features.csv
+Verified existing data/raw/elliptic_txs_classes.csv
+Verified existing data/raw/elliptic_txs_edgelist.csv
+Verified existing data/processed/elliptic_full_graph.pt
+Verified existing data/processed/elliptic_labeled_features.parquet
+Verified existing data/processed/graph_metadata.json
+Verified existing data/processed/node_id_mapping.csv
+Verified existing data/processed/temporal_masks.pt
+Matching supplied data restored. No source code, results or checkpoints copied from the older archive.

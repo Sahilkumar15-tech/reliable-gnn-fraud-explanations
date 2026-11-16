@@ -1,0 +1,44 @@
+{
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.14.1+cpu",
+    "torch-geometric": "2.8.1",
+    "streamlit": "1.66.0",
+    "pytest": "9.1.1",
+    "pyarrow": "26.0.0"
+  },
+  "raw_files": {
+    "data/raw/elliptic_txs_classes.csv": true,
+    "data/raw/elliptic_txs_edgelist.csv": true,
+    "data/raw/elliptic_txs_features.csv": true
+  },
+  "processed_graph_present": true,
+  "training_prerequisites_present": true,
+  "warning": "Presence is not validation. No data-dependent experiments executed by preflight."
+}
+/data/project-review-venv/lib64/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Resume: skipping C0_all_seed42
+Training C0 all 123
+Training C0 all 456
+Training C0 all 789
+Training C0 all 1011
+Training C1 all 42
+Training C1 all 123
+Training C1 all 456
+Training C1 all 789
+Training C1 all 1011
+Training C2 all 42
+Training C2 all 123
+Training C2 all 456
+Training C2 all 789
+Training C2 all 1011
+Training C0 local 42
+Training C0 local 123
+Training C0 local 456
+Training C0 local 789
+Training C0 local 1011
+Completed requested runs. No old v2 result was overwritten. Run scripts/analyse_study_v3.py next.

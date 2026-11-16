@@ -1,0 +1,31 @@
+{
+  "sources": {
+    "scripts/train_gnn_condition.py": "ab8270bad7b4c38474e539e895207fd5a9a466347099a55cad3e7dd24bb36311",
+    "scripts/run_study_v3.py": "cd7629fd7c3690dfbffac6aecbdff137ac84301e77ca50b9556c19e69c54db48",
+    "src/train.py": "6019a7189d9d251bca330e566d92d20be610a8844b03cd35b6fb6b4189a292a7",
+    "src/models.py": "942f0c569d8d3b53858f2934eb9a288c8f0cb2a56083a0f5ef03273273f4230d",
+    "src/evaluate.py": "2379371f2e50547d98a166c17b1cb6d5e08233ebd0d6b360b898be003e8f55af",
+    "src/config.py": "4edce8206a222f4f08edb63834ace8fd5d2159e1ae3c6623190d659826da6add",
+    "processed_graph_sha256": "4ac922f2a82a8d13406f2b4f01e671f8c164e9577d0a49f9b08c5ffb641c30c7"
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1011
+  ],
+  "baselines": true,
+  "ablation": true,
+  "environment": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.14.1+cpu",
+    "torch-geometric": "2.8.1",
+    "streamlit": "1.66.0",
+    "pytest": "9.1.1",
+    "pyarrow": "26.0.0"
+  }
+}

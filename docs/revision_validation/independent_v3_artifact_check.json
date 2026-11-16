@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "completed_runs": 36,
+  "prediction_rows_per_run": 16670,
+  "maximum_metric_difference": 1.1102230246251565e-16,
+  "independent_metric_implementation": "sklearn directly; no project metric function imported",
+  "scope": "saved v3 predictions, not a second forward pass of every new checkpoint"
+}

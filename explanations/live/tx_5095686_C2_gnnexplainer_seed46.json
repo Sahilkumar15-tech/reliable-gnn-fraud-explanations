@@ -1,0 +1,163 @@
+{
+  "verified": true,
+  "method": "GNNExplainer",
+  "condition": "C2",
+  "model_seed": 42,
+  "explainer_seed": 46,
+  "epochs": 200,
+  "tx_id": 5095686,
+  "timestep": 35,
+  "dataset_label": -1,
+  "dataset_label_name": "Unknown",
+  "full_graph_illicit_probability": 0.07918688654899597,
+  "local_two_hop_illicit_probability": 0.07918688654899597,
+  "local_approximation_absolute_error": 0.0,
+  "operational_threshold": 0.6399999999999999,
+  "operational_prediction": 0,
+  "explainer_target_native_class": 0,
+  "original_target_confidence": 0.920813113451004,
+  "retained_evidence_target_confidence": 0.8779355362057686,
+  "removed_evidence_target_confidence": 0.8192639350891113,
+  "preservation_gap": 0.04287757724523544,
+  "removal_drop": 0.1015491783618927,
+  "edge_fidelity_preservation_gap": 0.04287757724523544,
+  "edge_fidelity_removal_drop": 0.1015491783618927,
+  "two_hop_node_count": 398,
+  "two_hop_edge_count": 543,
+  "available_edge_count": 543,
+  "selected_edge_count": 10,
+  "edge_sparsity": 0.9815837937384899,
+  "available_feature_count": 165,
+  "selected_feature_count": 10,
+  "feature_sparsity": 0.9393939393939394,
+  "top_k_features": 10,
+  "top_k_edges": 10,
+  "runtime_seconds": 15.988654136657715,
+  "selection_rule": {
+    "feature_rule": "Select top 10 out of F features (feature_sparsity = 1 - 10/F)",
+    "edge_rule": "selected_edge_count = min(10, max(1, ceil(0.20 * E))) for E > 1; 0 for E=0; 1 for E=1",
+    "formula_string": "selected_edge_count = min(10, max(1, ceil(0.20 * E)))",
+    "available_edge_count": 543,
+    "selected_edge_count": 10,
+    "available_feature_count": 165,
+    "selected_feature_count": 10
+  },
+  "top_features": [
+    {
+      "feature_index": 13,
+      "importance": 0.8101567625999451
+    },
+    {
+      "feature_index": 160,
+      "importance": 0.8007752299308777
+    },
+    {
+      "feature_index": 139,
+      "importance": 0.7935200333595276
+    },
+    {
+      "feature_index": 137,
+      "importance": 0.791695237159729
+    },
+    {
+      "feature_index": 154,
+      "importance": 0.7909382581710815
+    },
+    {
+      "feature_index": 4,
+      "importance": 0.7907856702804565
+    },
+    {
+      "feature_index": 89,
+      "importance": 0.7907429933547974
+    },
+    {
+      "feature_index": 161,
+      "importance": 0.7821203470230103
+    },
+    {
+      "feature_index": 88,
+      "importance": 0.7813294529914856
+    },
+    {
+      "feature_index": 87,
+      "importance": 0.7783195972442627
+    }
+  ],
+  "top_edges": [
+    {
+      "edge_index": 6047,
+      "source": 571,
+      "target": 572,
+      "importance": 0.9135980606079102
+    },
+    {
+      "edge_index": 4548,
+      "source": 3820,
+      "target": 571,
+      "importance": 0.07321417331695557
+    },
+    {
+      "edge_index": 16,
+      "source": 32,
+      "target": 33,
+      "importance": 0.0
+    },
+    {
+      "edge_index": 6335,
+      "source": 441,
+      "target": 1753,
+      "importance": 0.0
+    },
+    {
+      "edge_index": 0,
+      "source": 0,
+      "target": 1,
+      "importance": 0.0
+    },
+    {
+      "edge_index": 6350,
+      "source": 3089,
+      "target": 1018,
+      "importance": 0.0
+    },
+    {
+      "edge_index": 6349,
+      "source": 3500,
+      "target": 1315,
+      "importance": 0.0
+    },
+    {
+      "edge_index": 6348,
+      "source": 2548,
+      "target": 1539,
+      "importance": 0.0
+    },
+    {
+      "edge_index": 6347,
+      "source": 5250,
+      "target": 3554,
+      "importance": 0.0
+    },
+    {
+      "edge_index": 6346,
+      "source": 1456,
+      "target": 1212,
+      "importance": 0.0
+    }
+  ],
+  "package_versions": {
+    "python": "3.13.2",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.14.0+cpu",
+    "torch_geometric": "2.6.1"
+  },
+  "interpretation_notes": [
+    "GNNExplainer on C2 (model_seed=42) explainer_seed=46",
+    "tx 5095686 at ts 35, label: Unknown",
+    "Illicit prob: 0.0792 (threshold=0.6399999999999999)",
+    "Preservation gap: 0.0429, Removal drop: 0.1015",
+    "Edge sparsity: 0.9816, Feature sparsity: 0.9394"
+  ]
+}
