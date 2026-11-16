@@ -1,12 +1,10 @@
-# Byte-compiled / optimized / DLL files
+# =============================================================================
+# Python & Bytecode
+# =============================================================================
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
-
-# Distribution / packaging
 .Python
 build/
 develop-eggs/
@@ -24,16 +22,28 @@ wheels/
 .installed.cfg
 *.egg
 
+# =============================================================================
 # Virtual Environments
+# =============================================================================
 venv/
 env/
 ENV/
 .env
+.venv/
+env.bak/
+venv.bak/
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints
+# =============================================================================
+# Testing & Jupyter
+# =============================================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
 
-# Model weights & heavy checkpoints (keep .gitkeep)
+# =============================================================================
+# Heavy Model Weights (>100MB rejected by GitHub)
+# =============================================================================
 *.pt
 *.pth
 *.onnx
@@ -41,38 +51,52 @@ ENV/
 *.parquet
 !models/checkpoints/.gitkeep
 
-# Large datasets (>100MB cannot be pushed to GitHub)
-data/raw/
+# =============================================================================
+# Large Datasets (>100MB rejected by GitHub)
+# Raw CSVs & heavy processed tensors stay local; folder structure is preserved.
+# =============================================================================
+data/raw/*
+!data/raw/.gitkeep
 data/processed/*.pt
 data/processed/*.parquet
-data/external/bitcoin_otc/*.gz
-!data/raw/.gitkeep
 !data/processed/.gitkeep
+data/external/**/*.gz
+data/external/**/*.zip
+data/external/**/*.tar
 !data/external/.gitkeep
 
-# Archive folder
+# =============================================================================
+# Archive & Temporary Files
+# =============================================================================
 unnecessary_files/
+scratch/
+tmp/
+*.tmp
+*.temp
 
-# Output logs and temporary plots
+# =============================================================================
+# Output Logs (Keep structure via .gitkeep)
+# =============================================================================
 outputs/logs/*.log
 !outputs/logs/.gitkeep
 !outputs/metrics/.gitkeep
 !outputs/plots/.gitkeep
 !explanations/subgraphs/.gitkeep
-!data/processed/.gitkeep
-.class
-# Operating System Files
+
+# =============================================================================
+# Operating System & IDE Files
+# =============================================================================
+.DS_Store
 Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
-.DS_Store
-
-# IDEs
 .idea/
 .vscode/
 *.swp
 *.swo
 
+# =============================================================================
 # Streamlit
-.streamlit/
+# =============================================================================
+.streamlit/secrets.toml
