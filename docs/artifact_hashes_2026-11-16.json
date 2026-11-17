@@ -1,0 +1,78 @@
+{
+  "status": "recorded 2026-11-16; no earlier reference",
+  "description": "SHA-256 hashes of the 14 v3 GraphSAGE checkpoints not referenced in any earlier manifest",
+  "recorded_date": "2026-11-16",
+  "count": 14,
+  "checkpoints": {
+    "graphsage_C0_all_seed1011.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_all_seed1011.pt",
+      "sha256": "7839b69814409d4cbaad49ce1140ddb1939cf022ce70db4d445a0c8e45dd4ee5",
+      "size_bytes": 521399
+    },
+    "graphsage_C0_all_seed456.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_all_seed456.pt",
+      "sha256": "f2dcba975431c3703d3e268e89e9e3e5ed3849ea8eabf422746a9403fd6df64d",
+      "size_bytes": 521369
+    },
+    "graphsage_C0_all_seed789.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_all_seed789.pt",
+      "sha256": "59432bfd79312403d07c85e2ae6e04ec34eec159e31c7a889373b82629855b97",
+      "size_bytes": 521369
+    },
+    "graphsage_C0_local_seed1011.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_local_seed1011.pt",
+      "sha256": "8e3fd2859a4c10c32880cc23e42e611f91e0461267532ed77142d7e2cd1dde45",
+      "size_bytes": 300275
+    },
+    "graphsage_C0_local_seed123.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_local_seed123.pt",
+      "sha256": "6c35260ce606ef43ed119049ff8e91cffa3df225d8ae2165103a1e17ec2c8a25",
+      "size_bytes": 300245
+    },
+    "graphsage_C0_local_seed42.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_local_seed42.pt",
+      "sha256": "406b643ea812bba96780c6ae68f58381530121b461f2114f85bb3b308fdc7394",
+      "size_bytes": 300215
+    },
+    "graphsage_C0_local_seed456.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_local_seed456.pt",
+      "sha256": "b5f3cdbecae80f824b4fe76f1dc8e2d19ee0bd476353d993fc3b269dbae5666d",
+      "size_bytes": 300245
+    },
+    "graphsage_C0_local_seed789.pt": {
+      "path": "results/v3/checkpoints/graphsage_C0_local_seed789.pt",
+      "sha256": "53cc33b25087125e0dfbd1cdcf72aa538f2f20da649cb7ea099f8eb54fd68fab",
+      "size_bytes": 300245
+    },
+    "graphsage_C1_all_seed1011.pt": {
+      "path": "results/v3/checkpoints/graphsage_C1_all_seed1011.pt",
+      "sha256": "db57f73302114bd26cc59a02f1a4671e1b517190cf072e6e9e24f66b8a686373",
+      "size_bytes": 521399
+    },
+    "graphsage_C1_all_seed456.pt": {
+      "path": "results/v3/checkpoints/graphsage_C1_all_seed456.pt",
+      "sha256": "46faead2850a5567d28d5095fdd1a2267e6e41168d073c37cbed1b623830c243",
+      "size_bytes": 521369
+    },
+    "graphsage_C1_all_seed789.pt": {
+      "path": "results/v3/checkpoints/graphsage_C1_all_seed789.pt",
+      "sha256": "6f53776984ae70d49aecc3e46b05e75bde81de676791e93d630a736e49bab762",
+      "size_bytes": 521369
+    },
+    "graphsage_C2_all_seed1011.pt": {
+      "path": "results/v3/checkpoints/graphsage_C2_all_seed1011.pt",
+      "sha256": "16c972e63a927ae932a62372d428ec9714206d31017c53a0ef76d9a4332958d7",
+      "size_bytes": 521399
+    },
+    "graphsage_C2_all_seed456.pt": {
+      "path": "results/v3/checkpoints/graphsage_C2_all_seed456.pt",
+      "sha256": "c3be1df447fe66a5852338fb22f326e04ff68c9581d9db29eeaf8ecc7de819a9",
+      "size_bytes": 521369
+    },
+    "graphsage_C2_all_seed789.pt": {
+      "path": "results/v3/checkpoints/graphsage_C2_all_seed789.pt",
+      "sha256": "b428f6558d7bc58e8f77277a0bcaf1bbf97cc847a010341a28a31b429fc4a487",
+      "size_bytes": 521369
+    }
+  }
+}

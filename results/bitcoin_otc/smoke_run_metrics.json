@@ -2,11 +2,15 @@
   "disclaimer": "smoke run, student-defined labels, not for claims",
   "task": "node classification",
   "dataset": "bitcoin_otc",
+  "prevalence_primary": 0.1989,
+  "prevalence_strict": 0.1481,
   "seeds": [
     42,
     123,
     456
   ],
+  "max_epochs": 200,
+  "patience": 10,
   "epochs_used": {
     "C0": [
       39,
@@ -15,13 +19,13 @@
     ],
     "C1": [
       37,
-      50,
-      50
+      200,
+      91
     ],
     "C2": [
       35,
       47,
-      50
+      88
     ]
   },
   "chosen_thresholds": {
@@ -32,119 +36,230 @@
     ],
     "C1": [
       0.4322,
-      0.4864,
-      0.5034
+      0.4998,
+      0.4769
     ],
     "C2": [
       0.4436,
       0.3948,
-      0.3
+      0.4078
     ]
   },
   "logistic_regression_threshold": 0.4793,
-  "total_runtime_seconds": 21.57,
+  "random_baseline_threshold": 0.0051,
+  "total_runtime_seconds": 36.29,
+  "gnn_beats_logistic_regression": false,
+  "plain_finding": "GraphSAGE does not beat Logistic Regression on this dataset.",
   "results_primary": [
     {
+      "Model": "Prevalence (Class Baseline)",
+      "PR-AUC (Primary)": "0.1989",
+      "F1": "0.3318",
+      "Precision": "0.1989",
+      "Recall": "1.0000",
+      "MCC": "0.0000",
+      "ROC-AUC": "0.5000",
+      "Accuracy (Misleading)": "0.8011",
+      "P@10%": "0.1989",
+      "R@10%": "0.1000",
+      "Flagged (%)": "100.0%"
+    },
+    {
       "Model": "Predict All Licit",
-      "PR-AUC (Primary)": "0.5994",
+      "PR-AUC (Primary)": "0.1989",
       "F1": "0.0000",
       "Precision": "0.0000",
       "Recall": "0.0000",
       "MCC": "0.0000",
       "ROC-AUC": "0.5000",
-      "Accuracy (Misleading)": "0.8011"
+      "Accuracy (Misleading)": "0.8011",
+      "P@10%": "0.2333",
+      "R@10%": "0.1167",
+      "Flagged (%)": "0.0%"
+    },
+    {
+      "Model": "Predict All Illicit",
+      "PR-AUC (Primary)": "0.1989",
+      "F1": "0.3318",
+      "Precision": "0.1989",
+      "Recall": "1.0000",
+      "MCC": "0.0000",
+      "ROC-AUC": "0.5000",
+      "Accuracy (Misleading)": "0.1989",
+      "P@10%": "0.2333",
+      "R@10%": "0.1167",
+      "Flagged (%)": "100.0%"
+    },
+    {
+      "Model": "Random Baseline (Seeded)",
+      "PR-AUC (Primary)": "0.2078",
+      "F1": "0.3321",
+      "Precision": "0.1991",
+      "Recall": "1.0000",
+      "MCC": "0.0166",
+      "ROC-AUC": "0.5099",
+      "Accuracy (Misleading)": "0.2000",
+      "P@10%": "0.2222",
+      "R@10%": "0.1111",
+      "Flagged (%)": "99.9%"
     },
     {
       "Model": "Logistic Regression (Balanced)",
-      "PR-AUC (Primary)": "0.4427",
+      "PR-AUC (Primary)": "0.4186",
       "F1": "0.3566",
       "Precision": "0.2257",
       "Recall": "0.8500",
       "MCC": "0.1159",
       "ROC-AUC": "0.6557",
-      "Accuracy (Misleading)": "0.3901"
+      "Accuracy (Misleading)": "0.3901",
+      "P@10%": "0.5889",
+      "R@10%": "0.2944",
+      "Flagged (%)": "74.9%"
     },
     {
       "Model": "GraphSAGE C0 (Unweighted BCE)",
-      "PR-AUC (Primary)": "0.3242 +/- 0.0250",
+      "PR-AUC (Primary)": "0.2564 +/- 0.0415",
       "F1": "0.3142 +/- 0.0054",
       "Precision": "0.1995 +/- 0.0063",
       "Recall": "0.7593 +/- 0.1126",
       "MCC": "-0.0094 +/- 0.0362",
       "ROC-AUC": "0.5396 +/- 0.0193",
-      "Accuracy (Misleading)": "0.3422 +/- 0.0895"
+      "Accuracy (Misleading)": "0.3422 +/- 0.0895",
+      "P@10%": "0.3593 +/- 0.0669",
+      "R@10%": "0.1796 +/- 0.0334",
+      "Flagged (%)": "76.1% +/- 13.4%"
     },
     {
       "Model": "GraphSAGE C1 (Class-Weighted BCE)",
-      "PR-AUC (Primary)": "0.3675 +/- 0.0178",
-      "F1": "0.3363 +/- 0.0055",
-      "Precision": "0.2151 +/- 0.0034",
-      "Recall": "0.7722 +/- 0.0363",
-      "MCC": "0.0643 +/- 0.0122",
-      "ROC-AUC": "0.6043 +/- 0.0111",
-      "Accuracy (Misleading)": "0.3941 +/- 0.0224"
+      "PR-AUC (Primary)": "0.3601 +/- 0.0080",
+      "F1": "0.3378 +/- 0.0032",
+      "Precision": "0.2135 +/- 0.0045",
+      "Recall": "0.8111 +/- 0.0276",
+      "MCC": "0.0631 +/- 0.0121",
+      "ROC-AUC": "0.6146 +/- 0.0030",
+      "Accuracy (Misleading)": "0.3672 +/- 0.0302",
+      "P@10%": "0.4741 +/- 0.0138",
+      "R@10%": "0.2370 +/- 0.0069",
+      "Flagged (%)": "75.7% +/- 4.1%"
     },
     {
       "Model": "GraphSAGE C2 (Focal Loss)",
-      "PR-AUC (Primary)": "0.3700 +/- 0.0049",
-      "F1": "0.3370 +/- 0.0103",
-      "Precision": "0.2136 +/- 0.0072",
-      "Recall": "0.7982 +/- 0.0189",
-      "MCC": "0.0619 +/- 0.0287",
-      "ROC-AUC": "0.6087 +/- 0.0147",
-      "Accuracy (Misleading)": "0.3750 +/- 0.0183"
+      "PR-AUC (Primary)": "0.3412 +/- 0.0077",
+      "F1": "0.3394 +/- 0.0072",
+      "Precision": "0.2157 +/- 0.0048",
+      "Recall": "0.7963 +/- 0.0214",
+      "MCC": "0.0698 +/- 0.0187",
+      "ROC-AUC": "0.6137 +/- 0.0083",
+      "Accuracy (Misleading)": "0.3834 +/- 0.0131",
+      "P@10%": "0.4444 +/- 0.0416",
+      "R@10%": "0.2222 +/- 0.0208",
+      "Flagged (%)": "73.4% +/- 1.7%"
     }
   ],
   "results_strict": [
     {
+      "Model": "Prevalence (Class Baseline)",
+      "PR-AUC (Primary)": "0.1481",
+      "F1": "0.2579",
+      "Precision": "0.1481",
+      "Recall": "1.0000",
+      "MCC": "0.0000",
+      "ROC-AUC": "0.5000",
+      "Accuracy (Misleading)": "0.8519",
+      "P@10%": "0.1481",
+      "R@10%": "0.1000",
+      "Flagged (%)": "100.0%"
+    },
+    {
       "Model": "Predict All Licit",
-      "PR-AUC (Primary)": "0.5740",
+      "PR-AUC (Primary)": "0.1481",
       "F1": "0.0000",
       "Precision": "0.0000",
       "Recall": "0.0000",
       "MCC": "0.0000",
       "ROC-AUC": "0.5000",
-      "Accuracy (Misleading)": "0.8519"
+      "Accuracy (Misleading)": "0.8519",
+      "P@10%": "0.1667",
+      "R@10%": "0.1119",
+      "Flagged (%)": "0.0%"
+    },
+    {
+      "Model": "Predict All Illicit",
+      "PR-AUC (Primary)": "0.1481",
+      "F1": "0.2579",
+      "Precision": "0.1481",
+      "Recall": "1.0000",
+      "MCC": "0.0000",
+      "ROC-AUC": "0.5000",
+      "Accuracy (Misleading)": "0.1481",
+      "P@10%": "0.1667",
+      "R@10%": "0.1119",
+      "Flagged (%)": "100.0%"
+    },
+    {
+      "Model": "Random Baseline (Seeded)",
+      "PR-AUC (Primary)": "0.1491",
+      "F1": "0.2582",
+      "Precision": "0.1482",
+      "Recall": "1.0000",
+      "MCC": "0.0139",
+      "ROC-AUC": "0.5077",
+      "Accuracy (Misleading)": "0.1492",
+      "P@10%": "0.1556",
+      "R@10%": "0.1045",
+      "Flagged (%)": "99.9%"
     },
     {
       "Model": "Logistic Regression (Balanced)",
-      "PR-AUC (Primary)": "0.4167",
+      "PR-AUC (Primary)": "0.3966",
       "F1": "0.2956",
       "Precision": "0.1770",
       "Recall": "0.8955",
       "MCC": "0.1407",
       "ROC-AUC": "0.6900",
-      "Accuracy (Misleading)": "0.3680"
+      "Accuracy (Misleading)": "0.3680",
+      "P@10%": "0.4778",
+      "R@10%": "0.3209",
+      "Flagged (%)": "74.9%"
     },
     {
       "Model": "GraphSAGE C0 (Unweighted BCE)",
-      "PR-AUC (Primary)": "0.2889 +/- 0.0502",
+      "PR-AUC (Primary)": "0.2184 +/- 0.0618",
       "F1": "0.2595 +/- 0.0122",
       "Precision": "0.1561 +/- 0.0123",
       "Recall": "0.7910 +/- 0.0820",
       "MCC": "0.0205 +/- 0.0534",
       "ROC-AUC": "0.5573 +/- 0.0465",
-      "Accuracy (Misleading)": "0.3252 +/- 0.1099"
+      "Accuracy (Misleading)": "0.3252 +/- 0.1099",
+      "P@10%": "0.2926 +/- 0.0931",
+      "R@10%": "0.1965 +/- 0.0626",
+      "Flagged (%)": "76.1% +/- 13.4%"
     },
     {
       "Model": "GraphSAGE C1 (Class-Weighted BCE)",
-      "PR-AUC (Primary)": "0.3306 +/- 0.0192",
-      "F1": "0.2768 +/- 0.0063",
-      "Precision": "0.1672 +/- 0.0038",
-      "Recall": "0.8059 +/- 0.0400",
-      "MCC": "0.0851 +/- 0.0160",
-      "ROC-AUC": "0.6221 +/- 0.0164",
-      "Accuracy (Misleading)": "0.3764 +/- 0.0256"
+      "PR-AUC (Primary)": "0.3182 +/- 0.0034",
+      "F1": "0.2755 +/- 0.0068",
+      "Precision": "0.1649 +/- 0.0056",
+      "Recall": "0.8408 +/- 0.0214",
+      "MCC": "0.0815 +/- 0.0180",
+      "ROC-AUC": "0.6279 +/- 0.0118",
+      "Accuracy (Misleading)": "0.3444 +/- 0.0355",
+      "P@10%": "0.3741 +/- 0.0189",
+      "R@10%": "0.2513 +/- 0.0127",
+      "Flagged (%)": "75.7% +/- 4.1%"
     },
     {
       "Model": "GraphSAGE C2 (Focal Loss)",
-      "PR-AUC (Primary)": "0.3278 +/- 0.0093",
-      "F1": "0.2744 +/- 0.0130",
-      "Precision": "0.1646 +/- 0.0082",
+      "PR-AUC (Primary)": "0.2997 +/- 0.0137",
+      "F1": "0.2772 +/- 0.0097",
+      "Precision": "0.1665 +/- 0.0060",
       "Recall": "0.8259 +/- 0.0300",
-      "MCC": "0.0781 +/- 0.0365",
-      "ROC-AUC": "0.6217 +/- 0.0219",
-      "Accuracy (Misleading)": "0.3528 +/- 0.0213"
+      "MCC": "0.0863 +/- 0.0264",
+      "ROC-AUC": "0.6258 +/- 0.0168",
+      "Accuracy (Misleading)": "0.3620 +/- 0.0159",
+      "P@10%": "0.3556 +/- 0.0182",
+      "R@10%": "0.2388 +/- 0.0122",
+      "Flagged (%)": "73.4% +/- 1.7%"
     }
   ]
 }
